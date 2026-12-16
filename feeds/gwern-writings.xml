@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gwern.net: newest writings (unofficial feed)</title>
+    <link>https://gwern.net/doc/newest/index</link>
+    <description>New and updated essays on Gwern.net, from its newest-links page. Not affiliated with Gwern.net.</description>
+    <atom:link href="https://zaksimuswastaken.github.io/feeds/gwern-writings.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Do Personas Still Matter? No &amp; Yes (Presenter Notes)</title>
+      <link>https://gwern.net/doc/reinforcement-learning/preference-learning/guardian-angel/2026-12-06-gwern-dopersonasstillmatter-coevcon-presenter.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/reinforcement-learning/preference-learning/guardian-angel/2026-12-06-gwern-dopersonasstillmatter-coevcon-presenter.pdf</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Gwern 2026</description>
+    </item>
+    <item>
+      <title>Shattered Masks Shoggoth</title>
+      <link>https://gwern.net/doc/reinforcement-learning/preference-learning/guardian-angel/2026-12-06-gwern-chatgptimages25-tetraspacewestshoggoth-shatteredmasks.png</link>
+      <guid isPermaLink="true">https://gwern.net/doc/reinforcement-learning/preference-learning/guardian-angel/2026-12-06-gwern-chatgptimages25-tetraspacewestshoggoth-shatteredmasks.png</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Gwern 2026</description>
+    </item>
+    <item>
+      <title>That Face</title>
+      <link>https://gwern.net/doc/fiction/humor/comics/2026-11-30-gwern-nanobanana21-comic-thatface.jpg</link>
+      <guid isPermaLink="true">https://gwern.net/doc/fiction/humor/comics/2026-11-30-gwern-nanobanana21-comic-thatface.jpg</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Gwern &amp; 2.1 2026</description>
+    </item>
+    <item>
+      <title>Ben Lerner, George Lakoff, and Wikipedia Framing</title>
+      <link>https://gwern.net/doc/wikipedia/2026-11-29-gpt62astra-benlerner-thehofmannwobble-lakoffrockridgefondationreport.md.txt</link>
+      <guid isPermaLink="true">https://gwern.net/doc/wikipedia/2026-11-29-gpt62astra-benlerner-thehofmannwobble-lakoffrockridgefondationreport.md.txt</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Astra et al 2026</description>
+    </item>
+    <item>
+      <title>Can Cleaning Subway Walls Be Vandalism? Yes</title>
+      <link>https://gwern.net/doc/law/2026-11-28-gpt62astra-nyc-isreversegraffitiinsubwayslegal.md.txt</link>
+      <guid isPermaLink="true">https://gwern.net/doc/law/2026-11-28-gpt62astra-nyc-isreversegraffitiinsubwayslegal.md.txt</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Astra et al 2026</description>
+    </item>
+    <item>
+      <title>The Sunday Light at Lighthaven</title>
+      <link>https://gwern.net/doc/melatonin/2026-11-27-gwern-lighthaven-bayespianoroom-sundaylightledlampturnedon.jpg</link>
+      <guid isPermaLink="true">https://gwern.net/doc/melatonin/2026-11-27-gwern-lighthaven-bayespianoroom-sundaylightledlampturnedon.jpg</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Gwern 2026</description>
+    </item>
+    <item>
+      <title>Oreonager Blender Project and Design Files</title>
+      <link>https://gwern.net/doc/ai/nn/transformer/gpt/6/2026-11-26-gpt62astra-oreonager-comic-blenderprojectanddesignfiles.zip</link>
+      <guid isPermaLink="true">https://gwern.net/doc/ai/nn/transformer/gpt/6/2026-11-26-gpt62astra-oreonager-comic-blenderprojectanddesignfiles.zip</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Astra &amp; Gwern 2026. Oreonager Blender project and design files</description>
+    </item>
+    <item>
+      <title>Oreonager</title>
+      <link>https://gwern.net/doc/fiction/humor/comics/2026-11-26-gwern-gpt62astra-comic-oreonager.jpg</link>
+      <guid isPermaLink="true">https://gwern.net/doc/fiction/humor/comics/2026-11-26-gwern-gpt62astra-comic-oreonager.jpg</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Gwern &amp; Astra 2026</description>
+    </item>
+    <item>
+      <title>Hedging P = NP in a Vanguard Retirement Account</title>
+      <link>https://gwern.net/doc/cs/computable/2026-11-25-gpt62astra-hedgingpequalsnpusingvanguard.md.txt</link>
+      <guid isPermaLink="true">https://gwern.net/doc/cs/computable/2026-11-25-gpt62astra-hedgingpequalsnpusingvanguard.md.txt</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Astra et al 2026</description>
+    </item>
+  </channel>
+</rss>

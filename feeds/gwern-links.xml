@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gwern.net: newest annotated links (unofficial feed)</title>
+    <link>https://gwern.net/doc/newest/index</link>
+    <description>Papers and pages Gwern has newly annotated, from Gwern.net's newest-links page. Not affiliated with Gwern.net.</description>
+    <atom:link href="https://zaksimuswastaken.github.io/feeds/gwern-links.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Wed, 16 Dec 2026 21:49:57 GMT</lastBuildDate>
+    <item>
+      <title>Fifty Years of Memory for Names and Faces: A Cross-Sectional Approach</title>
+      <link>https://gwern.net/doc/psychology/spaced-repetition/1975-bahrick.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/psychology/spaced-repetition/1975-bahrick.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Bahrick et al 1975</description>
+    </item>
+    <item>
+      <title>Postmortem Memory of Public Figures in News and Social Media</title>
+      <link>https://gwern.net/doc/culture/2021-west.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/culture/2021-west.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>West et al 2021. Postmortem memory of public figures in news and social media</description>
+    </item>
+    <item>
+      <title>On the Very Long-Term Retention of Knowledge Acquired Through Formal Education: Twelve Years of Cognitive Psychology</title>
+      <link>https://gwern.net/doc/psychology/spaced-repetition/1991-conway.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/psychology/spaced-repetition/1991-conway.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Conway et al 1991</description>
+    </item>
+    <item>
+      <title>Constant-Time Dynamic Dictionaries Need Randomness</title>
+      <link>https://arxiv.org/abs/2612.15100</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.15100</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Yingchareonthawornchai &amp; Zuzic 2026</description>
+    </item>
+    <item>
+      <title>Prefill Awareness in Large Language Models</title>
+      <link>https://arxiv.org/abs/2606.12747</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2606.12747</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Wang et al 2026</description>
+    </item>
+    <item>
+      <title>More Than 2⁄4rdsof the Zeta Zeros Are Simple and on the Critical Line</title>
+      <link>https://arxiv.org/abs/2608.13637#anthropic</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2608.13637#anthropic</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Alpöge &amp; Furman 2026. More than 2⁄4 rds of the zeta zeros are simple and on the critical line</description>
+    </item>
+    <item>
+      <title>Emergence World: Adversarial Stress-Testing of Long-Horizon Multi-Agent Systems</title>
+      <link>https://arxiv.org/abs/2609.17320</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2609.17320</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Akkil et al 2026</description>
+    </item>
+    <item>
+      <title>AI Agents Enable Mass Profiling</title>
+      <link>https://arxiv.org/abs/2612.02638</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.02638</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Paleka et al 2026</description>
+    </item>
+    <item>
+      <title>Trait Hitchhiking in LLM Post-Training</title>
+      <link>https://arxiv.org/abs/2611.14683</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.14683</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Soubki et al 2026</description>
+    </item>
+    <item>
+      <title>PocketRL: Training a 7B Language Model With Reinforcement Learning on One RTX 5090</title>
+      <link>https://arxiv.org/abs/2611.37942</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.37942</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Chung &amp; Du 2026. PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090</description>
+    </item>
+    <item>
+      <title>Complexity Limitations on Quantum Computation</title>
+      <link>https://arxiv.org/abs/cs/9811023</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/cs/9811023</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Fortnow &amp; Rogers 1998. Complexity limitations on quantum computation</description>
+    </item>
+    <item>
+      <title>History Below the Waterline: Enslaved Salvage Divers Harvesting Seaports’ Hinter-Seas in the Early Modern Atlantic</title>
+      <link>https://gwern.net/doc/history/2019-dawson-2.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/history/2019-dawson-2.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Dawson 2019b</description>
+    </item>
+    <item>
+      <title>Training Gaussian Mixture Models at Scale via Coresets</title>
+      <link>https://gwern.net/doc/www/arxiv.org/63796b6e380e019a2bad3f0653047387d8b49948.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/63796b6e380e019a2bad3f0653047387d8b49948.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Lučić et al 2017</description>
+    </item>
+    <item>
+      <title>QMA-Complete Problems</title>
+      <link>https://gwern.net/doc/www/arxiv.org/4f0c1b87dbe63e3405b180db07828d82a4f59e50.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/4f0c1b87dbe63e3405b180db07828d82a4f59e50.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Bookatz 2012. QMA-complete problems</description>
+    </item>
+    <item>
+      <title>Examining Selection Pressures in the Publication Process through the Lens of Sniff Tests</title>
+      <link>https://gwern.net/doc/statistics/bias/publication/2026-snyder.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/statistics/bias/publication/2026-snyder.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Snyder &amp; Zhuo 2026</description>
+    </item>
+    <item>
+      <title>We Are What We Watch: Movie Plots Predict the Personalities of Those Who ‘Like’ Them</title>
+      <link>https://journals.sagepub.com/doi/10.1177/09567976261498023</link>
+      <guid isPermaLink="true">https://journals.sagepub.com/doi/10.1177/09567976261498023</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Nave et al 2026. We Are What We Watch: Movie Plots Predict the Personalities of Those who ‘Like’ Them</description>
+    </item>
+    <item>
+      <title>The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models</title>
+      <link>https://gwern.net/doc/www/arxiv.org/0b6486d5bd26b72c7e64342f0ee5a03ec0e48464.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/0b6486d5bd26b72c7e64342f0ee5a03ec0e48464.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Lu et al 2026</description>
+    </item>
+    <item>
+      <title>Dual-Manifold Variational Autoencoders</title>
+      <link>https://gwern.net/doc/www/arxiv.org/75a53300601550cceebbc347ee890e2f0651bc8e.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/75a53300601550cceebbc347ee890e2f0651bc8e.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Chen et al 2026</description>
+    </item>
+    <item>
+      <title>Frontier Models Need Only One Text to Unmask Its Human or AI Author</title>
+      <link>https://gwern.net/doc/www/arxiv.org/8e2c203814675f27e96817685fec9e557d1a2cce.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/8e2c203814675f27e96817685fec9e557d1a2cce.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Desai et al 2026. Frontier models need only one text to unmask its human or AI author</description>
+    </item>
+    <item>
+      <title>SuperMimic: Scaling Humanoid Whole-Body Control With One Differentiable World Model</title>
+      <link>https://gwern.net/doc/www/arxiv.org/46a104f58ec55f07aea9e4444cc91959ea25596d.pdf#bair</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/46a104f58ec55f07aea9e4444cc91959ea25596d.pdf#bair</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Liao et al 2026. SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model</description>
+    </item>
+    <item>
+      <title>Bargaining under Incomplete Information</title>
+      <link>https://gwern.net/doc/economics/mechanism-design/auction/1983-chatterjee.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/mechanism-design/auction/1983-chatterjee.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Chatterjee &amp; Samuelson 1983</description>
+    </item>
+    <item>
+      <title>Kitamura Kigin’s Genji Monogatari Kogetsushō, 1673 to 2025</title>
+      <link>https://gwern.net/doc/japan/poetry/2026-kern.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/japan/poetry/2026-kern.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Kern 2026. Kitamura Kigin’s Genji monogatari kogetsushō , 1673 to 2025</description>
+    </item>
+    <item>
+      <title>Gradient Routing: Masking Gradients to Localize Computation in Neural Networks</title>
+      <link>https://arxiv.org/abs/2410.04332</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2410.04332</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Cloud et al 2024</description>
+    </item>
+    <item>
+      <title>Solomonoff Induction With Reflective Oracles</title>
+      <link>https://gwern.net/doc/www/arxiv.org/de062bf397cc451973e2c212defd1294a54d7260.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/de062bf397cc451973e2c212defd1294a54d7260.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Kusum 2026. Solomonoff Induction with Reflective Oracles</description>
+    </item>
+    <item>
+      <title>Large-Scale Neuron Community Discovery Reveals Neuron-Sparse Behaviors in Language Models</title>
+      <link>https://gwern.net/doc/www/arxiv.org/44ac6b57c10ba4447d54bf418fb2c46514ce6ffe.pdf#goodfire</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/44ac6b57c10ba4447d54bf418fb2c46514ce6ffe.pdf#goodfire</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Shilov et al 2026. Large-scale Neuron Community Discovery Reveals Neuron-Sparse Behaviors in Language Models</description>
+    </item>
+    <item>
+      <title>Rethinking ‘RL Generalizes, SFT Memorizes’: The Role of SFT Data</title>
+      <link>https://gwern.net/doc/www/arxiv.org/9e7fc1a96009bdddb24b705c3958a907716019de.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/9e7fc1a96009bdddb24b705c3958a907716019de.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Hou et al 2026</description>
+    </item>
+    <item>
+      <title>Linguistic Humor Comprehension of Normal and Language-Impaired Adolescents</title>
+      <link>https://gwern.net/doc/psychology/linguistics/1990-spector.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/psychology/linguistics/1990-spector.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Spector 1990</description>
+    </item>
+    <item>
+      <title>Persona Cartography: Charting Language Model Personality Traits in Weight Space</title>
+      <link>https://gwern.net/doc/www/arxiv.org/6b0ad01164175e0f4d44415ed1833c27fd0a02ed.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/6b0ad01164175e0f4d44415ed1833c27fd0a02ed.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Baines et al 2026</description>
+    </item>
+    <item>
+      <title>Uncheatable Eval: Dynamic Compression-Based Evaluation of Language Models</title>
+      <link>https://gwern.net/doc/www/arxiv.org/4d9079b4ab67c5730ca90430a52600e0d87c4b98.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/4d9079b4ab67c5730ca90430a52600e0d87c4b98.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Tan et al 2026</description>
+    </item>
+    <item>
+      <title>A Heart Means Recursion: Exploring Visual Meaning and Communication in VLMs</title>
+      <link>https://gwern.net/doc/www/arxiv.org/5c9c0da9bd8ab07991a84f6ebc875d923de923f9.pdf#google</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/5c9c0da9bd8ab07991a84f6ebc875d923de923f9.pdf#google</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Tartaglini et al 2026</description>
+    </item>
+    <item>
+      <title>Agentic Backdoors via Pretraining Poisoning</title>
+      <link>https://gwern.net/doc/www/arxiv.org/bef364103713c85793f8d925bd5e6dc81bb0e04a.pdf#anthropic</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/bef364103713c85793f8d925bd5e6dc81bb0e04a.pdf#anthropic</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Hu et al 2026</description>
+    </item>
+    <item>
+      <title>Robustified ANNs Reveal Wormholes Between Human Category Percepts</title>
+      <link>https://gwern.net/doc/www/arxiv.org/cc0c5f13f55cb797c7b79e5506349ee872f8924a.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/cc0c5f13f55cb797c7b79e5506349ee872f8924a.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Gaziv et al 2023</description>
+    </item>
+    <item>
+      <title>Attention Is Not What You Need</title>
+      <link>https://gwern.net/doc/www/arxiv.org/2dfa2f2f8a09e08013431c3269712aa241d881b0.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/2dfa2f2f8a09e08013431c3269712aa241d881b0.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Chong 2025</description>
+    </item>
+    <item>
+      <title>AI Models Can Provably Hide Arbitrary Capabilities</title>
+      <link>https://arxiv.org/abs/2610.13928</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2610.13928</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Draguns et al 2026</description>
+    </item>
+    <item>
+      <title>The Role of Personality and Intelligence in Assortative Mating</title>
+      <link>https://gwern.net/doc/sociology/2012-escorial.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/sociology/2012-escorial.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Escorial &amp; Martín-Buro 2012</description>
+    </item>
+    <item>
+      <title>Quantum-Computable One-Way Functions without One-Way Functions</title>
+      <link>https://gwern.net/doc/www/arxiv.org/1f5dec8b6e1f34077883f98b7e9b50bb83e769e1.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/1f5dec8b6e1f34077883f98b7e9b50bb83e769e1.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Kretschmer et al 2024</description>
+    </item>
+    <item>
+      <title>Training Language Models via Neural Cellular Automata</title>
+      <link>https://gwern.net/doc/www/arxiv.org/98e5940a52f5fa58adb1d6a95be0c6c6ac7a8587.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/98e5940a52f5fa58adb1d6a95be0c6c6ac7a8587.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Lee et al 2026</description>
+    </item>
+    <item>
+      <title>Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors</title>
+      <link>https://gwern.net/doc/www/arxiv.org/3b63ac00440e51e039540cdfc84784ca20ab82ed.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/3b63ac00440e51e039540cdfc84784ca20ab82ed.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Dubiński et al 2026</description>
+    </item>
+    <item>
+      <title>A Founder Population Reveals Genetic Variation With Major Effect on Serious Mental Illness</title>
+      <link>https://gwern.net/doc/www/www.medrxiv.org/3530b2713b986e2537eba64be9c186b49f8a6a8e.html</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/www.medrxiv.org/3530b2713b986e2537eba64be9c186b49f8a6a8e.html</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Gerdes et al 2026. A founder population reveals genetic variation with major effect on serious mental illness</description>
+    </item>
+    <item>
+      <title>Zen Puzzle Garden Is NP-Complete</title>
+      <link>https://gwern.net/doc/www/arxiv.org/efbedfae09de3dcff3ce9a8d623af1f4dbc88e95.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/efbedfae09de3dcff3ce9a8d623af1f4dbc88e95.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Houston et al 2011. Zen Puzzle Garden is NP-complete</description>
+    </item>
+    <item>
+      <title>Why Backdooring Neural Networks Is so Easy?</title>
+      <link>https://gwern.net/doc/www/arxiv.org/31c7ae74da32fcc459ce41cf275166197e21eceb.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/31c7ae74da32fcc459ce41cf275166197e21eceb.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Seddik &amp; Seddik 2026. Why Backdooring Neural Networks is so Easy?</description>
+    </item>
+    <item>
+      <title>Toward Robust Non-Transferable Learning: A Survey and Benchmark</title>
+      <link>https://gwern.net/doc/www/arxiv.org/f079bafae3c2d10f1bebd031a93c09178ce53efc.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/f079bafae3c2d10f1bebd031a93c09178ce53efc.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Hong et al 2025</description>
+    </item>
+    <item>
+      <title>‘As a Language Model…’: Chat Template Switches LLM Self-Referential Voice and Activation Steering Reproduces It</title>
+      <link>https://gwern.net/doc/www/arxiv.org/dc2cd4b3df2e87b05ab6c5761b9c0413ffb08311.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/dc2cd4b3df2e87b05ab6c5761b9c0413ffb08311.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Maczan 2026</description>
+    </item>
+    <item>
+      <title>Soft Contamination Means Benchmarks Test Shallow Generalization</title>
+      <link>https://gwern.net/doc/www/arxiv.org/a6c2da405c65e371be8c291a550152313a7b068d.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/a6c2da405c65e371be8c291a550152313a7b068d.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Spiesberger et al 2026</description>
+    </item>
+    <item>
+      <title>Generative AI Floods and Dilutes the Market for Books</title>
+      <link>https://gwern.net/doc/www/arxiv.org/92077921bedc7725ec3775467cef6cf9851ad360.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/92077921bedc7725ec3775467cef6cf9851ad360.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Chakrabarty et al 2026. Generative AI floods and dilutes the market for books</description>
+    </item>
+    <item>
+      <title>DeepSeek Elastic Compute (DSec): A Sandbox Infrastructure for Effective Agentic Training at Scale</title>
+      <link>https://gwern.net/doc/www/arxiv.org/a8074f3d3cf822263add0dca0d4e8365d3b3e654.pdf#deepseek</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/a8074f3d3cf822263add0dca0d4e8365d3b3e654.pdf#deepseek</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Huang et al 2026</description>
+    </item>
+    <item>
+      <title>ECO: An LLM-Driven Efficient Code Optimizer for Warehouse Scale Computers</title>
+      <link>https://gwern.net/doc/www/arxiv.org/ec80fca581aaba2ecd8e565af77694b0d6e4a358.pdf#google</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/ec80fca581aaba2ecd8e565af77694b0d6e4a358.pdf#google</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Lin et al 2025</description>
+    </item>
+    <item>
+      <title>Adversarial Poetry As a Universal Single-Turn Jailbreak Mechanism in Large Language Models</title>
+      <link>https://gwern.net/doc/www/arxiv.org/4666df2fa3ae0e424aed95cbfc29819fe87d6e42.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/4666df2fa3ae0e424aed95cbfc29819fe87d6e42.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Bisconti et al 2025. Adversarial Poetry as a Universal Single-Turn Jailbreak Mechanism in Large Language Models</description>
+    </item>
+    <item>
+      <title>Stealing Reasoning Traces from Proprietary LLM APIs</title>
+      <link>https://gwern.net/doc/www/arxiv.org/8cba751784eec94438fda2a00d7cf9ad371bfbeb.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/8cba751784eec94438fda2a00d7cf9ad371bfbeb.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Panfilov et al 2026</description>
+    </item>
+    <item>
+      <title>Souper-Model: How Simple Arithmetic Unlocks State-Of-The-Art LLM Performance</title>
+      <link>https://gwern.net/doc/www/arxiv.org/79c4ee780df7c0dc03718860766283faac6e9752.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/79c4ee780df7c0dc03718860766283faac6e9752.pdf</guid>
+      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
+      <description>Maiti et al 2025. Souper-Model: How Simple Arithmetic Unlocks State-of-the-Art LLM Performance</description>
+    </item>
+  </channel>
+</rss>
