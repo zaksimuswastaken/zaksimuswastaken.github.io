@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WHO Disease Outbreak News (unofficial feed)</title>
+    <link>https://www.who.int/emergencies/disease-outbreak-news</link>
+    <description>WHO Disease Outbreak News, converted to RSS from WHO's public API. Not affiliated with WHO.</description>
+    <atom:link href="https://zaksimuswastaken.github.io/feeds/who-outbreaks.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Tue, 15 Dec 2026 09:41:35 GMT</lastBuildDate>
+    <item>
+      <title>WHO’s Global Public Health Intelligence Activities – 2025</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635</link>
+      <guid isPermaLink="false">2026-DON635</guid>
+      <pubDate>Tue, 15 Dec 2026 09:41:35 GMT</pubDate>
+      <description>In 2025, 401 acute public health events were reported to WHO under the International Health Regulations (IHR, 2005). Infectious diseases remained the predominant hazard type, accounting for nearly 80% of events reported globally. Some of the infectious diseases reported to WHO include avian influenza A(H5N1) and A(H9N2), mpox, Sudan virus disease, measles and Middle East Respiratory Syndrome Coronavirus (MERS-CoV). The African Region, the Region of the Americas and the Western Pacific Region reported the highest numbers of events. 
+WHO conducted initial risk assessments on all reported public health events and more detailed Rapid Risk Assessments (RRA) of the risk to public health associated with acute events. It disseminated information on these events through several products, including 88 Event Information Site (EIS) bulletins and 42 EIS announcements to alert IHR National Focal Points. To raise awareness with the public, 40 Disease Outbreak News (DON) reports and 27 emergency situation reports were published. In 2025, 140 signals and events were recorded on the Global Early Warning System for health threats and emerging risks at the human–animal–ecosystem interface (GLEWS+) platform.
+WHO’s Public Health Intelligence (PHI) activities continue to strengthen global capacity to detect, assess and communicate acute public health threats. Sustained investment in integrated surveillance, timely action, cross-regional collaboration and risk communication remains essential to support States Parties and global preparedness and response.</description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632</link>
+      <guid isPermaLink="false">2026-DON632</guid>
+      <pubDate>Fri, 04 Dec 2026 20:27:07 GMT</pubDate>
+      <description>Since the publication of the previous Disease Outbreak News on 20 November 2026, additional confirmed cases and deaths of Ebola caused by Bundibugyo virus (BVD) continue to be reported in the Democratic Republic of the Congo and transmission remains high and sustained, as insecurity continues to rise in areas experiencing the outbreak. 
+As of 2 December 2026, 12 550 confirmed cases, including 6209 confirmed deaths (crude case fatality ratio: 49.5%) and 3512 recoveries, had been reported across 69 health zones and 249 health areas in eight provinces. There is currently active transmission in 44 of the 69 affected health zones. Ituri and Nord Kivu still account for over 90% of the new cases reported during the last 21 days, with a higher cumulative case fatality ratio than the national average.
+Weekly contact follow-up rates have been ranging between 79 and 84% in the last eight weeks, below the 95% operational target, with the lowest performance in Nord Kivu. Insecurity, resource constraints, insufficient transport for supervision, challenges with mobile network connectivity, mobility, and community fear and displacement continue to constrain surveillance and response operations.
+On 18 November 2026, the WHO Director-General determined that the event continued to constitute a public health emergency of international concern and updated Temporary Recommendations were issued on 25 November.
+</description>
+    </item>
+    <item>
+      <title>Arboviral diseases (chikungunya, dengue, Zika) - Global</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631</link>
+      <guid isPermaLink="false">2026-DON631</guid>
+      <pubDate>Thu, 03 Dec 2026 16:27:07 GMT</pubDate>
+      <description>Arboviral diseases, particularly dengue, chikungunya and Zika virus disease, pose a growing and evolving public health threat worldwide. While the epidemiology and burden of these diseases vary by location, recent increases in their transmission have been reported in several WHO Regions, including in previously unaffected areas. The expanded distribution of competent Aedes mosquito vectors is also creating conditions favourable for the spread of these diseases across a wider geographic area. In addition to the environmental, climatic, ecological and social factors that contribute to arboviral transmission and geographic spread, the current El Niño phenomenon may alter rainfall patterns and increase temperatures in affected areas, enhancing mosquito breeding, survival and vector-human contact, thereby increasing the risk of arboviral outbreaks.
+WHO assesses the global public health risk associated with dengue, chikungunya, and Zika viruses as moderate. This assessment reflects the continued occurrence of outbreaks and transmission in multiple regions and the widespread distribution of competent Aedes vectors, among other factors. Strengthened surveillance and response activities are critical to mitigate the public health impact of these diseases and reduce the risk of further international spread.</description>
+    </item>
+    <item>
+      <title>Influenza A(H5N1) - United States of America</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629</link>
+      <guid isPermaLink="false">2026-DON629</guid>
+      <pubDate>Tue, 24 Nov 2026 10:52:39 GMT</pubDate>
+      <description>Between 16 October and 4 November 2026, the United States of America, through its International Health Regulations (IHR) National Focal Point, notified WHO of three laboratory-confirmed human infections with influenza A(H5) virus in Washington State. These included one fatal case, the first reported death following exposure to infected dairy cattle or a related contaminated environment. All three cases were adults who worked on dairy cattle farms in Yakima County, Washington State, where the highly pathogenic (in animals) avian influenza (HPAI) A(H5N1) virus had recently been detected in dairy cattle. 
+Investigations and monitoring of exposed people and close contacts are ongoing. Based on information available to date, there is no evidence of human-to-human transmission.
+
+In accordance with the IHR (2005), any human infection caused by a new influenza A virus subtype is considered a potentially significant public health event and is subject to mandatory notification to WHO. Based on the information currently available on this and previous cases, WHO assesses the risk to the general population posed by A(H5N1) viruses as low. For individuals with occupational exposure to these viruses, the risk of infection is considered low to moderate. The situation may change as more information becomes available. 
+WHO continues to closely monitor these viruses and the global epidemiological situation.</description>
+    </item>
+    <item>
+      <title>Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON628</link>
+      <guid isPermaLink="false">2026-DON628</guid>
+      <pubDate>Mon, 23 Nov 2026 15:53:09 GMT</pubDate>
+      <description>In October 2026, a cluster of four cases of acute flaccid paralysis (AFP) was identified in Al-Mayadin District, Deir Ez Zor Governorate, Syrian Arab Republic. As of 13 November 2026, three confirmed cases of circulating vaccine-derived poliovirus type 1 (cVDPV1) have been reported. Vaccine-derived poliovirus type 1 (VDPV1) was also detected in three contacts who did not present with AFP and are therefore not included in the reported paralytic poliomyelitis case count. Between 9 and 20 November 2026, twelve additional AFP cases were reported from several locations in Deir Ez Zor Governorate. Epidemiological and laboratory investigations are ongoing.
+Genetic analysis confirmed that the cVDPV1 isolates detected are genetically linked, providing evidence of person-to-person transmission. The event represents a new emergence of cVDPV1. The current emergence is not genetically linked to the VDPV1 previously detected through environmental surveillance at the Al-Mayadin site in February 2026.
+Following activation of the Emergency Operations Centre, national health authorities, with support from WHO and partners, are coordinating the outbreak response. Response measures include rapid-response vaccinations, active case finding, strengthened AFP surveillance and reinforcement of routine immunization services, risk communication, and efforts to restore access to essential health services in affected communities.</description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo, Kenya and Nigeria</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630</link>
+      <guid isPermaLink="false">2026-DON630</guid>
+      <pubDate>Fri, 20 Nov 2026 22:38:46 GMT</pubDate>
+      <description>Since the publication of the previous Disease Outbreak News on 6 November 2026, additional confirmed cases and deaths have been reported in the Democratic Republic of the Congo. 
+While some areas have seen a slight decline in cases, sustained, high-level transmission continues overall in the country. As of 17 November 2026, a total of 11 613 confirmed cases, including 5678 deaths (crude case fatality ratio: 48.9%), have been reported across 68 health zones in eight provinces, with active transmission ongoing in 48 health zones. Ituri and Nord Kivu remain the most affected provinces, while Sud-Kivu and Sud Ubangi have not reported cases for more than 42 days. The high proportion of deaths occurring in communities, meaning outside of dedicated treatment centres, especially among young children, continues to highlight challenges in early case detection and timely access to appropriate care. Of the 720 deaths reported since 28 October (last three weeks), 452 occurred in communities and 268 in treatment centres.
+Since the last Disease Outbreak News, no new cases have been reported from Kenya or Nigeria; and no new country has reported confirmed cases. Both countries have started a 42-day countdown to declare the end of their outbreaks. However, the high-level transmission in the Democratic Republic of the Congo calls for continued need for readiness in the region, including cross-border surveillance, points of entry monitoring, timely case detection and coordinated preparedness and response measures. 
+Six months into the outbreak of Bundibugyo virus disease (BVD) in the Democratic Republic of the Congo, the response has expanded significantly, but further scale up is needed, with rising insecurity remaining the greatest obstacle to the expansion of operations. The next phase must prioritize quality, reach and community trust, alongside sustained funding, coordination and security to save lives and end the outbreak.
+On 18 November 2026, the Director-General of WHO, concurring with the advice of the IHR Emergency Committee formulated at its third meeting, on 17 November 2026, determined that the event continues to constitute a public health emergency of international concern (PHEIC). Updated recommendations to the government of the Democratic Republic of the Congo and all other States Parties will be issued in the coming days. </description>
+    </item>
+    <item>
+      <title>Chikungunya virus disease - Switzerland</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON627</link>
+      <guid isPermaLink="false">2026-DON627</guid>
+      <pubDate>Tue, 17 Nov 2026 15:36:13 GMT</pubDate>
+      <description>On 4 November 2026, health authorities in the canton of Ticino, Switzerland, in coordination with federal authorities, reported four locally acquired cases of chikungunya virus disease. These are the first reported locally acquired chikungunya cases in Switzerland. The earliest reported symptom onset was 10 August 2026, although this infection was identified retrospectively and the source of infection could not be identified. All cases were identified in October 2026. None of the affected individuals reported recent travel to areas with known chikungunya virus transmission, and all four resided in the same geographically defined area. All cases had a favourable clinical course, although joint symptoms persisted in some individuals.
+
+The Asian tiger mosquito (Aedes albopictus), a competent vector for chikungunya virus, is established in several Swiss cantons, including Ticino. Public health authorities have implemented active case finding, enhanced health care-provider awareness, entomological investigations, targeted vector-control interventions and risk communication. No additional suspected cases were identified through enhanced surveillance and active case finding among health care providers and the two emergency departments serving the affected area.
+
+Based on the currently available information and the seasonal decline in mosquito activity, the risk of further local transmission is considered low. However, the event demonstrates that local chikungunya transmission is possible in Switzerland following introduction of the virus into areas where competent Aedes mosquito populations are established.</description>
+    </item>
+    <item>
+      <title>Middle East respiratory syndrome (MERS) – Qatar</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON626</link>
+      <guid isPermaLink="false">2026-DON626</guid>
+      <pubDate>Fri, 13 Nov 2026 13:48:47 GMT</pubDate>
+      <description>On 29 October 2026, the National International Health Regulations (IHR) Focal Point of the State of Qatar notified the World Health Organization (WHO) of two laboratory-confirmed cases of Middle East respiratory syndrome (MERS). The cases were confirmed on 5 and 25 August 2026 and are the first MERS cases reported from Qatar since 2022. 
+
+MERS is a viral zoonotic infection, principally transmitted to humans through direct or indirect contact with infected dromedary camels. Both patients were men aged over 50 years with underlying medical conditions and occupational exposure to dromedary camels. Both were hospitalized and subsequently discharged in a stable condition. 
+
+A total of 99 contacts from both cases were identified, tested, and monitored for 14 days following their last exposure. All contacts tested negative for MERS-CoV, and no secondary cases were identified. The two cases reported exposure to dromedary camels at geographically separate farms, with no epidemiological link identified between them. The cases appear to represent sporadic infections associated with zoonotic transmission from dromedary camels rather than human-to-human transmission.</description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo, Kenya and Nigeria</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625</link>
+      <guid isPermaLink="false">2026-DON625</guid>
+      <pubDate>Fri, 06 Nov 2026 17:27:28 GMT</pubDate>
+      <description>Since the publication of the previous Disease Outbreak News on 23 October 2026, the Bundibugyo virus disease (BVD) outbreak has expanded geographically in the Democratic Republic of the Congo. 
+
+While some areas have seen a slight decline in cases, sustained, high-level transmission continues overall in the Democratic Republic of the Congo. As of 3 November 2026, a total of 10 668 confirmed cases, including 5198 deaths (crude case fatality ratio: 48.7%), have been reported across 67 health zones in eight provinces, with active transmission ongoing in 51 health zones.  The high proportion of deaths occurring in communities, especially among young children, continues to highlight challenges in early case detection and timely access to appropriate care. Of the 512 deaths reported since 21 October, 335 occurred in communities and 177 in treatment centres.
+
+Since the last Disease Outbreak News, no new cases have been reported from Kenya or Nigeria. However, the high-level transmission in the Democratic Republic of the Congo indicates a continued need for readiness in the region, including cross-border surveillance, points of entry monitoring, timely case detection and coordinated preparedness and response measures. No new country has reported cases since the last Disease Outbreak News was published, however, two countries have medically evacuated confirmed cases among citizens: Switzerland and the United Kingdom of Great Britain and Northern Ireland.
+
+Based on the currently available information, WHO advises against any restriction of travel to, or trade with, States Parties experiencing and/or responding to the public health event. 
+</description>
+    </item>
+    <item>
+      <title>Yellow fever - WHO African Region</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON624</link>
+      <guid isPermaLink="false">2026-DON624</guid>
+      <pubDate>Fri, 06 Nov 2026 09:01:14 GMT</pubDate>
+      <description>Yellow fever transmission continues in the WHO African Region, with recent outbreak activity concentrated in parts of West Africa. Between 1 January and 12 October 2026, 67 confirmed cases, including 18 deaths, were recorded in nine countries in the Region: Burkina Faso, Cameroon, the Central African Republic, Côte d’Ivoire, Ghana, Guinea, Liberia, Nigeria and Togo. The most recent outbreak activity has been concentrated in Burkina Faso, Côte d’Ivoire, Ghana and Liberia, including in areas close to international borders. 
+
+Occupational and environmental exposures, including work in or near forested areas, mining activities, and other outdoor occupations, are important risk factors for yellow fever infection. Frequent cross-border population movement, the presence of competent mosquito vectors, and uneven vaccination coverage increase the risk of further transmission and geographic spread.
+
+Countries in the Region, supported by WHO and partners, are implementing response activities including enhanced surveillance and case investigation, laboratory testing, active case finding, risk communication and community engagement, and vaccination activities in affected and at-risk areas. 
+
+On 27 October 2026, WHO assessed the overall public health risk associated with the current yellow fever situation as moderate at the regional level. The global risk remains low.</description>
+    </item>
+    <item>
+      <title>Shamonda virus in human - France</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON623</link>
+      <guid isPermaLink="false">2026-DON623</guid>
+      <pubDate>Mon, 02 Nov 2026 14:26:51 GMT</pubDate>
+      <description>On 20 October 2026, the National IHR Focal Point (NFP) of France notified WHO regarding the first documented human infection with Shamonda virus (SHAV). The case was an immunocompromised older man from eastern France with no travel history during the preceding year. He developed severe neurological illness on 23 September 2026 and was diagnosed with severe encephalitis (brain inflammation). The patient died on 8 October 2026. 
+SHAV is recognized primarily as an animal-associated virus, like the closely related Schmallenberg virus circulating in Europe, with no previously documented human infections.
+SHAV was confirmed by metagenomic sequencing and reverse transcription polymerase chain reaction (RT-PCR), with high viral loads detected in tissue samples collected after death and other causes of encephalitis excluded. There is currently widespread SHAV circulation in animals in Europe, including outbreaks across much of France. The source and route of human infection remain unknown. While vector-borne transmission is most likely, food-borne transmission is under investigation. As this is the first documented laboratory confirmed human infection, WHO considers that the public health risk cannot yet be reliably assessed and recommends continued One Health surveillance and investigation.</description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo, Kenya and Nigeria</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622</link>
+      <guid isPermaLink="false">2026-DON622</guid>
+      <pubDate>Fri, 23 Oct 2026 15:48:48 GMT</pubDate>
+      <description>Since the publication of the previous Disease Outbreak News on 8 October 2026, the Bundibugyo virus disease (BVD) outbreak has expanded geographically in the Democratic Republic of the Congo, as well as in the African Region, with Kenya and Nigeria reporting imported cases. 
+Sustained, high-level transmission continues in the Democratic Republic of the Congo. As of 20 October 2026, a total of 9704 confirmed cases, including 4687 deaths (crude case fatality ratio: 48.3%), have been reported across 66 health zones in eight provinces.  The high proportion of deaths occurring in communities continues to highlight challenges in early case detection and timely access to appropriate care. Of the 482 deaths reported since the previous update, 307 occurred in communities and 175 in treatment centres.
+On 6 October 2026, the Ministry of Health of Kenya reported the first laboratory-confirmed imported case of BVD in Kenya in an individual who had travelled from the Democratic Republic of the Congo to Kenya via Uganda. As of 20 October 2026, a total of nine cases of BVD including one death, has been reported in Kenya. The eight additional cases are all known contacts of the first imported case. There is currently no evidence of wider community transmission. 
+On 20 October 2026, Nigeria confirmed an imported case in the Federal Capital Territory Abuja in a patient who had travelled from Uganda to the country. The patient is currently in isolation and receiving medical care. Further investigations are ongoing to better understand the complete travel history and the possible source of exposure. 
+These developments underscore the need for sustained readiness in the region, including cross-border surveillance, points of entry monitoring, timely case detection and coordinated preparedness and response measures.
+WHO advises against any restriction of travel to, or trade with, affected countries. 
+</description>
+    </item>
+    <item>
+      <title>Middle East respiratory syndrome coronavirus - Kingdom of Saudi Arabia</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/middle-east-respiratory-syndrome-coronavirus---kingdom-of-saudi-arabia</link>
+      <guid isPermaLink="false">2026-DON618</guid>
+      <pubDate>Thu, 15 Oct 2026 16:22:00 GMT</pubDate>
+      <description>Between 1 January and 5 October 2026, the Kingdom of Saudi Arabia reported eight laboratory-confirmed cases of Middle East Respiratory Syndrome Coronavirus (MERS-CoV) infection, including one death. Cases were detected across six locations: Al Jouf (1), Arar (1), Hafr Al-Batin (1), Riyadh (2), Tabuk (1) and Taif (2). No epidemiological links were identified between any of the cases.
+All eight cases were symptomatic, most commonly presenting with fever (6/8), dyspnea (5/8), and cough (4/8). None were health and care workers. Infection was confirmed by RT-PCR testing. MERS is a zoonotic viral respiratory disease for which dromedary camels serve as the primary animal reservoir and two cases reported direct contact with camels while six reported no known camel exposure. Seven of eight cases had underlying comorbidities, recognized risk factors for severe MERS-CoV disease. The cases appear to represent sporadic infections related to zoonotic spillover rather than a single outbreak cluster.</description>
+    </item>
+    <item>
+      <title>Pneumonia of undetermined etiology - the Russian Federation</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620</link>
+      <guid isPermaLink="false">2026-DON620</guid>
+      <pubDate>Sat, 10 Oct 2026 15:53:19 GMT</pubDate>
+      <description>On 2 October 2026, WHO became aware through media reports of the death of an employee of the Irkutsk Antiplague Research Institute (APRI) of Siberia and the Far East, the Russian Federation. According to these reports, the individual died on 2 October following hospitalization for severe pneumonia on 29 September, and pneumonic plague was suspected as the cause of death, following occupational exposure in laboratory settings. 
+Following requests for verification from WHO, the National Focal Point for the International Health Regulations (2005) (NFP) of the Russian Federation confirmed the death and informed WHO that no case of plague had been registered recently in Irkutsk Oblast, that preventive and control measures had been implemented in accordance with national sanitary legislation, and that the laboratory testing of contacts detected no high-threat pathogens. The authorities also reported that no biosecurity incidents had occurred in the laboratory, contrary to reports in the media, and that there were no further case of severe pneumonia linked to this case. 
+The NFP informed WHO that the case and all contacts had been tested for a range of microorganisms, including high-threat pathogens. Test results were negative for the tested high-threat pathogens. All contacts had been medically followed up in healthcare facilities or at home, and all remained asymptomatic throughout. Quarantine measures were instituted in the hospital where the patient was being treated. Based on the information provided by NFP, WHO has not identified evidence of ongoing transmission associated with this event. A key uncertainty remains the absence of a confirmed diagnosis in the deceased laboratory worker. 
+WHO will continue to monitor the situation and assess any potential public health implications as further information becomes available.
+</description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON619</link>
+      <guid isPermaLink="false">2026-DON619</guid>
+      <pubDate>Thu, 08 Oct 2026 16:06:26 GMT</pubDate>
+      <description>On 5 October 2026, WHO was informed about a laboratory-confirmed imported case of Bundibugyo virus disease (BVD) in Kenya with travel history from the Democratic Republic of the Congo. The patient travelled from the Democratic Republic of the Congo to Kenya through Uganda. The patient was hospitalized and treated in Kenya but subsequently died on 5 October. Public health response measures have been initiated in Kenya and Uganda, including contact tracing. 
+
+Since the last Disease Outbreak News was published on 25 September 2026, the Bundibugyo virus outbreak in the Democratic Republic of the Congo has expanded to one additional health zone,  Alimbongo health zone in North Kivu, adding to the geographic footprint of an outbreak that remains concentrated in the eastern part of the country. 
+
+As of 6 October 2026, the country has recorded 8728 confirmed cases and 4205 confirmed deaths, corresponding to a crude case fatality ratio (CFR) of 48.2%. The cases have been reported from 64 health zones across seven provinces out of 26 provinces of the country: Bas-Uélé, Haut-Uélé, Ituri, North Kivu, South Kivu, Sud Ubangi and Tshopo.  
+
+At the national level, transmission remains intense, although the burden is unevenly distributed. In some areas, there are clear signs that the epidemic is slowing down, although in others it continues to grow. Over the past three completed epidemiological weeks, new weekly cases nationwide have increased by 2.5% from 475 to 487, while new weekly deaths remain stable at 224 compared to 222. 
+
+The persistently high mortality, together with the large number of deaths occurring outside treatment centres, continues to point to delays in identifying illness and reaching appropriate care. Since the last Disease Outbreak News, 264 of the 372 reported deaths occurred in communities and 108 in treatment centres. 
+
+On 1 October, the Netherlands reported the medical evacuation of a healthcare worker who tested positive by PCR for Bundibugyo virus (BDBV) in the Democratic Republic of the Congo.  At the time of reporting, the patient has been undergoing treatment in the Netherlands. </description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON621</link>
+      <guid isPermaLink="false">2026-DON621</guid>
+      <pubDate>Fri, 25 Sep 2026 15:30:18 GMT</pubDate>
+      <description>Since the last Disease Outbreak News was published on 11 September 2026, the Bundibugyo virus outbreak in the Democratic Republic of the Congo has expanded further, with two additional health zones affected. These include Bulu health zone in a new province, Sud Ubangi, located on the north-west part of the country and Dungu health zone in Haut-Uélé province, bordering South Sudan. This brings the total number of affected health zones to 63 across seven provinces out of 26 provinces of the country: Bas-Uélé, Haut-Uélé, Ituri, North Kivu, South Kivu, Sud Ubangi and Tshopo. This latest geographic expansion increases the risk of cross-border transmission. 
+
+As of 23 September 2026, the Democratic Republic of the Congo has reported 7890 confirmed cases, including 3799 deaths, resulting in a crude case fatality ratio (CFR) of 48.1%.  
+
+At the national level, the number of new cases reported each day remains high. However, the situation varies across the country, with some provinces and health zones experiencing much higher levels of transmission than others.  
+
+The continuously high CFR, and especially the continuous high rate of deaths occurring in communities, highlights the seriousness of the disease and the persistent challenges in timely case detection and access to early and adequate patient care. These delays can contribute to preventable illness and deaths among people in affected and newly affected areas, while also allowing transmission to continue within households, communities, and healthcare settings. </description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON617</link>
+      <guid isPermaLink="false">2026-DON617</guid>
+      <pubDate>Thu, 10 Sep 2026 08:52:02 GMT</pubDate>
+      <description>Since the last Disease Outbreak News was published on 28 August 2026, the Bundibugyo virus outbreak in the Democratic Republic of the Congo has expanded to one additional health zone, Kayna, in North Kivu. This increase brings the total number of affected health zones to 61 across six out of 26 provinces of the country: Bas-Uélé, Haut-Uélé, Ituri, North Kivu, South Kivu, and Tshopo.
+As of 7 September 2026, the Democratic Republic of the Congo has reported 6757 confirmed cases, including 3267 deaths, resulting in a crude case fatality ratio (CFR) of 48.3%. The transmission dynamics remain variable across affected locations, with evidence of ongoing geographical expansion and sustained increase in cases in some health zones. The continuously high CFR highlights the seriousness of the disease and persistent challenges in timely case detection, access to early and adequate patient care, and effective interruption of transmission. Delayed detection of cases continues to increase the risk of further spread within households, communities, and healthcare settings.</description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON616</link>
+      <guid isPermaLink="false">2026-DON616</guid>
+      <pubDate>Fri, 28 Aug 2026 15:31:07 GMT</pubDate>
+      <description>Since the last Disease Outbreak News was published on 14 August 2026, the outbreak has spread from 54 to 60 health zones. The number of affected provinces stands at six out of 26 provinces of the country: Bas-Uélé, Haut-Uélé, Ituri, North Kivu, South Kivu, and Tshopo. Six additional health zones reported cases since the last update - Ganga and Viadana health zones in Bas-Uélé province, Biena, Manguredjipa, and Mutwanga in North Kivu, and Tshopo health zone in Tshopo province.  
+
+As of 26 August 2026, a total of 5794 confirmed cases, including 2786 deaths, have been reported, corresponding to a crude case fatality ratio (CFR) of 48.1%. These figures demonstrate a substantial increase in the scale and geographic extent of the outbreak over the past three months. The crude case fatality ratio of 48% underscores the severity of the disease and ongoing challenges related to timely case detection, access to and quality of clinical care, and effective interruption of viral transmission. Delays in recognizing cases increase the likelihood of onward transmission within households, communities and healthcare facilities.   
+
+The outbreak remains a public health emergency of international concern, following the advice of Emergency Committee meeting convened on 18 August. </description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON615</link>
+      <guid isPermaLink="false">2026-DON615</guid>
+      <pubDate>Fri, 14 Aug 2026 15:54:20 GMT</pubDate>
+      <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo is in a phase of intense transmission. It is the largest Ebola outbreak ever reported in the country and expanding faster than any previous Ebola outbreak. The epidemic is increasingly characterized by sustained transmission within interconnected geographic clusters. Initially confined to the Mongbwalu health zone in Ituri Province, the outbreak has now expanded to 54 health zones across six provinces (Ituri, North Kivu, South Kivu, Haut-Uélé, Tshopo, and Bas-Uélé). The most recently affected Bas-Uélé province recorded one confirmed case in Buta health zone with travel history to Haut-Uélé and onset of symptoms on 4 August. 
+
+As of 12 August 2026, a total of 4665 confirmed cases, including 2184 deaths, have been reported, corresponding to a crude case fatality ratio (CFR) of 46.8%. The ongoing rise in cases, broader geographic spread, and continued high mortality demonstrate the rapidly changing scope of this public health emergency of international concern. During the most recent reporting week (epidemiological week 32, 3 to 9 August 2026), the highest weekly number of reported cases (579) and deaths (304) were recorded, highlighting the exceptional pace of transmission. 
+
+The ongoing humanitarian crisis, compounded by insecurity, population displacement and mobility, and cross-border movements, continues to pose significant challenges to response efforts and increase the risk of further geographical spread. National authorities in the Democratic Republic of the Congo, continue to implement extensive response measures in collaboration with WHO and partners. However, a substantial scaling up of response activities is underway to get ahead of the outbreak. Following their missions to the Democratic Republic of the Congo, WHO’s Director-General and Regional Director for Africa, and the Director General of Africa CDC, highlighted surveillance activities and closer work with communities as priority areas. Expanding the number of treatment centers, across more areas, is underway, along with training for the health and care workers to staff them.  
+
+France has reported no secondary transmission following an imported case detected on 24 June 2026. As of 14 August, 41 days had passed since the patient’s discharge on 4 July, with no additional confirmed cases reported.  
+
+In Uganda the most recent imported case was discharged from a treatment centre on 16 July, and the 42-day enhanced monitoring period will cease on 27 August. 
+
+Uganda remains at risk of BVD re-introduction due to ongoing transmission in neighbouring Democratic Republic of the Congo and is undertaking heightened surveillance activities given continued population movement and the risk of cross-border transmission. A regional preparedness and prioritization framework continues to guide readiness and response activities across the African Region. </description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON614</link>
+      <guid isPermaLink="false">2026-DON614</guid>
+      <pubDate>Sat, 01 Aug 2026 10:46:53 GMT</pubDate>
+      <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo is intensifying, with sustained transmission and continued increases in reported cases and deaths. Initially confined to the Mongbwalu health zone in Ituri Province, over the last two months, the outbreak has expanded to five provinces (Ituri, North Kivu, South Kivu, Haut-Uélé and Tshopo), now affecting 49 health zones. 
+The outbreak is now the largest Ebola outbreak ever reported in the Democratic Republic of the Congo. As of 30 July 2026, a total of 3605 confirmed cases, including 1587 deaths, have been reported, corresponding to a crude case fatality ratio (CFR) of 44%. The continued increase in cases, expanding geographic spread, and persistently high mortality underscore the rapidly evolving nature of this public health emergency. During the most recent complete reporting week (epidemiological week 30), the highest weekly number of reported cases (567) and deaths (296) to date were recorded, underscoring the exceptional pace of transmission.
+The convergence of insecurity, population displacement and mobility, and cross-border movements complicate response operations and increase the risk of further geographical spread. National authorities in the Democratic Republic of the Congo, in collaboration with WHO and partners, continue to implement extensive response measures, however, a substantial scaling up of response activities is needed to get ahead of the outbreak. A regional preparedness and prioritization framework continues to guide readiness and response activities across the African Region.
+The confirmed BVD case reported in France on 24 June 2026 following deployment to support the outbreak in the Democratic Republic of the Congo recovered and was discharged on 4 July 2026 after two consecutive negative PCR test results. No secondary transmission has been identified, and all five flight contacts, as well as those listed in the Democratic Republic of the Congo completed their 21-day follow-up without developing symptoms. As of 1 August 2026, France has not reported any additional confirmed BVD cases for 28 days since the patient's discharge. 
+On 28 July, the Ministry of Health of Uganda declared the end of the BVD outbreak in the country, following 42 days without a new confirmed locally transmitted case after the last confirmed case was discharged from care on 16 June 2026.  The most recent imported case was discharged from a treatment centre on 16 July after two negative tests results. Following international guidance WHO will be monitoring the situation for 42 days from this date to ensure no chains of transmission have been missed. Uganda remains at risk of imported cases and re-introduction of BVD, due to ongoing transmission in neighbouring Democratic Republic of the Congo. WHO reiterates the need to maintain heightened surveillance, preparedness and control measures, particularly in view of continued population movement and the risk of cross-border transmission.</description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo &amp; Uganda</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON613</link>
+      <guid isPermaLink="false">2026-DON613</guid>
+      <pubDate>Fri, 17 Jul 2026 16:51:09 GMT</pubDate>
+      <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo remains active, with sustained transmission driving increases in reported cases and deaths. As of 15 July 2026, a cumulative total of 2124 confirmed cases, including 828 deaths, have been reported from the Democratic Republic of the Congo. On 13 July 2026, German authorities informed WHO of a laboratory-confirmed case of Ebola disease caused by Bundibugyo virus in a humanitarian worker from the United States of America who was medically evacuated from the Democratic Republic of the Congo. This is the second United States citizen to be treated in Germany, reflecting the ongoing international response efforts. 
+
+In Uganda no new cases have been reported since 21 June 2026. The most recent case was discharged from the treatment centre on 16 July after two negative tests results. The country has therefore begun the 42-day period of enhanced surveillance required before the end of the outbreak can be declared.  
+
+National authorities in Uganda and the Democratic Republic of the Congo, in collaboration with WHO and partners, continue to implement extensive response measures. A regional preparedness and prioritization framework continues to guide readiness activities across the African Region. </description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo &amp; Uganda</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON612</link>
+      <guid isPermaLink="false">2026-DON612</guid>
+      <pubDate>Fri, 03 Jul 2026 15:31:57 GMT</pubDate>
+      <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues to evolve rapidly, with sustained transmission and increasing numbers of reported cases. As of 1 July, a cumulative of 1460 confirmed cases, including 452 deaths, have been reported from the Democratic Republic of the Congo. As of 2 July, Uganda has reported 20 confirmed cases including two deaths, as well as one probable case who has died. In addition, on 24 June 2026, French authorities notified WHO of a laboratory-confirmed case of Ebola disease caused by Bundibugyo virus in a medical doctor returning from the Democratic Republic of the Congo.
+In Uganda, the outbreak remains epidemiologically linked to transmission originating in the Democratic Republic of the Congo, with evidence of both imported infections and secondary transmission among contacts and healthcare workers. Uganda has not reported any new cases since 21 June 2026.
+National authorities in the two affected countries, in collaboration with WHO and partners, are implementing an extensive set of response measures. A regional preparedness and prioritization framework continues to guide readiness activities across the African Region.</description>
+    </item>
+    <item>
+      <title>Hantavirus outbreak linked to cruise ship travel, Multi-locations</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611</link>
+      <guid isPermaLink="false">2026-DON611</guid>
+      <pubDate>Thu, 02 Jul 2026 18:27:48 GMT</pubDate>
+      <description>This is the fifth Disease Outbreak News posting on the Andes hantavirus (ANDV) outbreak linked to the cruise ship M/V Hondius. The outbreak identification followed the notification to the World Health Organization (WHO) on 2 May 2026 of severe acute respiratory illness cases onboard. Since the previous Disease Outbreak News was published on 28 May 2026, one of the probable cases from Tristan da Cunha, an Overseas Territory of the United Kingdom of Great Britain and Northern Ireland (hereafter referred to as the United Kingdom), was laboratory confirmed. 
+
+As of 2 July, a total of 13 cases, including three deaths, have been notified (case fatality ratio 23%). Twelve cases have been laboratory-confirmed for ANDV infection, and one is a probable case. All confirmed cases are among individuals who travelled onboard the M/V Hondius. Among the ten cases admitted to hospitals, eight have recovered and have been discharged, while two are still undergoing medical treatment.
+
+All identified contacts have completed the 42 day follow-up period by local health authorities in line with WHO guidance. The completion of the contact follow up without detection of additional secondary cases demonstrates effective interruption of transmission and confirms outbreak containment.
+
+This outbreak no longer poses a public health risk and no further related transmission is expected. 
+</description>
+    </item>
+    <item>
+      <title>Nipah virus disease - India</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON609</link>
+      <guid isPermaLink="false">2026-DON609</guid>
+      <pubDate>Thu, 25 Jun 2026 15:43:28 GMT</pubDate>
+      <description>On 11 June 2026, the Kerala State Health Department confirmed one laboratory confirmed case of Nipah virus (NiV) infection in Kozhikode district, Kerala State, India. 
+The case is an adult male who developed symptoms on 30 May 2026 and was hospitalized on 10 June 2026. He presented with neurological manifestations and at the time of reporting is on ventilatory support in an intensive care unit (ICU).
+As of 18 June 2026, a total of 104 contacts had been identified and were under monitoring, including health and care workers, with no reported secondary cases to date.
+NiV is a zoonotic disease transmitted to humans through infected animals, or through consumption of fruits or fruit products, such as raw date palm juice contaminated with the saliva, urine, or excreta of infected bats, as well as close contact with infected individuals. 
+
+The current event involves a single confirmed case, with no secondary transmission identified to date. Public health measures are in place, including isolation, contact tracing, and enhanced surveillance. However, as the source of infection has not yet been identified and given the known presence of animal reservoirs, additional cases cannot be excluded.</description>
+    </item>
+    <item>
+      <title>Yellow fever - Global</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON610</link>
+      <guid isPermaLink="false">2026-DON610</guid>
+      <pubDate>Wed, 24 Jun 2026 15:23:22 GMT</pubDate>
+      <description>Yellow fever is a viral disease found in areas of Africa and the Americas, spread by infected mosquitoes. Following an increase of cases in the Americas in 2025, transmission activity remained into 2026. From 1 January to 26 May 2026, six countries reported a total of 79 human infections along with multiple epizootics, indicating active sylvatic circulation. In Africa, sustained activity continued across parts of the region, affecting 13 high-risk countries (as per classification in the Eliminate Yellow fever Epidemics (EYE) Strategy). From January to May 2026, three countries in Africa reported 16 confirmed human cases, with an additional 32 suspected cases under investigation in five other countries.  
+The recent rapid risk assessment assessed geographical variations in vaccination coverage, evidence of viral circulation, and the presence of competent vectors, concluding that unvaccinated populations in countries or areas with a history of yellow fever transmission remain at greatest risk. Transmission dynamics are further influenced by seasonal ecological factors, particularly rainfall, temperature, and mosquito abundance.  
+Outbreaks reported from October 2025 through May 2026 in countries or areas with a history of yellow fever transmission were generally consistent with seasonal patterns or reflected gaps in immunization coverage. In contrast, cases detected in previously unaffected areas suggest viral introduction and an increased risk of urban transmission. No imported cases were detected outside the two affected WHO regions, but expanding vector suitability, rapid urbanization, climate shifts, and increased mobility continue to create conditions conducive to international spread.
+WHO emphasizes the importance of active surveillance, timely laboratory testing, cross-border coordination, and information sharing. Vaccination remains the primary means for the prevention and control of yellow fever. WHO continues to support countries in expanding vaccination coverage through routine immunization programmes and preventive vaccination campaigns to enhance population immunity and reduce the risk of outbreaks.</description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo &amp; Uganda</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON608</link>
+      <guid isPermaLink="false">2026-DON608</guid>
+      <pubDate>Fri, 19 Jun 2026 12:51:03 GMT</pubDate>
+      <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues to evolve rapidly, with sustained transmission and increasing numbers of reported cases. As of 17 June, a cumulative of 896 confirmed cases, including 232 deaths, have been reported from the Democratic Republic of the Congo. As of 18 June, Uganda has reported 19 confirmed cases including two deaths, as well as one probable case who has died. 
+In Uganda, the outbreak remains epidemiologically linked to transmission originating in the Democratic Republic of the Congo, with evidence of both imported infections and secondary transmission among contacts and healthcare workers. Uganda has not reported any new cases since 5 June 2026.
+National authorities in the two affected countries, in collaboration with WHO and partners, are implementing an extensive set of response measures. A regional preparedness and prioritization framework continues to guide readiness activities across the African Region.</description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo &amp; Uganda</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON607</link>
+      <guid isPermaLink="false">2026-DON607</guid>
+      <pubDate>Sat, 13 Jun 2026 08:15:15 GMT</pubDate>
+      <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues to evolve rapidly, with increasing case numbers and geographic spread. As of 10 June, a cumulative of 676 confirmed cases, including 136 deaths, have been reported from the Democratic Republic of the Congo. As of 11 June, Uganda has reported 19 confirmed cases including two deaths, as well as one probable case who has died. 
+In Uganda, the outbreak remains epidemiologically linked to transmission originating in the Democratic Republic of the Congo, with evidence of both imported infections and secondary transmission among contacts and healthcare workers. Uganda has not reported any new cases in the past six days. 
+National authorities in the two affected countries, in collaboration with WHO and partners, are implementing a comprehensive package of response measures. A regional preparedness and prioritization framework continues to guide readiness activities across the African Region.</description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo &amp; Uganda</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON606</link>
+      <guid isPermaLink="false">2026-DON606</guid>
+      <pubDate>Mon, 08 Jun 2026 13:12:23 GMT</pubDate>
+      <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues to evolve rapidly, with increasing case numbers, geographic spread, and cross-border transmission to Uganda. As of 6 June, a total of 515 confirmed cases, with 91 deaths among these confirmed cases, have been reported from the Democratic Republic of the Congo; Uganda has reported 19 confirmed cases including two deaths, as well as one probable case who has died. 
+In Uganda, the outbreak remains epidemiologically linked to transmission originating in the Democratic Republic of the Congo, with evidence of both imported infections and secondary transmission among contacts and healthcare workers. 
+National authorities, in collaboration with WHO and partners, are undertaking a wide-ranging package of response measures. 
+On 5 June, the Africa Centres for Disease Control and Prevention (Africa CDC) and WHO, together with partners, launched a joint Ebola continental preparedness and response plan, with an ask of US$ 518 million to support African countries to prepare for, rapidly detect and respond to the outbreak.</description>
+    </item>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo &amp; Uganda</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON605</link>
+      <guid isPermaLink="false">2026-DON605</guid>
+      <pubDate>Fri, 29 May 2026 15:43:01 GMT</pubDate>
+      <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo and Uganda continues to evolve rapidly, with increasing case numbers, geographic spread, and ongoing cross-border transmission. As of 27 May, a total of 906 suspected cases and 223 deaths among suspected cases have been reported in the Democratic Republic of the Congo. As of 29 May, a total of 134 confirmed cases, including nine in Uganda, with 18 deaths among the confirmed cases, have been reported across both countries. This is an additional 49 confirmed cases, eight confirmed deaths, 160 suspected cases and 47 suspected deaths since the last update on 21 May. In addition, there is one confirmed case, an individual from the United States of America, who had treated patients in the Democratic Republic of the Congo and is currently receiving care in Germany. 
+In the Democratic Republic of the Congo, transmission is concentrated in Ituri, as well as North Kivu and South Kivu provinces, with challenges in contact tracing and follow-up, insecurity, inadequate isolation, care, and referral systems for patients complicating response efforts. 
+National authorities, in collaboration with WHO and partners, are implementing response measures including deployment of rapid response teams, delivery of medical supplies, strengthened surveillance, laboratory confirmation, infection prevention and control, the set-up of safe and optimized treatment centers, and community engagement.</description>
+    </item>
+    <item>
+      <title>Hantavirus outbreak linked to cruise ship travel, Multi-locations</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON604</link>
+      <guid isPermaLink="false">2026-DON604</guid>
+      <pubDate>Thu, 28 May 2026 14:43:00 GMT</pubDate>
+      <description>This is the fourth Disease Outbreak News report on the Andes hantavirus outbreak linked to cruise ship travel, following the notification to the World Health Organization (WHO) on 2 May 2026 of severe respiratory illness cases aboard M/V Hondius, a cruise ship. Since the last DON was published on 13 May, three additional confirmed cases were reported, from Canada, the Netherlands, and Spain. The previously reported inconclusive case from the United States of America was subsequently determined to be negative following further laboratory testing and has been removed from the total case count. All cases to date have been passengers or crew members on the ship. As of 27 May, a total of 13 cases, including three deaths, have been reported (case fatality ratio 23%). Eleven cases have been laboratory-confirmed for Andes virus (ANDV) infection, and two are probable cases. Given the long incubation period of up to six weeks, it is not unexpected that cases continue to be reported until the end of the six weeks since last exposure. 
+
+Through the International Health Regulations (2005) (IHR) channels, National IHR Focal Points (NFPs) have all been informed and are supporting international contact tracing and monitoring efforts. WHO has assessed the risk posed by this event to the global population as low and will continue to monitor the epidemiological situation and update the risk assessment as needed. </description>
+    </item>
+  </channel>
+</rss>
