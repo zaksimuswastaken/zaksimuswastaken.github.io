@@ -1,0 +1,123 @@
+#!/usr/bin/env python3
+"""Build RSS feeds from Gwern.net's "newest" page.
+
+Gwern stopped cross-posting his newsletter to Substack in 2021, and his site
+has no feed. Its /doc/newest/ page lists his newest writings ("Gwern"
+section) and newest annotated links ("Links" section). This script turns
+each section into its own feed.
+
+Undated items get the date this script first saw them, kept in a small state
+file, so items don't re-sort or re-appear. If parsing finds nothing, it exits
+with an error and leaves existing feeds untouched.
+
+Usage: gwern_newest_to_rss.py OUTDIR [--input saved.html] [--debug]
+"""
+import json, os, re, sys, html, urllib.request
+from datetime import datetime, timezone
+from email.utils import format_datetime
+from xml.sax.saxutils import escape
+
+PAGE = "https://gwern.net/doc/newest/index"
+SITE = "https://zaksimuswastaken.github.io/feeds/"
+FEEDS = {
+    "gwern": ("gwern-writings.xml", "Gwern.net: newest writings (unofficial feed)",
+              "New and updated essays on Gwern.net, from its newest-links page."),
+    "links": ("gwern-links.xml", "Gwern.net: newest annotated links (unofficial feed)",
+              "Papers and pages Gwern has newly annotated, from Gwern.net's newest-links page."),
+}
+
+
+def load(argv):
+    if "--input" in argv:
+        return open(argv[argv.index("--input") + 1], encoding="utf-8").read()
+    req = urllib.request.Request(PAGE, headers={"User-Agent": "zaksimuswastaken.github.io feed builder"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def section(page, name):
+    """Return the HTML of the section whose id or heading is `name`."""
+    m = re.search(r'<section[^>]*\bid="%s"[^>]*>' % name, page, re.I)
+    if not m:
+        m = re.search(r"<h[1-3][^>]*>\s*(?:<a[^>]*>)?\s*%s\s*(?:</a>)?\s*</h[1-3]>" % name, page, re.I)
+    if not m:
+        return ""
+    start = m.end()
+    others = [n for n in ("see-also", "gwern", "links", "miscellaneous", "link-bibliography", "backlinks", "similars") if n != name]
+    nxt = re.search(r'<section[^>]*\bid="(?:%s)"' % "|".join(others), page[start:], re.I)
+    if not nxt:
+        nxt = re.search(r"<h[1-3][^>]*>\s*(?:<a[^>]*>)?\s*(?:%s)\s*(?:</a>)?\s*</h[1-3]>"
+                        % "|".join(o.replace("-", " ") for o in others), page[start:], re.I)
+    return page[start: start + nxt.start()] if nxt else page[start:]
+
+
+def items(sec):
+    out, seen = [], set()
+    # each list item: take its first link
+    for li in re.findall(r"(?is)<li[^>]*>(.*?)</li>", sec):
+        a = re.search(r'(?is)<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', li)
+        if not a:
+            continue
+        href, title = a.group(1), html.unescape(re.sub(r"<[^>]+>", "", a.group(2))).strip()
+        if not title or href.startswith("#"):
+            continue
+        if href.startswith("/"):
+            href = "https://gwern.net" + href
+        if href in seen:
+            continue
+        seen.add(href)
+        rest = html.unescape(re.sub(r"(?s)<[^>]+>", " ", li[a.end():]))
+        rest = re.sub(r"\s+", " ", rest).strip(" ,:–—-")[:300]
+        d = re.search(r"(20\d\d)-(\d\d)-(\d\d)", href)
+        out.append(dict(href=href, title=title, extra=rest,
+                        date=datetime(int(d[1]), int(d[2]), int(d[3]), tzinfo=timezone.utc) if d else None))
+    return out
+
+
+def main(argv):
+    outdir = argv[1]
+    page = load(argv)
+    state_path = os.path.join(outdir, "gwern-state.json")
+    state = json.load(open(state_path)) if os.path.exists(state_path) else {}
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+    total = 0
+    for key, (fname, title, desc) in FEEDS.items():
+        its = items(section(page, key))
+        if "--debug" in argv:
+            print(key, len(its))
+            for i in its[:5]:
+                print("  ", i["title"][:70], "|", i["href"][:70], "|", i["date"], "|", i["extra"][:60])
+        if not its:
+            print(f"warning: no items in section {key}")
+            continue
+        total += len(its)
+        for i in its:
+            if i["date"] is None:
+                i["date"] = datetime.fromisoformat(state.setdefault(i["href"], now.isoformat()))
+            else:
+                state.setdefault(i["href"], i["date"].isoformat())
+        its.sort(key=lambda i: i["date"], reverse=True)
+        body = "\n".join(
+            "    <item>\n"
+            f"      <title>{escape(i['title'])}</title>\n"
+            f"      <link>{escape(i['href'])}</link>\n"
+            f"      <guid isPermaLink=\"true\">{escape(i['href'])}</guid>\n"
+            f"      <pubDate>{format_datetime(i['date'], usegmt=True)}</pubDate>\n"
+            f"      <description>{escape(i['extra'])}</description>\n"
+            "    </item>" for i in its)
+        xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n  <channel>\n'
+               f"    <title>{escape(title)}</title>\n    <link>{PAGE}</link>\n"
+               f"    <description>{escape(desc)} Not affiliated with Gwern.net.</description>\n"
+               f'    <atom:link href="{SITE}{fname}" rel="self" type="application/rss+xml"/>\n'
+               f"    <language>en</language>\n    <lastBuildDate>{format_datetime(its[0]['date'], usegmt=True)}</lastBuildDate>\n"
+               + body + "\n  </channel>\n</rss>\n")
+        open(os.path.join(outdir, fname), "w", encoding="utf-8").write(xml)
+        print(f"wrote {len(its)} items to {fname}")
+    if not total:
+        sys.exit("no items parsed; leaving existing feeds unchanged")
+    json.dump(state, open(state_path, "w"), indent=0, sort_keys=True)
+
+
+if __name__ == "__main__":
+    main(sys.argv)
