@@ -20,7 +20,7 @@ jobs:
         run: python3 scripts/sep_new_to_rss.py feeds/sep-new.xml
       - name: Gwern.net newest writings and links
         if: always()
-        run: python3 scripts/gwern_newest_to_rss.py feeds --debug
+        run: python3 scripts/gwern_newest_to_rss.py feeds --structure
       - name: Commit if anything changed
         if: always()
         run: |

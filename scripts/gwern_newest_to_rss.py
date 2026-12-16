@@ -77,6 +77,15 @@ def items(sec):
 def main(argv):
     outdir = argv[1]
     page = load(argv)
+    if "--structure" in argv:
+        print("page length", len(page))
+        print("sections:", re.findall(r'<section[^>]*\bid="([^"]+)"', page)[:40])
+        print("headings:", [re.sub("<[^>]+>", "", h)[:40] for h in re.findall(r"(?is)<h[1-3][^>]*>.*?</h[1-3]>", page)][:40])
+        i = page.find("Gwern", page.find("<body"))
+        for key in ("id=\"gwern\"", ">Gwern<", "id=\"links\"", ">Links<"):
+            j = page.find(key); print(key, j)
+            if j > 0: print(repr(page[j-200:j+1200]))
+        return
     state_path = os.path.join(outdir, "gwern-state.json")
     state = json.load(open(state_path)) if os.path.exists(state_path) else {}
     now = datetime.now(timezone.utc).replace(microsecond=0)
