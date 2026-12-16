@@ -52,24 +52,35 @@ def section(page, name):
 
 
 def items(sec):
+    """Each item is a level-2 <section> headed by: “Title”, Author(s) Year."""
     out, seen = [], set()
-    # each list item: take its first link
-    for li in re.findall(r"(?is)<li[^>]*>(.*?)</li>", sec):
-        a = re.search(r'(?is)<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', li)
+    for body in re.findall(r'(?is)<section[^>]*class="level2"[^>]*>(.*?)</section>', sec):
+        h2 = re.search(r"(?is)<h2[^>]*>(.*?)</h2>", body)
+        if not h2:
+            continue
+        head = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", h2.group(1)))).strip()
+        m = re.match(r"[“\"](.+?)[”\"]\s*,\s*(.*\b(1[89]\d\d|20\d\d)\w?)\s*$", head)
+        if not m:          # no “Title”, Author Year byline: author homepages etc.
+            continue
+        title, byline = m.group(1).strip(), m.group(2).strip()
+        rest = body[h2.end():]
+        a = re.search(r'(?is)<a[^>]+href="([^"]+)"', rest)
         if not a:
             continue
-        href, title = a.group(1), html.unescape(re.sub(r"<[^>]+>", "", a.group(2))).strip()
-        if not title or href.startswith("#"):
+        href = a.group(1)
+        if href in ("/todo",) or href.startswith("#"):
             continue
         if href.startswith("/"):
             href = "https://gwern.net" + href
         if href in seen:
             continue
         seen.add(href)
-        rest = html.unescape(re.sub(r"(?s)<[^>]+>", " ", li[a.end():]))
-        rest = re.sub(r"\s+", " ", rest).strip(" ,:–—-")[:300]
+        text = re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " ", rest))).strip()
+        if text.startswith(title):
+            text = text[len(title):].strip()
+        desc = byline + (". " + text[:400] if text else "")
         d = re.search(r"(20\d\d)-(\d\d)-(\d\d)", href)
-        out.append(dict(href=href, title=title, extra=rest,
+        out.append(dict(href=href, title=title, extra=desc,
                         date=datetime(int(d[1]), int(d[2]), int(d[3]), tzinfo=timezone.utc) if d else None))
     return out
 
