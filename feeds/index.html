@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+
+
+
+
+<head>
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-DT09DF93J5"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		
+		gtag('config', 'G-DT09DF93J5');
+	</script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- embed metadata -->
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="custom rss feeds">
+	<meta property="og:description" content="rss feeds for sites that don't have one, set up with claude">
+
+	<link rel="stylesheet" href="../00000OldBone.css">
+
+	<title>custom rss feeds</title>
+</head>
+
+
+
+
+
+<body>
+	<header>
+		<p><a href="../index.html"><i>back to home</i></a></p>
+
+		<h1>custom rss feeds <span style="font-size: 50%">i had claude set up</span></h1>
+	</header>
+
+	<p>some sites publish things i want to follow but don't offer an rss feed. these are feeds i had claude build for them. a scheduled job on github checks each source every few hours and rewrites the feed when something new shows up. paste a feed link into any rss reader to subscribe.</p>
+
+	<p>these are unofficial. i'm not affiliated with any of the sources, and if a feed looks wrong, the source's own page is the one to trust.</p>
+
+	<h2>feeds</h2>
+		<ul>
+			<li><b>WHO Disease Outbreak News</b>: the world health organization's notices about confirmed or suspected outbreaks. WHO only publishes these as raw data, so this converts them into a feed.
+				<br>feed: <a href="./who-outbreaks.xml">who-outbreaks.xml</a> | source: <a href="https://www.who.int/emergencies/disease-outbreak-news">who.int</a> | checked every 6 hours | added 2026-12</li>
+		</ul>
+
+	<h2>how it works</h2>
+	<p>each feed is a small python script in this site's <a href="https://github.com/zaksimuswastaken/zaksimuswastaken.github.io">github repository</a> (in <code>scripts/</code>), run on a schedule by github actions. if a source can't be reached, the old feed stays up rather than going blank.</p>
+</body>
+
+
+
+
+
+<footer>
+	<hr>
+	<a href="https://www.youtube.com/@ZAKS1MUS">YouTube</a>
+	<br><a href="https://www.twitter.com/ZAKS1MUS">X (Twitter)</a> | <a href="https://old.reddit.com/user/zaks1mus">Reddit</a>
+	<br><a href="mailto:z4ksimus@gmail.com">z4ksimus@gmail.com</a> | <a href="https://discord.com/users/138312860722790400">Discord</a>
+</footer>
+
+
+
+
+
+</html>
