@@ -100,6 +100,9 @@
   "snapshot_date": "20261116120925"
  },
  "https://en.wikisource.org/wiki/On_the_shortness_of_life": {
+  "dead": false,
+  "last_check": "2026-12-17",
+  "last_status": 200,
   "posts": [
    "00003believingindeath.html"
   ],
@@ -107,6 +110,9 @@
   "snapshot_date": "20260810173207"
  },
  "https://en.wikisource.org/wiki/The_Death_of_Ivan_Ilych": {
+  "dead": false,
+  "last_check": "2026-12-17",
+  "last_status": 200,
   "posts": [
    "00003believingindeath.html"
   ],
@@ -194,11 +200,19 @@
  },
  "https://search.worldcat.org/search?q=Blood%20Meridian%20McCarthy": {
   "capture_requested": "2026-12-17",
+  "dead": false,
+  "last_check": "2026-12-17",
+  "last_status": 200,
   "posts": [
    "00001lucidloquaciousness.html"
-  ]
+  ],
+  "snapshot": "https://web.archive.org/web/20261217165658/https://search.worldcat.org/search?q=Blood%20Meridian%20McCarthy",
+  "snapshot_date": "20261217165658"
  },
  "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long": {
+  "dead": false,
+  "last_check": "2026-12-17",
+  "last_status": 200,
   "posts": [
    "00003believingindeath.html"
   ],
@@ -208,7 +222,7 @@
  "https://strangecities.substack.com/p/decomposing-agency": {
   "dead": false,
   "last_check": "2026-12-17",
-  "last_status": 403,
+  "last_status": 200,
   "posts": [
    "00007ComponentsofAgency.html"
   ],
@@ -286,6 +300,8 @@
   "snapshot_date": "20261204224457"
  },
  "https://www.youtube.com/watch?v=-9uHBEGpJm4": {
+  "channel": "Tony Robbins",
+  "channel_url": "https://www.youtube.com/@TonyRobbinsLive",
   "dead": false,
   "last_check": "2026-12-17",
   "last_status": 200,
@@ -293,9 +309,12 @@
    "00001lucidloquaciousness.html"
   ],
   "snapshot": "https://web.archive.org/web/20260211161458/https://www.youtube.com/watch?v=-9uHBEGpJm4",
-  "snapshot_date": "20260211161458"
+  "snapshot_date": "20260211161458",
+  "title": "How to Build Rapport | Tony Robbins"
  },
  "https://www.youtube.com/watch?v=7UoNExrfJ4Q": {
+  "channel": "Bafael",
+  "channel_url": "https://www.youtube.com/@Bafael",
   "dead": false,
   "last_check": "2026-12-17",
   "last_status": 200,
@@ -303,9 +322,12 @@
    "00009FightingGameTriangles.html"
   ],
   "snapshot": "https://web.archive.org/web/20260104195721/https://www.youtube.com/watch?v=7UoNExrfJ4Q",
-  "snapshot_date": "20260104195721"
+  "snapshot_date": "20260104195721",
+  "title": "SF3 Primer: Okizeme"
  },
  "https://www.youtube.com/watch?v=JzS96auqau0": {
+  "channel": "Evo Events",
+  "channel_url": "https://www.youtube.com/@EvoEvents",
   "dead": false,
   "last_check": "2026-12-17",
   "last_status": 200,
@@ -313,9 +335,12 @@
    "00009FightingGameTriangles.html"
   ],
   "snapshot": "https://web.archive.org/web/20261211025549/https://www.youtube.com/watch?v=JzS96auqau0",
-  "snapshot_date": "20261211025549"
+  "snapshot_date": "20261211025549",
+  "title": "Official Evo Moment #37, Daigo vs Justin Evo 2004 in HD"
  },
  "https://www.youtube.com/watch?v=Y0CLzbUV-eo": {
+  "channel": "The Death Rosenstock Sanctuary",
+  "channel_url": "https://www.youtube.com/@thedeathrosenstocksanctuar8895",
   "dead": false,
   "last_check": "2026-12-17",
   "last_status": 200,
@@ -323,9 +348,12 @@
    "00002dogsandgods.html"
   ],
   "snapshot": "https://web.archive.org/web/20230120021639/https://www.youtube.com/watch?v=Y0CLzbUV-eo",
-  "snapshot_date": "20230120021639"
+  "snapshot_date": "20230120021639",
+  "title": "Jeff Rosenstock - Nausea"
  },
  "https://www.youtube.com/watch?v=j8zsRJpY0mw": {
+  "channel": "Gabriel Lima (MamotromicO)",
+  "channel_url": "https://www.youtube.com/@MamotromicO",
   "dead": false,
   "last_check": "2026-12-17",
   "last_status": 200,
@@ -333,6 +361,7 @@
    "00002dogsandgods.html"
   ],
   "snapshot": "https://web.archive.org/web/20250824214625/https://www.youtube.com/watch?v=j8zsRJpY0mw",
-  "snapshot_date": "20250824214625"
+  "snapshot_date": "20250824214625",
+  "title": "Pathologic HD Classic Intro."
  }
 }
