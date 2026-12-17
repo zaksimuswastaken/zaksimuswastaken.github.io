@@ -311,6 +311,7 @@ async function tStandardEbooks(q) {
   const titleCase = t => t.split('_').map(part => part.split('-').map((w, i) => i && SMALL.test(w) ? w : w.charAt(0).toUpperCase() + w.slice(1)).join(' ')).join(' & ');
   for (const a of doc.querySelectorAll('a[href^="/ebooks/"]')) {
     // /ebooks/<author>/<title>, plus /<translator> for translations; not download links.
+    if (a.closest('li.not-pd')) continue; // placeholder page: not yet public domain in the US
     const m = a.getAttribute('href').match(/^\/ebooks\/([^/?#]+)\/([^/?#]+)(?:\/([^/?#]+))?\/?$/);
     if (!m || /^(downloads|text)$/.test(m[3] || '')) continue;
     const href = `/ebooks/${m[1]}/${m[2]}${m[3] ? '/' + m[3] : ''}`;
