@@ -99,6 +99,20 @@
   "snapshot": "https://web.archive.org/web/20261116120925/https://en.wikipedia.org/wiki/Simulacrum",
   "snapshot_date": "20261116120925"
  },
+ "https://en.wikisource.org/wiki/On_the_shortness_of_life": {
+  "posts": [
+   "00003believingindeath.html"
+  ],
+  "snapshot": "https://web.archive.org/web/20260810173207/https://en.wikisource.org/wiki/On_the_shortness_of_life",
+  "snapshot_date": "20260810173207"
+ },
+ "https://en.wikisource.org/wiki/The_Death_of_Ivan_Ilych": {
+  "posts": [
+   "00003believingindeath.html"
+  ],
+  "snapshot": "https://web.archive.org/web/20260825194446/https://en.wikisource.org/wiki/The_Death_of_Ivan_Ilych",
+  "snapshot_date": "20260825194446"
+ },
  "https://gamefaqs.gamespot.com/ps/197339-final-fantasy-tactics/faqs/57910": {
   "dead": false,
   "last_check": "2026-12-17",
@@ -177,6 +191,19 @@
   ],
   "snapshot": "https://web.archive.org/web/20260826194305/https://scryfall.com/card/vis/137/squandered-resources",
   "snapshot_date": "20260826194305"
+ },
+ "https://search.worldcat.org/search?q=Blood%20Meridian%20McCarthy": {
+  "capture_requested": "2026-12-17",
+  "posts": [
+   "00001lucidloquaciousness.html"
+  ]
+ },
+ "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long": {
+  "posts": [
+   "00003believingindeath.html"
+  ],
+  "snapshot": "https://web.archive.org/web/20261214181637/https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long",
+  "snapshot_date": "20261214181637"
  },
  "https://strangecities.substack.com/p/decomposing-agency": {
   "dead": false,
