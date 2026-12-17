@@ -16,7 +16,7 @@ from xml.sax.saxutils import escape
 PAGE = "https://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications"
 SELF_URL = "https://zaksimuswastaken.github.io/feeds/fda-drug-safety.xml"
 ROW = re.compile(
-    r"<tr>\s*<td>\s*(\d{1,2})-(\d{1,2})-(\d{4})\s*</td>\s*<td>\s*"
+    r"<tr>\s*<td>\s*(\d{1,2})-(\d{1,2})-(\d{4}|\d{2})\s*</td>\s*<td>\s*"
     r'<a href="([^"]+)"([^>]*)>(.*?)</a>', re.S)
 TITLE = re.compile(r'title="([^"]*)"')
 
@@ -43,7 +43,8 @@ def main(argv):
         t = TITLE.search(attrs)
         title = clean(t.group(1) if t else text)
         link = href if href.startswith("http") else "https://www.fda.gov" + href
-        dt = datetime(int(y), int(m), int(d), 12, tzinfo=timezone.utc)
+        year = int(y) + (2000 if len(y) == 2 else 0)
+        dt = datetime(year, int(m), int(d), 12, tzinfo=timezone.utc)
         items.append((dt, title, link))
     if not items:
         sys.exit("no rows parsed; leaving existing feed unchanged")
