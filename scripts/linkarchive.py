@@ -9,6 +9,9 @@ links to this site excluded), this script:
   2. if there is none, asks Save Page Now to capture it
      (https://web.archive.org/save/<url>); the capture shows up on a later run.
 
+For YouTube links it also saves the video's title and channel, since the
+Wayback Machine usually keeps the page but not the video itself.
+
 With --check it also requests every link to see whether it still works, so dead
 links can be flagged on the page and listed in a report.
 
@@ -111,6 +114,25 @@ def snapshot(url):
     return None
 
 
+YOUTUBE_HOSTS = {"www.youtube.com", "youtube.com", "m.youtube.com", "youtu.be"}
+
+
+def video_identity(url):
+    """Title and channel of a YouTube video, from YouTube's oEmbed service.
+
+    Saved once, while the video still exists, so a dead link can still be
+    identified and searched for: the Wayback Machine usually keeps the page
+    but not the video.
+    """
+    q = urllib.parse.urlencode({"format": "json", "url": url})
+    try:
+        with get(f"https://www.youtube.com/oembed?{q}") as r:
+            j = json.load(r)
+        return {"title": j.get("title"), "channel": j.get("author_name"), "channel_url": j.get("author_url")}
+    except Exception:
+        return None
+
+
 def request_capture(url):
     try:
         with get(f"https://web.archive.org/save/{url}", timeout=120) as r:
@@ -156,6 +178,11 @@ def main():
     for url, posts in links.items():
         entry = db.setdefault(url, {})
         entry["posts"] = sorted(posts)
+        if urllib.parse.urlsplit(url).netloc.lower() in YOUTUBE_HOSTS and not entry.get("title"):
+            ident = video_identity(url)
+            if ident and ident.get("title"):
+                entry.update(ident)
+                print(f"  video: {ident['title']} ({ident['channel']})")
         if not entry.get("snapshot"):
             snap = snapshot(url)
             if snap:
@@ -194,7 +221,8 @@ def main():
             ok = isinstance(st, int) and st < 400
             if not ok:
                 note = "dead" if e.get("dead") else "check by hand (site may block automated checks)"
-                rows.append(f"| {url} | {st} | {note} | {', '.join(e['posts'])} | {e.get('snapshot') or 'none yet'} |")
+                what = f"{url} ({e['title']}, {e.get('channel')})" if e.get("title") else url
+                rows.append(f"| {what} | {st} | {note} | {', '.join(e['posts'])} | {e.get('snapshot') or 'none yet'} |")
         with open(REPORT, "w", encoding="utf-8") as f:
             f.write(f"# Link rot report ({now})\n\n")
             f.write(f"{len(db)} external links checked; {len(rows)} did not answer normally.\n\n")

@@ -17,8 +17,10 @@
       sup.className = 'linkarchive';
       var arc = document.createElement('a');
       arc.href = e.snapshot;
-      arc.textContent = e.dead ? '[dead link; archived copy]' : '[archived]';
-      arc.title = 'Wayback Machine copy' + (when ? ' from ' + when : '');
+      var what = e.title ? '“' + e.title + '”' + (e.channel ? ' by ' + e.channel : '') : '';
+      arc.textContent = e.dead ? (what ? '[dead video: ' + what + '; archived page]' : '[dead link; archived copy]') : '[archived]';
+      arc.title = (what ? what + '. ' : '') + 'Wayback Machine copy' + (when ? ' from ' + when : '') + (e.title ? ' (the page, usually not the video)' : '');
+      if (what && !a.title) a.title = what;
       sup.appendChild(document.createTextNode(' '));
       sup.appendChild(arc);
       a.insertAdjacentElement('afterend', sup);
