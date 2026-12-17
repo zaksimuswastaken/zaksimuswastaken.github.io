@@ -70,5 +70,12 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
       <description>Astra et al 2026</description>
     </item>
+    <item>
+      <title>Beyond Variance Components: Quantifying the Number of Needles in the Haystack</title>
+      <link>https://gwern.net/doc/statistics/power-analysis/2026-11-25-gpt62astra-beyondvariancecomponents-quantifyingnumberofneedlesinhaystacks.md.txt</link>
+      <guid isPermaLink="true">https://gwern.net/doc/statistics/power-analysis/2026-11-25-gpt62astra-beyondvariancecomponents-quantifyingnumberofneedlesinhaystacks.md.txt</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Claude-5.5-opus et al 2026. Beyond Variance Components: Quantifying the number of needles in the haystack</description>
+    </item>
   </channel>
 </rss>

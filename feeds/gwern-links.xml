@@ -6,7 +6,21 @@
     <description>Papers and pages Gwern has newly annotated, from Gwern.net's newest-links page. Not affiliated with Gwern.net.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/gwern-links.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:49:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:32:00 GMT</lastBuildDate>
+    <item>
+      <title>Fighting Aging As an Effective Altruism Cause: A Model of the Impact of the Clinical Trials of Simple Interventions</title>
+      <link>https://gwern.net/doc/longevity/2018-turchin.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/longevity/2018-turchin.pdf</guid>
+      <pubDate>Thu, 17 Dec 2026 13:32:00 GMT</pubDate>
+      <description>Turchin et al 2018. Fighting Aging as an Effective Altruism Cause: A Model of the Impact of the Clinical Trials of Simple Interventions</description>
+    </item>
+    <item>
+      <title>Underrated Reasons to Be Thankful</title>
+      <link>https://gwern.net/doc/www/dynomight.net/3cd95a6a7fb5356b25b3ec57f19d4e7e65e84374.html</link>
+      <guid isPermaLink="true">https://gwern.net/doc/www/dynomight.net/3cd95a6a7fb5356b25b3ec57f19d4e7e65e84374.html</guid>
+      <pubDate>Thu, 17 Dec 2026 13:32:00 GMT</pubDate>
+      <description>Dynomight 2021. Underrated reasons to be thankful</description>
+    </item>
     <item>
       <title>Fifty Years of Memory for Names and Faces: A Cross-Sectional Approach</title>
       <link>https://gwern.net/doc/psychology/spaced-repetition/1975-bahrick.pdf</link>
