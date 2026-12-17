@@ -21,6 +21,9 @@ jobs:
       - name: Gwern.net newest writings and links
         if: always()
         run: python3 scripts/gwern_newest_to_rss.py feeds
+      - name: FDA Drug Safety Communications
+        if: always()
+        run: python3 scripts/fda_dsc_to_rss.py feeds/fda-drug-safety.xml
       - name: Commit if anything changed
         if: always()
         run: |
