@@ -1,0 +1,37 @@
+name: Archive links in bog posts
+
+on:
+  push:
+    branches: [main]
+    paths: ["bog/**"]           # a post changed: archive any new links
+  schedule:
+    - cron: "41 7 3 * *"        # monthly, on the 3rd: also check every link for rot
+  workflow_dispatch:            # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: linkarchive
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Archive new links (and check all links, on the monthly run)
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 scripts/linkarchive.py --check
+          else
+            python3 scripts/linkarchive.py
+          fi
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Update link archive"
+          git pull --rebase --autostash
+          git push
