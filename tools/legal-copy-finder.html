@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legal copy finder</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#15171a);--card:light-dark(#fff,#1d2024);--ink:light-dark(#1b1d21,#e9e7e2);--mute:light-dark(#5d6168,#a3a7ad);--line:light-dark(#dcd8cf,#30343a);--acc:light-dark(#0a5cff,#6b9dff);--ok:light-dark(#0b7a3e,#4fd18b);--no:light-dark(#9a3b16,#ff9a6b);--warn:light-dark(#8a6400,#e6c25a)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:980px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:34px;line-height:1.08;margin:0 0 6px}
+h2{font-size:19px;margin:0}
+p.lede{color:var(--mute);margin:0 0 20px;max-width:68ch}
+textarea,input,select{width:100%;min-height:44px;font:16px/1.45 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+textarea{min-height:120px;resize:vertical}
+label{display:block;font-size:14px;color:var(--mute);margin:12px 0 4px}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.go{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+details.settings{margin-top:14px;border:1px solid var(--line);border-radius:8px;padding:4px 14px 14px;background:var(--card)}
+details.settings summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:600}
+.hint{font-size:13px;color:var(--mute);margin-top:4px}
+#status{font-size:14px;color:var(--mute)}
+.res{margin-top:22px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:16px}
+.res header{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between}
+.q{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;color:var(--mute);overflow-wrap:anywhere}
+.verdict{font-weight:700;font-size:15px}
+.verdict.ok{color:var(--ok)}.verdict.no{color:var(--no)}
+.tier{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+.tier h3{font-size:15px;margin:0;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.tag{font-size:12px;font-weight:600;padding:1px 8px;border-radius:99px;border:1px solid currentColor}
+.tag.found{color:var(--ok)}.tag.none{color:var(--mute)}.tag.error{color:var(--no)}.tag.skip{color:var(--warn)}
+ul.hits{margin:6px 0 0;padding-left:18px}
+ul.hits li{margin:4px 0;overflow-wrap:anywhere}
+.note{font-size:13px;color:var(--mute)}
+.pd-yes{color:var(--ok)}.pd-no{color:var(--no)}.pd-unk{color:var(--warn)}
+pre.email{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:14px;margin:8px 0 0}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<h1>Legal copy finder</h1>
+<p class="lede">One DOI, ISBN or title per line. Each line goes through open-access papers, then public-domain texts (including originals in other languages), then library scans and lending, and the report says which sources were checked and what each found.</p>
+<p class="hint">Searches run from your browser and go only to these services: Unpaywall and OpenAlex (papers); Wikidata, Project Gutenberg, Standard Ebooks, Wikisource, Open Library, HathiTrust and Internet Archive (books). Nothing is sent to this site. Please keep batches modest; these are free public services.</p>
+<p class="hint">"Public domain" here means the most lenient general rule clears the work: the author and translator died more than 50 years ago, or it was first published in the US more than 95 years ago. Your own country may be stricter. This is not legal advice.</p>
+
+<label for="input">Queries (DOI, ISBN, or "title author")</label>
+<textarea id="input" spellcheck="false" placeholder="10.1136/bmj.2.4682.739&#10;Middlemarch Eliot&#10;Fleck Genesis and Development of a Scientific Fact"></textarea>
+<div class="row">
+<button class="go" id="run" type="button">Find legal copies</button>
+<button id="copyAll" type="button">Copy report</button>
+<span id="status" aria-live="polite"></span>
+</div>
+
+<details class="settings">
+<summary>Settings</summary>
+<label for="email">Email for Unpaywall (it requires one; stored only in this browser)</label>
+<input id="email" type="email" autocomplete="email">
+<label for="fallback">Fallback search URL, opened when every source comes up empty. Write {q} where the query goes.</label>
+<input id="fallback" type="url" spellcheck="false">
+<div class="hint">Left empty, the report just ends with "no legal copy found".</div>
+<label for="city">City for the library search</label>
+<input id="city" type="text" spellcheck="false" autocomplete="address-level2">
+<div class="hint" id="cityHint"></div>
+<label for="bylang">Wikisource languages (comma-separated)</label>
+<input id="bylang" type="text" spellcheck="false">
+</details>
+
+<div id="out"></div>
+</main>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const store = {
+  get(k, d) { try { return localStorage.getItem(k) ?? d } catch { return d } },
+  set(k, v) { try { localStorage.setItem(k, v) } catch {} }
+};
+
+// ---------- Copyright rules ----------
+// A book counts as public domain if either rule clears it:
+//   1. life + 50: every author and translator died more than 50 years ago. This is the
+//      Berne Convention minimum, the shortest term among nearly all countries.
+//   2. US: first published more than 95 years ago (the US counts older books from
+//      publication, not from the author's death). Gutenberg texts are cleared this way.
+// Papers are judged by their open-access licence instead (shown on each paper hit).
+const NOW = new Date().getFullYear();
+
+const DOI_RE = /10\.\d{4,9}\/[^\s"<>]+/i;
+const ISBN_RE = /^(97[89])?\d{9}[\dX]$/i;
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const doiPath = d => d.split('/').map(encodeURIComponent).join('/');
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function getRaw(url, accept) {
+  const c = new AbortController();
+  const timer = setTimeout(() => c.abort(), 12000);
+  try {
+    const r = await fetch(url, { headers: { Accept: accept }, signal: c.signal });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return r;
+  } catch (e) {
+    throw new Error(e.name === 'AbortError' ? 'no answer within 12 seconds' : e.message);
+  } finally { clearTimeout(timer) }
+}
+const p_isbn = q => (ISBN_RE.test(q) ? q : null);
+const getJSON = async url => (await getRaw(url, 'application/json')).json();
+
+// A hit counts only if every significant word of its title (before any subtitle or
+// edition note) appears in the query. Stops loose full-text matches from counting.
+const STOP = new Set('a an and the of to in on for with by les le la l des de du d et un une der die das von und el los las y il lo gli'.split(' '));
+const words = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9\s]/g, ' ').split(/\s+/).filter(w => w.length > 1 && !STOP.has(w));
+// If an author is known and the query has words beyond the title (usually the author's
+// name), one of those words must appear in the author too: two works can share a title.
+function matches(title, q, author) {
+  const tw = words(String(title || '').split(/[\/(:;]/)[0]);
+  const qw = words(q);
+  if (!tw.length || !tw.every(w => qw.includes(w))) return false;
+  const extra = qw.filter(w => !tw.includes(w));
+  if (author == null || !extra.length) return true;
+  const aw = new Set(words(author));
+  return !aw.size || extra.some(w => aw.has(w)); // no Latin letters in the name: cannot compare
+}
+
+function parse(line) {
+  const t = line.trim();
+  if (!t) return null;
+  const d = t.match(DOI_RE);
+  if (d) return { kind: 'doi', doi: d[0].replace(/[.,;)\]]+$/, '').toLowerCase(), raw: t };
+  const isbn = t.replace(/[-\s]/g, '');
+  if (ISBN_RE.test(isbn)) return { kind: 'isbn', q: isbn.toUpperCase(), raw: t };
+  return { kind: 'text', q: t, raw: t };
+}
+
+// ---------- Public-domain verdict: one line ----------
+// opts.gutenberg: hit from Project Gutenberg. opts.pubYear: first publication year.
+function pdLine(authors, translators, opts = {}) {
+  const people = [...(authors || []), ...(translators || [])];
+  const m = people.length && people.every(p => p.death_year != null) ? Math.max(...people.map(p => p.death_year)) : null;
+  const who = m != null && (translators || []).some(t => t.death_year === m) && !(authors || []).some(a => a.death_year === m) ? 'translator' : 'author';
+  const yes = why => `<span class="pd-yes">Public domain</span> <span class="note">(${esc(why)})</span>`;
+  const yr = y => (y < 0 ? `${-y} BCE` : String(y));
+  if (m != null && m + 50 < NOW) return yes(`${who} died ${yr(m)}; life + 50 rule`);
+  if (opts.gutenberg) return yes('cleared by Project Gutenberg; US rule');
+  if (opts.pubYear != null && opts.pubYear < NOW - 95) return yes(`published ${opts.pubYear}; US rule`);
+  if (m != null) return `<span class="pd-no">${who === 'translator' ? 'This translation is under' : 'Under'} copyright until ${m + 51}</span> <span class="note">(${who} died ${m})</span>`;
+  if (opts.pubYear != null) return `<span class="pd-unk">Copyright status unclear</span> <span class="note">(published ${opts.pubYear}; death year unknown)</span>`;
+  return '';
+}
+
+// ---------- Paper sources ----------
+async function tUnpaywall(doi) {
+  const email = store.get('lcf.email', '');
+  if (!email) return { name: 'Unpaywall', status: 'skip', note: 'Add your email in Settings; Unpaywall refuses requests without one.' };
+  const j = await getJSON(`https://api.unpaywall.org/v2/${doiPath(doi)}?email=${encodeURIComponent(email)}`);
+  const hits = (j.oa_locations || []).map(l => ({
+    label: [l.host_type === 'publisher' ? 'Publisher' : 'Repository', l.license ? `open licence (${l.license})` : 'free to read, no open licence', l.version].filter(Boolean).join(' · '),
+    url: l.url_for_pdf || l.url || l.url_for_landing_page,
+    note: l.url_for_pdf ? 'PDF' : 'landing page'
+  })).filter(h => h.url);
+  return { name: 'Unpaywall', status: hits.length ? 'found' : 'none', hits, meta: { title: j.title } };
+}
+
+function openAlexHits(w) {
+  const hits = [];
+  const b = w.best_oa_location;
+  if (b && (b.pdf_url || b.landing_page_url))
+    hits.push({ label: 'Best open location' + (b.source?.display_name ? ` · ${b.source.display_name}` : ''), url: b.pdf_url || b.landing_page_url, note: b.pdf_url ? 'PDF' : 'landing page' });
+  const oa = w.open_access?.oa_url;
+  if (oa && !hits.some(h => h.url === oa)) hits.push({ label: 'Open-access URL', url: oa });
+  // OpenAlex gives PMC ids as e.g. .../pmc/articles/2038856 (no "PMC"), which does not resolve.
+  const pmcNum = String(w.ids?.pmcid || '').match(/(\d+)\/?$/)?.[1];
+  const pmcUrl = pmcNum && `https://pmc.ncbi.nlm.nih.gov/articles/PMC${pmcNum}/`;
+  if (pmcUrl && !hits.some(h => h.url.includes(`PMC${pmcNum}`))) hits.push({ label: 'PubMed Central', url: pmcUrl });
+  return hits;
+}
+const corresponding = w => (w.authorships || []).filter(a => a.is_corresponding).map(a => a.raw_author_name || a.author?.display_name).filter(Boolean);
+
+async function tOpenAlexDoi(doi) {
+  const w = await getJSON(`https://api.openalex.org/works/https://doi.org/${doiPath(doi)}`);
+  const hits = openAlexHits(w);
+  return { name: 'OpenAlex', status: hits.length ? 'found' : 'none', hits, meta: { title: w.display_name || w.title, corr: corresponding(w) } };
+}
+
+async function tOpenAlexSearch(q) {
+  const j = await getJSON(`https://api.openalex.org/works?search=${encodeURIComponent(q)}&per_page=3`);
+  const hits = [];
+  for (const w of j.results || []) {
+    if (!matches(w.display_name || w.title, q)) continue; // skip works merely about the book
+    for (const h of openAlexHits(w)) hits.push({ ...h, label: `${w.display_name || w.title} (${w.publication_year ?? 'n.d.'}) — ${h.label}` });
+  }
+  return { name: 'OpenAlex (title match: check it is the right work)', status: hits.length ? 'found' : 'none', hits };
+}
+
+// ---------- Book sources ----------
+async function tGutenberg(q) {
+  // Project Gutenberg's own catalogue search (OPDS/Atom feed).
+  const xml = await (await getRaw(`https://www.gutenberg.org/ebooks/search.opds/?query=${encodeURIComponent(q)}`, 'application/atom+xml')).text();
+  const doc = new DOMParser().parseFromString(xml, 'application/xml');
+  const hits = [...doc.getElementsByTagName('entry')].map(e => {
+    const id = e.getElementsByTagName('id')[0]?.textContent || '';
+    const n = id.match(/ebooks\/(\d+)/)?.[1];
+    const title = e.getElementsByTagName('title')[0]?.textContent || '';
+    const author = e.getElementsByTagName('content')[0]?.textContent || '';
+    return n && matches(title, q, author) ? { label: `${title}${author ? ' — ' + author : ''}`, url: `https://www.gutenberg.org/ebooks/${n}`, html: pdLine([], [], { gutenberg: true }) } : null;
+  }).filter(Boolean).slice(0, 5);
+  return { name: 'Project Gutenberg', status: hits.length ? 'found' : 'none', hits, note: '' };
+}
+
+async function tWikisource(q, lang) {
+  const j = await getJSON(`https://${lang}.wikisource.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(q)}&srlimit=10&format=json&origin=*`);
+  const hits = (j.query?.search || []).filter(s => !s.title.includes('/') && !NOT_TEXT.test(s.title) && matches(s.title, q)).slice(0, 5).map(s => ({ label: s.title, url: `https://${lang}.wikisource.org/wiki/${encodeURIComponent(s.title.replace(/ /g, '_'))}` }));
+  return { name: `Wikisource (${lang})`, status: hits.length ? 'found' : 'none', hits };
+}
+
+// Wikidata: finds the work itself, its Wikisource pages in every language (often including
+// the original-language text), and the author's death date for the verdict.
+const WD = 'https://www.wikidata.org/w/api.php';
+const NOT_TEXT = /\b(film|movie|trailer|video game|opera|album|song|single|television|tv series|episode|band|musical|painting)\b/i;
+const IS_TEXT = /\b(novel|book|poem|poetry|play|drama|essay|treatise|text|work|collection|epic|story|novella|dialogue|memoir|letters?|sutra|scripture)\b/i;
+const wdYear = t => { const m = String(t || '').match(/^([+-]\d+)/); return m ? parseInt(m[1], 10) : null };
+const claimIds = (e, p) => (e.claims?.[p] || []).map(c => c.mainsnak?.datavalue?.value?.id).filter(Boolean);
+const claimYears = (e, p) => (e.claims?.[p] || []).map(c => wdYear(c.mainsnak?.datavalue?.value?.time)).filter(y => y != null);
+
+// Scores the search's candidates on their full records: a record that names an author is
+// the work itself; a record that is an edition (it points to the work it is an edition of)
+// is followed to that work. Returns { id, label, description, e } with e the full record.
+const wdEntities = async ids => (await getJSON(`${WD}?action=wbgetentities&ids=${ids.join('|')}&props=sitelinks/urls|claims|labels&languages=en&format=json&origin=*`)).entities || {};
+async function wdFindWork(q) {
+  const qw = words(q);
+  const raw = q.trim().split(/\s+/);
+  const tries = [q, raw.slice(0, -1).join(' '), raw.slice(0, -2).join(' ')].filter((t, i, a) => t && a.indexOf(t) === i);
+  for (const t of tries) {
+    const j = await getJSON(`${WD}?action=wbsearchentities&search=${encodeURIComponent(t)}&language=en&type=item&limit=10&format=json&origin=*`);
+    const cands = (j.search || []).filter(x => !NOT_TEXT.test(x.description || '') && matches(x.label, q)).slice(0, 8);
+    if (!cands.length) continue;
+    const ents = await wdEntities(cands.map(c => c.id));
+    const namesAuthor = x => { const extra = qw.filter(w => !words(x.label).includes(w)); return extra.length > 0 && words(x.description).some(w => extra.includes(w)) };
+    const score = x => { const e = ents[x.id] || {}; return (claimIds(e, 'P50').length ? 4 : 0) + (namesAuthor(x) ? 3 : 0) + (claimIds(e, 'P629').length ? 0 : 1) + (IS_TEXT.test(x.description || '') ? 1 : 0) };
+    const best = cands.map(x => [score(x), x]).sort((a, b) => b[0] - a[0])[0];
+    if (!best || best[0] < 2) continue;
+    let pick = { ...best[1], e: ents[best[1].id] };
+    // An edition with no author: follow "edition of" up to three steps to the work.
+    for (let i = 0; i < 3 && !claimIds(pick.e, 'P50').length; i++) {
+      const up = claimIds(pick.e, 'P629')[0];
+      if (!up) break;
+      const ue = (await wdEntities([up]))[up];
+      if (!ue) break;
+      pick = { id: up, label: ue.labels?.en?.value || pick.label, description: pick.description, e: ue };
+    }
+    return pick;
+  }
+  return null;
+}
+
+async function tWikidata(q) {
+  const w = await wdFindWork(q);
+  if (!w) return { name: 'Wikidata', status: 'none', note: 'No matching work found.' };
+  const e = w.e || {};
+  const authorIds = claimIds(e, 'P50').slice(0, 5);
+  let authors = [];
+  if (authorIds.length) {
+    const aj = await wdEntities(authorIds);
+    authors = authorIds.map(id => { const a = aj[id] || {}; const ys = claimYears(a, 'P570'); return { name: a.labels?.en?.value || id, death_year: ys.length ? Math.max(...ys) : null } });
+  }
+  const pubs = claimYears(e, 'P577');
+  const pub = pubs.length ? Math.min(...pubs) : null;
+  const hits = Object.values(e.sitelinks || {}).filter(sl => /wikisource$/.test(sl.site) && sl.url).map(sl => ({
+    label: `${sl.title} (${sl.site.replace(/wikisource$/, '') || 'multilingual'} Wikisource)`, url: sl.url
+  }));
+  const pd = pdLine(authors, [], { pubYear: authors.length ? pub : null });
+  const pdOk = authors.length > 0 && authors.every(a => a.death_year != null && a.death_year + 50 < NOW);
+  const by = authors.length ? ` by ${authors.map(a => a.name).join(', ')}` : '';
+  return {
+    name: 'Wikidata → Wikisource in every language', status: hits.length ? 'found' : 'none', hits, verdict: !!pd, pdOk,
+    html: `Matched <a href="https://www.wikidata.org/wiki/${esc(w.id)}" target="_blank" rel="noopener">${esc(w.label)}</a>${esc(by)}${!by && w.description ? ` <span class="note">(${esc(w.description)})</span>` : ''}${pd ? '<br>' + pd : ''}`,
+    note: hits.length ? 'Translations listed here are on Wikisource because they are free too.' : ''
+  };
+}
+
+// HathiTrust: libraries' scans, with copyright already reviewed (including US books whose
+// copyright lapsed for lack of renewal). Looked up by the OCLC numbers Open Library gives.
+async function tHathi(oclcs) {
+  // Oldest catalogue numbers first: older records are the ones libraries scanned.
+  const ids = [...new Set(oclcs || [])].filter(n => /^\d+$/.test(n)).sort((a, b) => a - b).slice(0, 20);
+  if (!ids.length) return { name: 'HathiTrust', status: 'none', note: 'No library catalogue number to look up.' };
+  const j = await getJSON(`https://catalog.hathitrust.org/api/volumes/brief/json/${ids.map(n => 'oclc:' + n).join('|')}`);
+  const seen = new Set(), hits = [];
+  for (const rec of Object.values(j || {})) for (const it of rec.items || []) {
+    if (it.usRightsString !== 'Full view' || seen.has(it.itemURL)) continue;
+    seen.add(it.itemURL);
+    const rc = String(it.rightsCode || '');
+    hits.push({ label: `Full view${it.enumcron ? ' · ' + it.enumcron : ''} (${it.orig || 'library scan'})`, url: it.itemURL,
+      note: rc === 'pd' ? 'public domain' : rc === 'pdus' ? 'public domain in the US; outside the US HathiTrust may limit it' : /^cc/.test(rc) ? `open licence (${rc})` : rc });
+  }
+  return { name: 'HathiTrust (library scans, copyright already reviewed)', status: hits.length ? 'found' : 'none', hits: hits.slice(0, 5) };
+}
+
+// Standard Ebooks: carefully edited public-domain ebooks. Its catalogue page can be searched
+// and read from another site; each book's address is /ebooks/<author>/<title>.
+async function tStandardEbooks(q) {
+  const html = await (await getRaw(`https://standardebooks.org/ebooks?query=${encodeURIComponent(q)}`, 'text/html')).text();
+  const doc = new DOMParser().parseFromString(html, 'text/html');
+  const seen = new Set(), hits = [];
+  const SMALL = /^(a|an|and|the|of|to|in|on|for|by|with|or|at|from)$/;
+  const titleCase = t => t.split('_').map(part => part.split('-').map((w, i) => i && SMALL.test(w) ? w : w.charAt(0).toUpperCase() + w.slice(1)).join(' ')).join(' & ');
+  for (const a of doc.querySelectorAll('a[href^="/ebooks/"]')) {
+    // /ebooks/<author>/<title>, plus /<translator> for translations; not download links.
+    const m = a.getAttribute('href').match(/^\/ebooks\/([^/?#]+)\/([^/?#]+)(?:\/([^/?#]+))?\/?$/);
+    if (!m || /^(downloads|text)$/.test(m[3] || '')) continue;
+    const href = `/ebooks/${m[1]}/${m[2]}${m[3] ? '/' + m[3] : ''}`;
+    if (seen.has(href)) continue;
+    const author = titleCase(m[1]), title = titleCase(m[2]);
+    if (!matches(title, q, author)) continue;
+    seen.add(href);
+    hits.push({ label: `${title} — ${author}${m[3] ? ` (translated by ${titleCase(m[3])})` : ''}`, url: `https://standardebooks.org${href}`, note: 'edited public-domain ebook' });
+  }
+  return { name: 'Standard Ebooks', status: hits.length ? 'found' : 'none', hits: hits.slice(0, 3) };
+}
+
+// Internet Archive: library scans beyond what Open Library catalogues. Kept only if freely
+// readable (not lending), not a user upload (no copyright check there), matching the
+// query, and either published over 95 years ago or by an author Wikidata shows is public
+// domain under the life + 50 rule.
+const IA_UPLOADS = /^(opensource|community)/;
+async function tInternetArchive(q, pdOk) {
+  const fl = ['identifier', 'title', 'creator', 'year', 'access-restricted-item', 'collection'].map(f => `fl[]=${encodeURIComponent(f)}`).join('&');
+  const j = await getJSON(`https://archive.org/advancedsearch.php?q=${encodeURIComponent(`(${q}) AND mediatype:texts`)}&${fl}&rows=30&output=json`);
+  const hits = [];
+  for (const d of j.response?.docs || []) {
+    const cols = [].concat(d.collection || []);
+    const creator = [].concat(d.creator || []).join('; ');
+    const year = parseInt(d.year, 10);
+    if (String(d['access-restricted-item']) === 'true' || cols.some(c => IA_UPLOADS.test(c))) continue;
+    if (!matches(d.title, q, creator)) continue;
+    if (!(pdOk || (year && year < NOW - 95))) continue;
+    hits.push({ label: `${d.title}${creator ? ' — ' + creator : ''}${year ? ` (${year})` : ''}`, url: `https://archive.org/details/${encodeURIComponent(d.identifier)}`,
+      note: year && year < NOW - 95 ? `published ${year}; US rule` : 'author public domain (life + 50 rule)' });
+  }
+  return { name: 'Internet Archive', status: hits.length ? 'found' : 'none', hits: hits.slice(0, 5) };
+}
+
+async function deathYear(authorKey) {
+  try {
+    const a = await getJSON(`https://openlibrary.org/authors/${encodeURIComponent(authorKey)}.json`);
+    const m = String(a.death_date || '').match(/\d{4}/);
+    return m ? +m[0] : null;
+  } catch { return null }
+}
+
+async function tOpenLibrary(q) {
+  const fields = 'key,title,author_name,author_key,ia,has_fulltext,public_scan_b,first_publish_year,oclc';
+  const j = await getJSON(`https://openlibrary.org/search.json?q=${encodeURIComponent(q)}&fields=${fields}&limit=5`);
+  const docs = j.docs || [];
+  const hits = [];
+  const relevant = docs.filter(d => matches(d.title, q, (d.author_name || []).join(' ')) || q === p_isbn(q));
+  for (const d of relevant) {
+    if (!d.has_fulltext) continue;
+    hits.push({
+      label: `${d.title}${d.author_name ? ' — ' + d.author_name.join('; ') : ''}${d.first_publish_year ? ` (${d.first_publish_year})` : ''}`,
+      url: `https://openlibrary.org${d.key}`,
+      note: d.public_scan_b ? 'free to read' : 'borrow through Internet Archive lending (free account)',
+      lend: !d.public_scan_b
+    });
+  }
+  // Public-domain check from the top result, for when Gutenberg has nothing.
+  let pd = '';
+  const top = relevant[0];
+  if (top?.author_key?.[0] || top?.first_publish_year) {
+    const y = top.author_key?.[0] ? await deathYear(top.author_key[0]) : null;
+    pd = pdLine(top.author_key?.[0] ? [{ name: top.author_name?.[0], death_year: y }] : [], [], { pubYear: top.first_publish_year ?? null });
+    if (pd) pd = `Top match "${esc(top.title)}": ${pd}. Translator not checked.`;
+  }
+  return { name: 'Open Library', status: hits.length ? 'found' : 'none', hits, html: pd, oclcs: [...new Set(relevant.flatMap(d => d.oclc || []))] };
+}
+
+// ---------- Run one query ----------
+async function attempt(fn) {
+  try { return await fn() }
+  catch (e) { return { name: fn.label || 'Source', status: 'error', note: `${e.message || e}. The source may be down, or may refuse requests from other websites.` } }
+}
+const labelled = (label, fn) => Object.assign(fn, { label });
+
+async function runOne(p) {
+  const tiers = [];
+  const langs = (store.get('lcf.langs', 'en,fr')).split(',').map(s => s.trim()).filter(Boolean);
+  if (p.kind === 'doi') {
+    tiers.push(await attempt(labelled('Unpaywall', () => tUnpaywall(p.doi))));
+    tiers.push(await attempt(labelled('OpenAlex', () => tOpenAlexDoi(p.doi))));
+  } else {
+    const q = p.q;
+    const wd = p.kind === 'text' ? await attempt(labelled('Wikidata', () => tWikidata(q))) : null;
+    if (wd) tiers.push(wd);
+    tiers.push(await attempt(labelled('Project Gutenberg', () => tGutenberg(q))));
+    tiers.push(await attempt(labelled('Standard Ebooks', () => tStandardEbooks(q))));
+    for (const l of langs) tiers.push(await attempt(labelled(`Wikisource (${l})`, () => tWikisource(q, l))));
+    const ol = await attempt(labelled('Open Library', () => tOpenLibrary(q)));
+    if (wd?.verdict) delete ol.html; // Wikidata's dates are more reliable; show one verdict, not two
+    tiers.push(ol);
+    tiers.push(await attempt(labelled('HathiTrust', () => tHathi(ol.oclcs))));
+    tiers.push(await attempt(labelled('Internet Archive', () => tInternetArchive(q, !!wd?.pdOk))));
+    if (p.kind === 'text') tiers.push(await attempt(labelled('OpenAlex', () => tOpenAlexSearch(q))));
+  }
+  return tiers;
+}
+
+// ---------- Render ----------
+const MANUAL = [
+  { label: 'Faded Page (public domain in Canada)', url: 'https://www.fadedpage.com/' }
+];
+
+// City for the library search: the visitor's own setting, else the city in the browser's
+// time zone name (e.g. Europe/Paris -> Paris), else Geneva. No location permission is asked for.
+function detectedCity() {
+  let tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '' } catch {}
+  if (!tz.includes('/') || /^(Etc|UTC|GMT)\b/i.test(tz)) return { city: 'Geneva', from: 'default' };
+  return { city: tz.split('/').pop().replace(/_/g, ' '), from: 'your time zone' };
+}
+const libraryCity = () => store.get('lcf.city', '').trim() || detectedCity().city;
+
+function libraryLinks(q) {
+  const c = libraryCity();
+  return [
+    { label: `Public libraries in ${c} (OpenStreetMap)`, url: `https://www.openstreetmap.org/search?query=${encodeURIComponent('library in ' + c)}`, note: 'then search your library\'s catalogue or ask about interlibrary loan' },
+    { label: 'WorldCat: which libraries hold it', url: `https://search.worldcat.org/search?q=${encodeURIComponent(q)}`, note: 'results are sorted by distance from you' }
+  ];
+}
+const linkList = xs => `<ul class="hits">${xs.map(m => `<li><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.label)}</a>${m.note ? ` <span class="note">· ${esc(m.note)}</span>` : ''}</li>`).join('')}</ul>`;
+
+function emailDraft(p, tiers) {
+  const meta = Object.assign({}, ...tiers.map(t => t.meta || {}));
+  const who = meta.corr?.length ? meta.corr.join(', ') : '[corresponding author]';
+  const title = meta.title || '[article title]';
+  return `Dear ${who},\n\nI'd like to read your article "${title}" (https://doi.org/${p.doi}), but I don't currently have institutional access. Would you be willing to send me a copy?\n\nThank you,\n[your name]`;
+}
+
+function render(p, tiers) {
+  const found = tiers.some(t => t.status === 'found');
+  const lendOnly = found && tiers.filter(t => t.status === 'found').every(t => t.hits.every(x => x.lend));
+  const fb = store.get('lcf.fallback', '').trim();
+  const q = p.doi || p.q;
+  const verdict = !found ? 'No legal copy found' : lendOnly ? 'Can be borrowed' : 'Legal copy found';
+  let h = `<section class="res"><header><h2 class="q">${esc(p.raw)}</h2><span class="verdict ${found ? 'ok' : 'no'}">${verdict}</span></header>`;
+  for (const t of tiers) {
+    h += `<div class="tier"><h3>${esc(t.name)} <span class="tag ${t.status}">${{ found: 'found', none: 'nothing', error: 'error', skip: 'skipped' }[t.status]}</span></h3>`;
+    if (t.note) h += `<div class="note">${esc(t.note)}</div>`;
+    if (t.hits?.length) h += '<ul class="hits">' + t.hits.map(x =>
+      `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}</a>${x.note ? ` <span class="note">· ${esc(x.note)}</span>` : ''}${x.html ? '<br>' + x.html : ''}</li>`).join('') + '</ul>';
+    if (t.html) h += `<div class="note">${t.html}</div>`;
+    h += '</div>';
+  }
+  if (!found) {
+    if (p.kind === 'doi') {
+      const draft = emailDraft(p, tiers);
+      h += `<div class="tier"><h3>Ask the author</h3><div class="note">Authors can almost always share their own paper privately. Their address is usually on the article's landing page.</div><pre class="email">${esc(draft)}</pre><div class="row"><button type="button" data-copy="${esc(draft)}">Copy email</button></div></div>`;
+    } else {
+      h += `<div class="tier"><h3>Check by hand</h3>${linkList(MANUAL)}</div>`;
+    }
+    h += `<div class="tier"><h3>Library</h3>${linkList(libraryLinks(p.kind === 'doi' ? p.doi : q))}</div>`;
+    if (fb) {
+      const url = fb.replaceAll('{q}', encodeURIComponent(q));
+      h += `<div class="tier"><h3>Fallback</h3><ul class="hits"><li><a href="${esc(url)}" target="_blank" rel="noopener">Open your fallback search</a></li></ul></div>`;
+    }
+  }
+  return h + '</section>';
+}
+
+function reportText(results) {
+  return results.map(({ p, tiers }) => {
+    const found = tiers.filter(t => t.status === 'found');
+    const lendOnly = found.length && found.every(t => t.hits.every(x => x.lend));
+    const lines = [`${p.raw}: ${!found.length ? 'no legal copy found' : lendOnly ? 'can be borrowed' : 'legal copy found'}`];
+    for (const t of found) for (const x of t.hits) lines.push(`  - ${t.name}: ${x.label} <${x.url}>`);
+    if (!found.length) lines.push(`  checked: ${tiers.map(t => `${t.name} (${t.status})`).join(', ')}`);
+    return lines.join('\n');
+  }).join('\n\n');
+}
+
+// ---------- Wiring ----------
+let last = [];
+const ids = { email: 'lcf.email', fallback: 'lcf.fallback', bylang: 'lcf.langs', city: 'lcf.city' };
+{
+  const d = detectedCity();
+  $('#city').value = store.get('lcf.city', '');
+  $('#city').placeholder = d.city;
+  $('#cityHint').textContent = `Left empty, it uses ${d.city} (${d.from === 'default' ? 'no city could be read from your browser' : 'from ' + d.from}).`;
+}
+$('#bylang').value = store.get('lcf.langs', 'en,fr');
+$('#email').value = store.get('lcf.email', '');
+$('#fallback').value = store.get('lcf.fallback', '');
+for (const [id, k] of Object.entries(ids)) $('#' + id).addEventListener('change', e => store.set(k, e.target.value.trim()));
+$('#input').value = store.get('lcf.input', '');
+$('#input').addEventListener('input', e => store.set('lcf.input', e.target.value));
+
+$('#run').addEventListener('click', async () => {
+  const items = $('#input').value.split('\n').map(parse).filter(Boolean);
+  if (!items.length) { $('#status').textContent = 'Nothing to search.'; return }
+  $('#run').disabled = true; $('#out').innerHTML = ''; last = [];
+  for (let i = 0; i < items.length; i++) {
+    $('#status').textContent = `Searching ${i + 1} of ${items.length}…`;
+    const tiers = await runOne(items[i]);
+    last.push({ p: items[i], tiers });
+    $('#out').insertAdjacentHTML('beforeend', render(items[i], tiers));
+    await sleep(200);
+  }
+  const n = last.filter(r => r.tiers.some(t => t.status === 'found')).length;
+  $('#status').textContent = `Done: ${n} of ${items.length} can be read or borrowed legally.`;
+  $('#run').disabled = false;
+});
+
+async function copy(text, btn) {
+  try { await navigator.clipboard.writeText(text); btn.textContent = 'Copied' }
+  catch { btn.textContent = 'Copy failed' }
+  setTimeout(() => btn.textContent = btn.dataset.label, 1500);
+}
+$('#copyAll').dataset.label = 'Copy report';
+$('#copyAll').addEventListener('click', e => copy(last.length ? reportText(last) : 'No results yet.', e.currentTarget));
+$('#out').addEventListener('click', e => {
+  const b = e.target.closest('button[data-copy]');
+  if (b) { b.dataset.label = b.dataset.label || b.textContent; copy(b.dataset.copy, b) }
+});
+}
+</script>
+</body>
+</html>
