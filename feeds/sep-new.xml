@@ -6,7 +6,14 @@
     <description>New and revised SEP entries, converted to RSS from the SEP's What's New page. Not affiliated with the SEP.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/sep-new.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>New: The School of Ibn ʿArabi</title>
+      <link>https://plato.stanford.edu/entries/ibn-arabi-school/</link>
+      <guid isPermaLink="false">sep-ibn-arabi-school-new-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>New entry by Fitzroy Morrissey and Ismail Lala</description>
+    </item>
     <item>
       <title>Revised: Teleological Arguments for God’s Existence</title>
       <link>https://plato.stanford.edu/entries/teleological-arguments/</link>
@@ -692,34 +699,6 @@
       <guid isPermaLink="false">sep-bessarion-revised-20260918</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
       <description>Revised entry by Eva Del Soldato</description>
-    </item>
-    <item>
-      <title>Revised: Self-Defense</title>
-      <link>https://plato.stanford.edu/entries/self-defense/</link>
-      <guid isPermaLink="false">sep-self-defense-revised-20260918</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Revised entry by Helen Frowe and Jonathan Parry</description>
-    </item>
-    <item>
-      <title>Revised: Godfrey of Fontaines</title>
-      <link>https://plato.stanford.edu/entries/godfrey/</link>
-      <guid isPermaLink="false">sep-godfrey-revised-20260918</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Revised entry by Tobias Hoffmann and John Wippel</description>
-    </item>
-    <item>
-      <title>Revised: Impartiality</title>
-      <link>https://plato.stanford.edu/entries/impartiality/</link>
-      <guid isPermaLink="false">sep-impartiality-revised-20260917</guid>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Revised entry by Troy Jollimore</description>
-    </item>
-    <item>
-      <title>Revised: Ludwig Wittgenstein</title>
-      <link>https://plato.stanford.edu/entries/wittgenstein/</link>
-      <guid isPermaLink="false">sep-wittgenstein-revised-20260917</guid>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Revised entry by Anat Biletzki and Anat Matar</description>
     </item>
   </channel>
 </rss>
