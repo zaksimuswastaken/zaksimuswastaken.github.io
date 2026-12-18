@@ -8,7 +8,7 @@ yields no rows, it exits with an error and leaves the existing feed untouched.
 
 Usage: fda_dsc_to_rss.py OUTPUT.xml [--input saved.html]
 """
-import html, re, sys, urllib.request
+import html, re, sys, time, urllib.error, urllib.request
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from xml.sax.saxutils import escape
@@ -19,6 +19,8 @@ ROW = re.compile(
     r"<tr>\s*<td>\s*(\d{1,2})-(\d{1,2})-(\d{4}|\d{2})\s*</td>\s*<td>\s*"
     r'<a href="([^"]+)"([^>]*)>(.*?)</a>', re.S)
 TITLE = re.compile(r'title="([^"]*)"')
+TRIES = 3        # attempts before giving up
+PAUSE = 60       # seconds between attempts
 
 
 def load(argv):
@@ -28,8 +30,20 @@ def load(argv):
     req = urllib.request.Request(PAGE, headers={
         "User-Agent": "Mozilla/5.0 (zaksimuswastaken.github.io feed builder)",
         "Accept": "text/html"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read().decode("utf-8", "replace")
+    # fda.gov sometimes redirects briefly to a page that 404s; retry so a blip
+    # passes, but still fail (with the redirect target) if the page has moved
+    for attempt in range(1, TRIES + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read().decode("utf-8", "replace")
+        except (urllib.error.URLError, TimeoutError) as e:
+            where = getattr(e, "url", None) or getattr(e, "filename", None)
+            print(f"attempt {attempt}/{TRIES} failed: {e}"
+                  + (f" (final URL: {where})" if where and where != PAGE else ""),
+                  file=sys.stderr)
+            if attempt == TRIES:
+                raise
+            time.sleep(PAUSE)
 
 
 def clean(s):
