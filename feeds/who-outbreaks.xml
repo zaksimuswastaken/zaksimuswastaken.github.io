@@ -6,7 +6,37 @@
     <description>WHO Disease Outbreak News, converted to RSS from WHO's public API. Not affiliated with WHO.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/who-outbreaks.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:41:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:11:45 GMT</lastBuildDate>
+    <item>
+      <title>Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636</link>
+      <guid isPermaLink="false">2026-DON636</guid>
+      <pubDate>Fri, 18 Dec 2026 18:11:45 GMT</pubDate>
+      <description>Since the publication of the previous Disease Outbreak News on 4 December 2026, additional confirmed cases and deaths due to Ebola disease caused by Bundibugyo virus (BVD) have continued to be reported in the Democratic Republic of the Congo. Transmission remains sustained across several affected provinces, while insecurity continues to hamper response activities in parts of the outbreak-affected areas.
+
+As of 15 December 2026, a total of 13 392 confirmed cases, including 6710 deaths (crude case fatality ratio: 50.1%) and 3782 recoveries, had been reported across 69 health zones and 249 health areas in eight provinces. Ituri remains the most affected province, accounting for approximately 64.5% of cumulative confirmed cases nationally. Nord-Kivu has reported a case fatality ratio of 57.1%, above the national average.
+
+On 7 December 2026, Nigeria declared the end of its imported BVD outbreak after 42 consecutive days without a new confirmed case. Kenya started its 42 days countdown on 12 November and will be declared free of Ebola on 23 December 2026 if no new case is recorded during that period.</description>
+    </item>
+    <item>
+      <title>Mpox clade Ia, Germany</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633</link>
+      <guid isPermaLink="false">2026-DON633</guid>
+      <pubDate>Fri, 18 Dec 2026 16:14:24 GMT</pubDate>
+      <description>On 11 November 2026, the National International Health Regulation (IHR) Focal Point of Germany notified WHO of five cases of mpox clade Ia from the States of Hamburg and Schleswig-Holstein. These represent the first detections of mpox clade Ia in Germany. Symptom onset dates in the five individuals ranged from 18 to 27 October. Viral genomes from the five cases were very closely related and contained genetic markers consistent with prior human-to-human transmission. Epidemiological and genomic findings suggest a common exposure context.
+Mpox is a viral illness that can cause a painful rash, enlarged lymph nodes, fever, aches and fatigue. Historically, mpox was predominantly associated with zoonotic transmission in tropical rainforest regions of Central, East and West Africa, with occasional cases exported to other regions. Since May 2022, sustained human-to-human spread has been documented in multiple regions, primarily through sexual contact.
+ This represents the first detection of mpox clade Ia in Germany and the third in Europe. It is the first documented outbreak of clade Ia mpox outside Africa involving community transmission, and the first mpox outbreak in Europe likely transmitted through heterosexual contact.
+As of 16 December 2026, no further suspected cases had been identified, and no secondary cases had been reported among identified close contacts. However, additional infections cannot be ruled out, and the source of transmission remain uncertain. WHO assesses the public health risk associated with this event as moderate among populations with increased exposure risk, and low for others at regional and global levels.</description>
+    </item>
+    <item>
+      <title>Yellow fever - WHO African Region</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637</link>
+      <guid isPermaLink="false">2026-DON637</guid>
+      <pubDate>Fri, 18 Dec 2026 13:58:42 GMT</pubDate>
+      <description>Yellow fever transmission continues in the WHO African Region with recent or ongoing outbreaks affecting Burkina Faso, Côte d’Ivoire, Ghana and South Sudan. 
+Based on the latest available country reports, 164 confirmed cases, including at least 43 deaths, had been recorded since 1 January 2026 across 10 countries: Burkina Faso, Cameroon, the Central African Republic, Côte d’Ivoire, Ghana, Guinea, Liberia, Nigeria, South Sudan and Togo. Several affected areas are located near international borders. Population movements, exposure to infected mosquitoes during occupational and outdoor activities, and gaps in population immunity may increase the risk of further transmission and geographical spread.
+Affected countries, with support from WHO and partners, are implementing response measures, including enhanced surveillance and case investigation, laboratory testing, active case finding, risk communication and community engagement, cross-border collaboration and information sharing, and vaccination activities in affected and at-risk areas. </description>
+    </item>
     <item>
       <title>WHO’s Global Public Health Intelligence Activities – 2025</title>
       <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON635</link>
@@ -306,34 +336,6 @@ National authorities in the two affected countries, in collaboration with WHO an
       <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues to evolve rapidly, with increasing case numbers and geographic spread. As of 10 June, a cumulative of 676 confirmed cases, including 136 deaths, have been reported from the Democratic Republic of the Congo. As of 11 June, Uganda has reported 19 confirmed cases including two deaths, as well as one probable case who has died. 
 In Uganda, the outbreak remains epidemiologically linked to transmission originating in the Democratic Republic of the Congo, with evidence of both imported infections and secondary transmission among contacts and healthcare workers. Uganda has not reported any new cases in the past six days. 
 National authorities in the two affected countries, in collaboration with WHO and partners, are implementing a comprehensive package of response measures. A regional preparedness and prioritization framework continues to guide readiness activities across the African Region.</description>
-    </item>
-    <item>
-      <title>Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo &amp; Uganda</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON606</link>
-      <guid isPermaLink="false">2026-DON606</guid>
-      <pubDate>Mon, 08 Jun 2026 13:12:23 GMT</pubDate>
-      <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues to evolve rapidly, with increasing case numbers, geographic spread, and cross-border transmission to Uganda. As of 6 June, a total of 515 confirmed cases, with 91 deaths among these confirmed cases, have been reported from the Democratic Republic of the Congo; Uganda has reported 19 confirmed cases including two deaths, as well as one probable case who has died. 
-In Uganda, the outbreak remains epidemiologically linked to transmission originating in the Democratic Republic of the Congo, with evidence of both imported infections and secondary transmission among contacts and healthcare workers. 
-National authorities, in collaboration with WHO and partners, are undertaking a wide-ranging package of response measures. 
-On 5 June, the Africa Centres for Disease Control and Prevention (Africa CDC) and WHO, together with partners, launched a joint Ebola continental preparedness and response plan, with an ask of US$ 518 million to support African countries to prepare for, rapidly detect and respond to the outbreak.</description>
-    </item>
-    <item>
-      <title>Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo &amp; Uganda</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON605</link>
-      <guid isPermaLink="false">2026-DON605</guid>
-      <pubDate>Fri, 29 May 2026 15:43:01 GMT</pubDate>
-      <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo and Uganda continues to evolve rapidly, with increasing case numbers, geographic spread, and ongoing cross-border transmission. As of 27 May, a total of 906 suspected cases and 223 deaths among suspected cases have been reported in the Democratic Republic of the Congo. As of 29 May, a total of 134 confirmed cases, including nine in Uganda, with 18 deaths among the confirmed cases, have been reported across both countries. This is an additional 49 confirmed cases, eight confirmed deaths, 160 suspected cases and 47 suspected deaths since the last update on 21 May. In addition, there is one confirmed case, an individual from the United States of America, who had treated patients in the Democratic Republic of the Congo and is currently receiving care in Germany. 
-In the Democratic Republic of the Congo, transmission is concentrated in Ituri, as well as North Kivu and South Kivu provinces, with challenges in contact tracing and follow-up, insecurity, inadequate isolation, care, and referral systems for patients complicating response efforts. 
-National authorities, in collaboration with WHO and partners, are implementing response measures including deployment of rapid response teams, delivery of medical supplies, strengthened surveillance, laboratory confirmation, infection prevention and control, the set-up of safe and optimized treatment centers, and community engagement.</description>
-    </item>
-    <item>
-      <title>Hantavirus outbreak linked to cruise ship travel, Multi-locations</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON604</link>
-      <guid isPermaLink="false">2026-DON604</guid>
-      <pubDate>Thu, 28 May 2026 14:43:00 GMT</pubDate>
-      <description>This is the fourth Disease Outbreak News report on the Andes hantavirus outbreak linked to cruise ship travel, following the notification to the World Health Organization (WHO) on 2 May 2026 of severe respiratory illness cases aboard M/V Hondius, a cruise ship. Since the last DON was published on 13 May, three additional confirmed cases were reported, from Canada, the Netherlands, and Spain. The previously reported inconclusive case from the United States of America was subsequently determined to be negative following further laboratory testing and has been removed from the total case count. All cases to date have been passengers or crew members on the ship. As of 27 May, a total of 13 cases, including three deaths, have been reported (case fatality ratio 23%). Eleven cases have been laboratory-confirmed for Andes virus (ANDV) infection, and two are probable cases. Given the long incubation period of up to six weeks, it is not unexpected that cases continue to be reported until the end of the six weeks since last exposure. 
-
-Through the International Health Regulations (2005) (IHR) channels, National IHR Focal Points (NFPs) have all been informed and are supporting international contact tracing and monitoring efforts. WHO has assessed the risk posed by this event to the global population as low and will continue to monitor the epidemiological situation and update the risk assessment as needed. </description>
     </item>
   </channel>
 </rss>
