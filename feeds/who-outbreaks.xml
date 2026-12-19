@@ -6,7 +6,20 @@
     <description>WHO Disease Outbreak News, converted to RSS from WHO's public API. Not affiliated with WHO.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/who-outbreaks.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:11:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:09:43 GMT</lastBuildDate>
+    <item>
+      <title>Nipah virus infection-India</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634</link>
+      <guid isPermaLink="false">2026-DON634</guid>
+      <pubDate>Sat, 19 Dec 2026 11:09:43 GMT</pubDate>
+      <description>Cases and deaths of Nipah virus (NiV) infection have been reported for the first time in the Telangana State of India. Between 7 and 17 December 2026, the National International Health Regulations (IHR) Focal Point of India notified WHO of seven laboratory-confirmed cases of NiV infection, including five deaths, in Jagtial and Karimnagar districts, Telangana State. All seven cases were adults and predominantly presented with neurological symptoms. 
+Preliminary investigations suggest a potential common exposure through consumption of locally produced palm wine; the source of infection remains under investigation.
+National and state health authorities have initiated outbreak investigation, contact tracing, enhanced surveillance, laboratory testing, infection prevention and control measures, and community risk communication. 
+Since 2018, India has reported NiV outbreaks in Kerala and West Bengal States. The most recent outbreak preceding the current event was reported in Kerala State in June 2026.
+For some people, Nipah virus infection may be asymptomatic. However, most people develop a fever, and symptoms involving the brain and/or the lungs. Severe disease is particularly associated with people presenting with neurological symptoms, with progression to brain swelling (encephalitis) and, frequently, death.
+Prevention of NiV infection relies on reducing exposure to infected animals and potentially contaminated foods, preventing transmission between people, early detection, and appropriate supportive care.
+Based on current evidence, characterized by rare outbreaks, limited human-to-human transmission, no sustained global spread, and improving response capacities, the overall global public health risk posed by this current NiV outbreak is assessed as low.</description>
+    </item>
     <item>
       <title>Ebola disease caused by Bundibugyo virus- Democratic Republic of the Congo</title>
       <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636</link>
@@ -327,15 +340,6 @@ WHO emphasizes the importance of active surveillance, timely laboratory testing,
       <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues to evolve rapidly, with sustained transmission and increasing numbers of reported cases. As of 17 June, a cumulative of 896 confirmed cases, including 232 deaths, have been reported from the Democratic Republic of the Congo. As of 18 June, Uganda has reported 19 confirmed cases including two deaths, as well as one probable case who has died. 
 In Uganda, the outbreak remains epidemiologically linked to transmission originating in the Democratic Republic of the Congo, with evidence of both imported infections and secondary transmission among contacts and healthcare workers. Uganda has not reported any new cases since 5 June 2026.
 National authorities in the two affected countries, in collaboration with WHO and partners, are implementing an extensive set of response measures. A regional preparedness and prioritization framework continues to guide readiness activities across the African Region.</description>
-    </item>
-    <item>
-      <title>Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo &amp; Uganda</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON607</link>
-      <guid isPermaLink="false">2026-DON607</guid>
-      <pubDate>Sat, 13 Jun 2026 08:15:15 GMT</pubDate>
-      <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues to evolve rapidly, with increasing case numbers and geographic spread. As of 10 June, a cumulative of 676 confirmed cases, including 136 deaths, have been reported from the Democratic Republic of the Congo. As of 11 June, Uganda has reported 19 confirmed cases including two deaths, as well as one probable case who has died. 
-In Uganda, the outbreak remains epidemiologically linked to transmission originating in the Democratic Republic of the Congo, with evidence of both imported infections and secondary transmission among contacts and healthcare workers. Uganda has not reported any new cases in the past six days. 
-National authorities in the two affected countries, in collaboration with WHO and partners, are implementing a comprehensive package of response measures. A regional preparedness and prioritization framework continues to guide readiness activities across the African Region.</description>
     </item>
   </channel>
 </rss>
