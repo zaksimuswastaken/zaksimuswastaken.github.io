@@ -6,27 +6,300 @@
     <description>Papers and pages Gwern has newly annotated, from Gwern.net's newest-links page. Not affiliated with Gwern.net.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/gwern-links.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:31:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:47:59 GMT</lastBuildDate>
+    <item>
+      <title>Education, Poverty and Terrorism: Is There a Causal Connection?</title>
+      <link>https://gwern.net/doc/crime/terrorism/2003-krueger.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/crime/terrorism/2003-krueger.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Krueger &amp; Malečková 2003</description>
+    </item>
+    <item>
+      <title>Hypothalamic Neurochemical and Microglial Suppression in Long-Standing Human Hibernation-Like Syndrome</title>
+      <link>https://gwern.net/doc/cryonics/2026-jiang.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/cryonics/2026-jiang.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Jiang et al 2026</description>
+    </item>
+    <item>
+      <title>The Error Rate of Algorithm Analyses</title>
+      <link>https://gwern.net/doc/cs/algorithm/2025-bernstein.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/cs/algorithm/2025-bernstein.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Bernstein 2025. The error rate of algorithm analyses</description>
+    </item>
+    <item>
+      <title>Accounting for the Effect of Health on Economic Growth</title>
+      <link>https://gwern.net/doc/economics/2007-weil.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/2007-weil.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Weil 2007</description>
+    </item>
+    <item>
+      <title>Defensive Medicine: Evidence from Military Immunity</title>
+      <link>https://gwern.net/doc/economics/2019-frakes.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/2019-frakes.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Frakes &amp; Gruber 2019</description>
+    </item>
+    <item>
+      <title>Noise, Cognitive Function, and Worker Productivity</title>
+      <link>https://gwern.net/doc/economics/2021-dean.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/2021-dean.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Dean 2021</description>
+    </item>
+    <item>
+      <title>Taxation and Innovation in the Twentieth Century</title>
+      <link>https://gwern.net/doc/economics/2022-akcigit.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/2022-akcigit.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Akcigit et al 2022</description>
+    </item>
+    <item>
+      <title>Nexus Tax Laws and Economies of Density in E-Commerce: A Study of Amazon's Fulfillment Center Network</title>
+      <link>https://gwern.net/doc/economics/2023-houde.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/2023-houde.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Houde et al 2023</description>
+    </item>
+    <item>
+      <title>Recipes and Economic Growth: A Combinatorial March Down an Exponential Tail</title>
+      <link>https://gwern.net/doc/economics/2023-jones-2.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/2023-jones-2.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Jones 2023b</description>
+    </item>
+    <item>
+      <title>Opportunity Unraveled: Private Information and the Missing Markets for Financing Human Capital</title>
+      <link>https://gwern.net/doc/economics/2024-herbst.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/2024-herbst.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Herbst &amp; Hendren 2024</description>
+    </item>
+    <item>
+      <title>Negative Externalities of Temporary Reductions in Cognition: Evidence from Particulate Matter Pollution and Fatal Car Crashes</title>
+      <link>https://gwern.net/doc/economics/2026-burton.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/2026-burton.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Burton &amp; Roach 2026. Negative externalities of temporary reductions in cognition: Evidence from particulate matter pollution and fatal car crashes</description>
+    </item>
+    <item>
+      <title>Deadwood Labor? The Effects of Eliminating Employment Protection for Older Workers</title>
+      <link>https://gwern.net/doc/economics/2026-saez.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/2026-saez.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Saez et al 2026</description>
+    </item>
+    <item>
+      <title>The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States</title>
+      <link>https://gwern.net/doc/economics/2026-vivalt.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/2026-vivalt.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Vivalt et al 2026</description>
+    </item>
+    <item>
+      <title>Robots and Firm Investment</title>
+      <link>https://gwern.net/doc/economics/automation/2025-benmelech.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/automation/2025-benmelech.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Benmelech &amp; Zator 2025. Robots and firm investment</description>
+    </item>
+    <item>
+      <title>Generative AI at Work</title>
+      <link>https://gwern.net/doc/economics/automation/2025-brynjolfsson.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/automation/2025-brynjolfsson.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Brynjolfsson et al 2025</description>
+    </item>
+    <item>
+      <title>Wealth and Property Taxation in the United States</title>
+      <link>https://gwern.net/doc/economics/georgism/2026-dray.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/georgism/2026-dray.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Dray et al 2026</description>
+    </item>
+    <item>
+      <title>Competing for Quality: Coordination Failure in Dairy Genetics Markets</title>
+      <link>https://gwern.net/doc/genetics/selection/artificial/2026-funesleal.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/genetics/selection/artificial/2026-funesleal.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Funes-Leal &amp; Hutchins 2026</description>
+    </item>
+    <item>
+      <title>Praying for Rain</title>
+      <link>https://gwern.net/doc/history/2026-espinsanchez.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/history/2026-espinsanchez.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Espín-Sánchez et al 2026</description>
+    </item>
+    <item>
+      <title>The Cognitive Effects of Micronutrient Deficiency: Evidence from Salt Iodization in the United States</title>
+      <link>https://gwern.net/doc/iodine/2017-feyrer.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/iodine/2017-feyrer.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Feyrer et al 2017</description>
+    </item>
+    <item>
+      <title>The Psychology of Poverty: Where Do We Stand?</title>
+      <link>https://gwern.net/doc/iq/ses/2023-haushofer.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/iq/ses/2023-haushofer.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Haushofer &amp; Salicath 2023</description>
+    </item>
+    <item>
+      <title>On the Shape of the Ability-Earnings Relation</title>
+      <link>https://gwern.net/doc/iq/ses/2023-tervio.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/iq/ses/2023-tervio.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Terviö 2023</description>
+    </item>
+    <item>
+      <title>Can Cash Transfers Improve Maternal Well-Being and Family Processes among Families With Young Children? An Experimental Analysis</title>
+      <link>https://gwern.net/doc/iq/ses/2024-magnuson.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/iq/ses/2024-magnuson.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Magnuson et al 2024. Can Cash Transfers Improve Maternal Well-being and Family Processes among Families with Young Children? An Experimental Analysis</description>
+    </item>
+    <item>
+      <title>Does E-Cigarette Advertising Encourage Adult Smokers to Quit?</title>
+      <link>https://gwern.net/doc/nicotine/2019-dave.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/nicotine/2019-dave.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Dave et al 2019. Does e-cigarette advertising encourage adult smokers to quit?</description>
+    </item>
+    <item>
+      <title>The Effect of Smoking Cessation on Mental Health: Evidence from a Randomized Trial</title>
+      <link>https://gwern.net/doc/nicotine/2025-meckel.html</link>
+      <guid isPermaLink="true">https://gwern.net/doc/nicotine/2025-meckel.html</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Meckel &amp; Rittenhouse 2025. The effect of smoking cessation on mental health: Evidence from a randomized trial</description>
+    </item>
+    <item>
+      <title>Persistence in Policy: Evidence from Close Votes</title>
+      <link>https://gwern.net/doc/politics/2024-freitasgroff.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/politics/2024-freitasgroff.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Freitas-Groff 2024</description>
+    </item>
+    <item>
+      <title>Charismatic Leaders and Democratic Backsliding</title>
+      <link>https://gwern.net/doc/politics/2025-hollyer.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/politics/2025-hollyer.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Hollyer et al 2025</description>
+    </item>
+    <item>
+      <title>Zero-Sum Thinking and the Roots of US Political Differences</title>
+      <link>https://gwern.net/doc/politics/2026-chinoy.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/politics/2026-chinoy.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Chinoy et al 2026</description>
+    </item>
+    <item>
+      <title>In-Person Schooling and Youth Suicide: Evidence from School Calendars and Pandemic School Closures</title>
+      <link>https://gwern.net/doc/psychiatry/2024-hansen.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/psychiatry/2024-hansen.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Hansen et al 2024</description>
+    </item>
+    <item>
+      <title>Long-Run Effects of Lottery Wealth on Psychological Well-Being</title>
+      <link>https://gwern.net/doc/psychology/2020-lindqvist.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/psychology/2020-lindqvist.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Lindqvist et al 2020</description>
+    </item>
+    <item>
+      <title>Simple Actions, Complex Habits: Lessons from Hospital Hand Hygiene</title>
+      <link>https://gwern.net/doc/psychology/2022-wellsjo.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/psychology/2022-wellsjo.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Wellsjo 2022</description>
+    </item>
+    <item>
+      <title>Voicing Disagreement in Science: Missing Women</title>
+      <link>https://gwern.net/doc/science/2023-klinowski.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/science/2023-klinowski.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Klinowski 2023</description>
+    </item>
+    <item>
+      <title>Investing in Schools: Capital Spending, Facility Conditions, and Student Achievement</title>
+      <link>https://gwern.net/doc/sociology/2016-martorell.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/sociology/2016-martorell.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Martorell et al 2016. Investing in schools: capital spending, facility conditions, and student achievement</description>
+    </item>
+    <item>
+      <title>The Long-Run Impacts of a Universal Child Care Program</title>
+      <link>https://gwern.net/doc/sociology/2019-baker.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/sociology/2019-baker.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Baker et al 2019</description>
+    </item>
+    <item>
+      <title>Measuring the Welfare Effects of Shame and Pride</title>
+      <link>https://gwern.net/doc/sociology/2022-butera.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/sociology/2022-butera.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Butera et al 2022</description>
+    </item>
+    <item>
+      <title>When Product Markets Become Collective Traps: The Case of Social Media</title>
+      <link>https://gwern.net/doc/sociology/technology/2025-bursztyn.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/sociology/technology/2025-bursztyn.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Bursztyn et al 2025</description>
+    </item>
+    <item>
+      <title>Influencer Dynamics</title>
+      <link>https://gwern.net/doc/sociology/technology/parasocial/2026-smith.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/sociology/technology/parasocial/2026-smith.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Smith 2026</description>
+    </item>
+    <item>
+      <title>Policy Evaluation in Uncertain Economic Environments</title>
+      <link>https://gwern.net/doc/statistics/decision/2003-brock-2.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/statistics/decision/2003-brock-2.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Brock et al 2003b</description>
+    </item>
+    <item>
+      <title>Bracket Stamina: Inferring the Intent of Other Agents in a Multiplayer Kelly Coin Flip Game</title>
+      <link>https://gwern.net/doc/statistics/decision/2023-banatt.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/statistics/decision/2023-banatt.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Banatt &amp; LaFortune 2023</description>
+    </item>
+    <item>
+      <title>Accurate Estimation of Small Effects: Illustration Through Air Pollution and Health</title>
+      <link>https://gwern.net/doc/statistics/power-analysis/2026-bagilet.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/statistics/power-analysis/2026-bagilet.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Bagilet 2026</description>
+    </item>
+    <item>
+      <title>The Three-Body Problem Is Computationally Hard</title>
+      <link>https://arxiv.org/abs/2612.22767</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.22767</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Doron-Arad &amp; Mossel 2026. The Three-Body Problem is Computationally Hard</description>
+    </item>
+    <item>
+      <title>Hamiltonian Systems As Machines Over the Reals</title>
+      <link>https://u.cs.biu.ac.il/~schiff/Papers/prepap9.pdf</link>
+      <guid isPermaLink="true">https://u.cs.biu.ac.il/~schiff/Papers/prepap9.pdf</guid>
+      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
+      <description>Schiff 1995. Hamiltonian Systems as Machines Over the Reals</description>
+    </item>
     <item>
       <title>Fastest Known Bacterium Powers Emergent Collective Motility With Internal Respiratory Membranes</title>
       <link>https://www.biorxiv.org/content/10.64898/2026.11.30.770408.full</link>
       <guid isPermaLink="true">https://www.biorxiv.org/content/10.64898/2026.11.30.770408.full</guid>
       <pubDate>Sat, 19 Dec 2026 21:31:54 GMT</pubDate>
       <description>Schaible et al 2026. Fastest known bacterium powers emergent collective motility with internal respiratory membranes</description>
-    </item>
-    <item>
-      <title>Iodine Supplementation in the Newborn</title>
-      <link>https://gwern.net/doc/iodine/2014-ghirri.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/iodine/2014-ghirri.pdf</guid>
-      <pubDate>Sat, 19 Dec 2026 21:31:54 GMT</pubDate>
-      <description>Ghirri et al 2014</description>
-    </item>
-    <item>
-      <title>60,000 Generations of Evolution in Perpetual Exponential Growth</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.11.28.767365.full</link>
-      <guid isPermaLink="true">https://www.biorxiv.org/content/10.64898/2026.11.28.767365.full</guid>
-      <pubDate>Sat, 19 Dec 2026 21:31:54 GMT</pubDate>
-      <description>Vigouroux et al 2026. 60,000 generations of evolution in perpetual exponential growth</description>
     </item>
     <item>
       <title>Data-Driven Fluid Simulations Using Regression Forests</title>
@@ -78,277 +351,11 @@
       <description>Stewart et al 2015</description>
     </item>
     <item>
-      <title>A Genomic Analysis of Mouse Models of Breast Cancer Reveals Molecular Features of Mouse Models and Relationships to Human Breast Cancer</title>
-      <link>https://gwern.net/doc/genetics/2014-hollern.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/genetics/2014-hollern.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Hollern &amp; Andrechek 2014. A genomic analysis of mouse models of breast cancer reveals molecular features of mouse models and relationships to human breast cancer</description>
-    </item>
-    <item>
-      <title>A Meta-Analysis of Estimated Genetic and Environmental Effects on Smoking Behavior in Male and Female Adult Twins</title>
-      <link>https://gwern.net/doc/genetics/heritable/2003-li-2.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/genetics/heritable/2003-li-2.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Li et al 2003b. A meta-analysis of estimated genetic and environmental effects on smoking behavior in male and female adult twins</description>
-    </item>
-    <item>
-      <title>Widespread Covariation of Early Environmental Exposures and Trait-Associated Polygenic Variation</title>
-      <link>https://gwern.net/doc/genetics/heritable/correlation/2017-krapohl.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/genetics/heritable/correlation/2017-krapohl.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Krapohl et al 2017. Widespread covariation of early environmental exposures and trait-associated polygenic variation</description>
-    </item>
-    <item>
-      <title>Open-Pollinated versus Hybrid Maize Cultivars</title>
-      <link>https://gwern.net/doc/genetics/selection/artificial/2011-kutka.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/genetics/selection/artificial/2011-kutka.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Kutka 2011</description>
-    </item>
-    <item>
-      <title>Recent Natural Selection Causes Adaptive Evolution of an Avian Polygenic Trait</title>
-      <link>https://gwern.net/doc/genetics/selection/natural/2017-bosse.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/genetics/selection/natural/2017-bosse.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Bosse et al 2017. Recent natural selection causes adaptive evolution of an avian polygenic trait</description>
-    </item>
-    <item>
-      <title>Considerations Relating to the Study of Group Differences in Intelligence</title>
-      <link>https://gwern.net/doc/iq/2007-hunt.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/iq/2007-hunt.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Hunt &amp; Carlson 2007</description>
-    </item>
-    <item>
-      <title>Duration of Activity and Mode of Action of Modafinil: Studies on Sleep and Wakefulness in Humans</title>
-      <link>https://gwern.net/doc/modafinil/2013-turner.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/modafinil/2013-turner.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Turner et al 2013. Duration of activity and mode of action of modafinil: Studies on sleep and wakefulness in humans</description>
-    </item>
-    <item>
-      <title>Psychedelic Agents in Creative Problem-Solving: A Pilot Study</title>
-      <link>https://gwern.net/doc/psychedelic/1966-harman.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/psychedelic/1966-harman.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Harman et al 1966</description>
-    </item>
-    <item>
-      <title>Examining the Relationship between Trace Lithium in Drinking Water and the Rising Rates of Age-Adjusted Alzheimer’s Disease Mortality in Texas</title>
-      <link>https://gwern.net/doc/psychiatry/lithium/2017-fajardo.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/psychiatry/lithium/2017-fajardo.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Fajardo et al 2017</description>
-    </item>
-    <item>
-      <title>Validity of Psychological Assessment: Validation of Inferences from Persons’ Responses and Performances As Scientific Inquiry into Score Meaning</title>
-      <link>https://gwern.net/doc/psychology/1994-messick.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/psychology/1994-messick.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Messick 1994. Validity of Psychological Assessment: Validation of Inferences from Persons’ Responses and Performances as Scientific Inquiry into Score Meaning</description>
-    </item>
-    <item>
-      <title>Debiasing the Mind Through Meditation</title>
-      <link>https://gwern.net/doc/psychology/cognitive-bias/sunk-cost/2013-hafenbrack.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/psychology/cognitive-bias/sunk-cost/2013-hafenbrack.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Hafenbrack et al 2013</description>
-    </item>
-    <item>
-      <title>A Dual-Systems Perspective on Addiction: Contributions from Neuroimaging and Cognitive Training</title>
-      <link>https://gwern.net/doc/psychology/willpower/2014-mcclure.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/psychology/willpower/2014-mcclure.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>McClure &amp; Bickel 2014. A dual-systems perspective on addiction: contributions from neuroimaging and cognitive training</description>
-    </item>
-    <item>
-      <title>Francis Galton’s Account of the Invention of Correlation</title>
-      <link>https://gwern.net/doc/statistics/1989-stigler.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/statistics/1989-stigler.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Stigler 1989</description>
-    </item>
-    <item>
-      <title>Cross-Validated Cox Regression on Microarray Gene Expression Data</title>
-      <link>https://gwern.net/doc/statistics/2006-vanhouwelingen.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/statistics/2006-vanhouwelingen.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Houwelingen et al 2005. Cross-validated Cox regression on microarray gene expression data</description>
-    </item>
-    <item>
-      <title>Lie for a Dime</title>
-      <link>https://gwern.net/doc/statistics/bias/2017-chandler.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/statistics/bias/2017-chandler.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Chandler &amp; Paolacci 2017</description>
-    </item>
-    <item>
-      <title>Inference for Nonprobability Samples</title>
-      <link>https://gwern.net/doc/statistics/bias/2017-elliott.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/statistics/bias/2017-elliott.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Elliott &amp; Valliant 2017</description>
-    </item>
-    <item>
-      <title>Meta-Regression Methods for Detecting and Estimating Empirical Effects in the Presence of Publication Selection*</title>
-      <link>https://gwern.net/doc/statistics/bias/publication/2008-stanley.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/statistics/bias/publication/2008-stanley.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Stanley 2007</description>
-    </item>
-    <item>
-      <title>Selection Bias in Observational and Experimental Studies</title>
-      <link>https://gwern.net/doc/statistics/causality/1994-ellenberg.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/statistics/causality/1994-ellenberg.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Ellenberg 1994. Selection bias in observational and experimental studies</description>
-    </item>
-    <item>
-      <title>What Went Wrong? Reflections on Science by Observation and The Bell Curve</title>
-      <link>https://gwern.net/doc/statistics/causality/1998-glymour.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/statistics/causality/1998-glymour.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Glymour 1998</description>
-    </item>
-    <item>
-      <title>Nonexperimental Versus Experimental Estimates of Earnings Impacts</title>
-      <link>https://gwern.net/doc/statistics/causality/2003-glazerman.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/statistics/causality/2003-glazerman.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Glazerman et al 2003</description>
-    </item>
-    <item>
-      <title>Let’s Put Garbage-Can Regressions and Garbage-Can Probits Where They Belong</title>
-      <link>https://gwern.net/doc/statistics/causality/2005-achen.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/statistics/causality/2005-achen.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Achen 2005</description>
-    </item>
-    <item>
-      <title>The Diet Problem of Food Menu for Starbucks in Malaysia: Linear Programming Problem</title>
-      <link>https://gwern.net/doc/statistics/decision/2024-abdulrahim.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/statistics/decision/2024-abdulrahim.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Anuar et al 2024</description>
-    </item>
-    <item>
-      <title>The Rise and Decline of an Open Collaboration System: How Wikipedia’s Reaction to Popularity Is Causing Its Decline</title>
-      <link>https://gwern.net/doc/wikipedia/2013-halfaker.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/wikipedia/2013-halfaker.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Halfaker et al 2013</description>
-    </item>
-    <item>
-      <title>Bedtime Procrastination: A Self-Regulation Perspective on Sleep Insufficiency in the General Population</title>
-      <link>https://gwern.net/doc/zeo/2014-kroese.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/zeo/2014-kroese.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Kroese et al 2014. Bedtime procrastination: A self-regulation perspective on sleep insufficiency in the general population</description>
-    </item>
-    <item>
-      <title>Introducing GPT-6.3 Astra</title>
-      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
-      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-3-astra/</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>OpenAI 2026</description>
-    </item>
-    <item>
-      <title>Fifty Years of Memory for Names and Faces: A Cross-Sectional Approach</title>
-      <link>https://gwern.net/doc/psychology/spaced-repetition/1975-bahrick.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/psychology/spaced-repetition/1975-bahrick.pdf</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Bahrick et al 1975</description>
-    </item>
-    <item>
-      <title>Postmortem Memory of Public Figures in News and Social Media</title>
-      <link>https://gwern.net/doc/culture/2021-west.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/culture/2021-west.pdf</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>West et al 2021. Postmortem memory of public figures in news and social media</description>
-    </item>
-    <item>
-      <title>On the Very Long-Term Retention of Knowledge Acquired Through Formal Education: Twelve Years of Cognitive Psychology</title>
-      <link>https://gwern.net/doc/psychology/spaced-repetition/1991-conway.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/psychology/spaced-repetition/1991-conway.pdf</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Conway et al 1991</description>
-    </item>
-    <item>
-      <title>Constant-Time Dynamic Dictionaries Need Randomness</title>
-      <link>https://arxiv.org/abs/2612.15100</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.15100</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Yingchareonthawornchai &amp; Zuzic 2026</description>
-    </item>
-    <item>
-      <title>Prefill Awareness in Large Language Models</title>
-      <link>https://arxiv.org/abs/2606.12747</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2606.12747</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Wang et al 2026</description>
-    </item>
-    <item>
-      <title>More Than 2⁄3rds of the Zeta Zeros Are Simple and on the Critical Line</title>
-      <link>https://arxiv.org/abs/2608.13637#anthropic</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2608.13637#anthropic</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Alpöge &amp; Furman 2026. More than 2⁄3 rds of the zeta zeros are simple and on the critical line</description>
-    </item>
-    <item>
-      <title>Emergence World: Adversarial Stress-Testing of Long-Horizon Multi-Agent Systems</title>
-      <link>https://arxiv.org/abs/2609.17320</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2609.17320</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Akkil et al 2026</description>
-    </item>
-    <item>
-      <title>AI Agents Enable Mass Profiling</title>
-      <link>https://arxiv.org/abs/2612.02638</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.02638</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Paleka et al 2026</description>
-    </item>
-    <item>
-      <title>Trait Hitchhiking in LLM Post-Training</title>
-      <link>https://arxiv.org/abs/2611.14683</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.14683</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Soubki et al 2026</description>
-    </item>
-    <item>
-      <title>PocketRL: Training a 7B Language Model With Reinforcement Learning on One RTX 5090</title>
-      <link>https://arxiv.org/abs/2611.37942</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2611.37942</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Chung &amp; Du 2026. PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090</description>
-    </item>
-    <item>
-      <title>Complexity Limitations on Quantum Computation</title>
-      <link>https://arxiv.org/abs/cs/9811023</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/cs/9811023</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Fortnow &amp; Rogers 1998. Complexity limitations on quantum computation</description>
-    </item>
-    <item>
-      <title>History Below the Waterline: Enslaved Salvage Divers Harvesting Seaports’ Hinter-Seas in the Early Modern Atlantic</title>
-      <link>https://gwern.net/doc/history/2019-dawson-2.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/history/2019-dawson-2.pdf</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Dawson 2019b</description>
-    </item>
-    <item>
-      <title>Training Gaussian Mixture Models at Scale via Coresets</title>
-      <link>https://gwern.net/doc/www/arxiv.org/63796b6e380e019a2bad3f0653047387d8b49948.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/63796b6e380e019a2bad3f0653047387d8b49948.pdf</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Lučić et al 2017</description>
-    </item>
-    <item>
-      <title>QMA-Complete Problems</title>
-      <link>https://gwern.net/doc/www/arxiv.org/4f0c1b87dbe63e3405b180db07828d82a4f59e50.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/www/arxiv.org/4f0c1b87dbe63e3405b180db07828d82a4f59e50.pdf</guid>
-      <pubDate>Wed, 16 Dec 2026 21:49:57 GMT</pubDate>
-      <description>Bookatz 2012. QMA-complete problems</description>
+      <title>上海紅茶館 ～ Chinese Tea</title>
+      <link>https://gwern.net/doc/touhou/2011-05-08-zunba-chinesetea.mp3</link>
+      <guid isPermaLink="true">https://gwern.net/doc/touhou/2011-05-08-zunba-chinesetea.mp3</guid>
+      <pubDate>Sun, 08 May 2011 00:00:00 GMT</pubDate>
+      <description>zunba 2011</description>
     </item>
   </channel>
 </rss>

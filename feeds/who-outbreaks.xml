@@ -6,7 +6,16 @@
     <description>WHO Disease Outbreak News, converted to RSS from WHO's public API. Not affiliated with WHO.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/who-outbreaks.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:09:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:32:44 GMT</lastBuildDate>
+    <item>
+      <title>Middle East respiratory syndrome (MERS) - China</title>
+      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638</link>
+      <guid isPermaLink="false">2026-DON638</guid>
+      <pubDate>Sun, 20 Dec 2026 16:32:44 GMT</pubDate>
+      <description>On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, in Urumqi, Xinjiang, China. All three cases were over 50 years of age and had underlying medical conditions. None were health and care workers. Based on case investigations as of 18 December 2026, China has reported that none of the three cases had a history of international travel or travel outside Urumqi during the 14 days preceding symptom onset, and none reported contact with MERS cases, camels or camel-derived products. Chinese authorities state that no epidemiological link among the three cases has been identified thus far. No secondary cases have been identified so far. Three hundred and sixty seven contacts have reportedly been identified from the three confirmed cases, and at present no secondary cases were reported to have been detected among contacts who completed follow-up, although investigations remain ongoing. Investigations into potential exposures of cases are ongoing, with public health measures implemented. 
+China has previously reported one imported case of MERS-CoV infection in May 2015, linked to a healthcare-associated outbreak in the Republic of Korea.
+WHO will update its risk assessment based on the findings from the ongoing investigations in China. WHO last assessed the global risk of MERS-CoV as moderate, as published in the global Risk Assessment on 29 January 2026, reflecting the continued sporadic zoonotic spillover in the Arabian Peninsula from dromedary camels, the potential for health care-associated onwards transmission and the possibility of international importation into countries where the disease is not endemic. </description>
+    </item>
     <item>
       <title>Nipah virus infection-India</title>
       <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634</link>
@@ -331,15 +340,6 @@ The current event involves a single confirmed case, with no secondary transmissi
 The recent rapid risk assessment assessed geographical variations in vaccination coverage, evidence of viral circulation, and the presence of competent vectors, concluding that unvaccinated populations in countries or areas with a history of yellow fever transmission remain at greatest risk. Transmission dynamics are further influenced by seasonal ecological factors, particularly rainfall, temperature, and mosquito abundance.  
 Outbreaks reported from October 2025 through May 2026 in countries or areas with a history of yellow fever transmission were generally consistent with seasonal patterns or reflected gaps in immunization coverage. In contrast, cases detected in previously unaffected areas suggest viral introduction and an increased risk of urban transmission. No imported cases were detected outside the two affected WHO regions, but expanding vector suitability, rapid urbanization, climate shifts, and increased mobility continue to create conditions conducive to international spread.
 WHO emphasizes the importance of active surveillance, timely laboratory testing, cross-border coordination, and information sharing. Vaccination remains the primary means for the prevention and control of yellow fever. WHO continues to support countries in expanding vaccination coverage through routine immunization programmes and preventive vaccination campaigns to enhance population immunity and reduce the risk of outbreaks.</description>
-    </item>
-    <item>
-      <title>Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo &amp; Uganda</title>
-      <link>https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON608</link>
-      <guid isPermaLink="false">2026-DON608</guid>
-      <pubDate>Fri, 19 Jun 2026 12:51:03 GMT</pubDate>
-      <description>The Bundibugyo virus disease (BVD) outbreak in the Democratic Republic of the Congo continues to evolve rapidly, with sustained transmission and increasing numbers of reported cases. As of 17 June, a cumulative of 896 confirmed cases, including 232 deaths, have been reported from the Democratic Republic of the Congo. As of 18 June, Uganda has reported 19 confirmed cases including two deaths, as well as one probable case who has died. 
-In Uganda, the outbreak remains epidemiologically linked to transmission originating in the Democratic Republic of the Congo, with evidence of both imported infections and secondary transmission among contacts and healthcare workers. Uganda has not reported any new cases since 5 June 2026.
-National authorities in the two affected countries, in collaboration with WHO and partners, are implementing an extensive set of response measures. A regional preparedness and prioritization framework continues to guide readiness activities across the African Region.</description>
     </item>
   </channel>
 </rss>
