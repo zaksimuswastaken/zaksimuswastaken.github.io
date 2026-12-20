@@ -6,7 +6,21 @@
     <description>New and revised SEP entries, converted to RSS from the SEP's What's New page. Not affiliated with the SEP.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/sep-new.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Revised: Isaac Polqar</title>
+      <link>https://plato.stanford.edu/entries/polqar/</link>
+      <guid isPermaLink="false">sep-polqar-revised-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Revised entry by Racheli Haliva. Changes to: Bibliography</description>
+    </item>
+    <item>
+      <title>Revised: 18th Century British Aesthetics</title>
+      <link>https://plato.stanford.edu/entries/aesthetics-18th-british/</link>
+      <guid isPermaLink="false">sep-aesthetics-18th-british-revised-20261220</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Revised entry by James Shelley. Changes to: Main text, Bibliography</description>
+    </item>
     <item>
       <title>New: The School of Ibn ʿArabi</title>
       <link>https://plato.stanford.edu/entries/ibn-arabi-school/</link>
