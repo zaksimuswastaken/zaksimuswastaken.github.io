@@ -2,7 +2,7 @@
 """Builds the "everything written" book pages from data/books.csv.
 
 Each row of the CSV is one book. Each question gets one page in
-archivedstuff/everythingwritten/, with its books in the order of the rows.
+archivedstuff/everythingwritten/, with its books sorted by author, then title.
 
 The "route" column says where a book's link goes:
   hosted   a copy in archivedstuff/everythingwritten/texts/
@@ -12,6 +12,8 @@ The "route" column says where a book's link goes:
 A hosted book must be public domain in the US, where GitHub is: its edition_year
 (the year that edition or translation was first published) must be more than 95
 years ago. The build stops if a hosted book fails that test or its file is missing.
+
+edition_year and note are for keeping track and never show on the page.
 
 Standard library only, like the other scripts.
 
@@ -23,6 +25,7 @@ import csv
 import os
 import re
 import sys
+import unicodedata
 from datetime import date
 from html import escape as escape_html
 
@@ -72,7 +75,7 @@ PAGE = """<!DOCTYPE html>
 	</header>
 	
 	<br>
-	<p>Sorted from oldest to newest.</p>
+	<p>Sorted alphabetically by author last name, first name, then book title.</p>
 		<ul>
 {items}
 		</ul>
@@ -119,17 +122,19 @@ def problem(row):
 
 def item(row):
     if row["route"] == "library":
-        where = "still under copyright: find it in a library"
-    elif row["route"] == "hosted":
-        where = f"text from {row['source']}"
+        details = "still under copyright: find it in a library"
+    elif row["translator"]:
+        details = f"{row['translator']}'s translation, {row['source']}"
     else:
-        where = f"free to read at {row['source']}"
-    details = ", ".join(x for x in (row["edition"], row["edition_year"], row["note"], where) if x)
-    html = (f'<a href="{escape_html(row["link"])}"><b>{escape(row["author"])}</b> - '
-            f'<i>{escape(row["title"])}</i></a> ({escape(details)})')
-    if row["also_link"]:
-        html += f' [<a href="{escape_html(row["also_link"])}">{escape(row["also_label"])}</a>]'
-    return f"\t\t\t<li>{html}</li>"
+        details = row["source"]
+    return (f'\t\t\t<li><a href="{escape_html(row["link"])}"><b>{escape(row["author"])}</b> - '
+            f'<i>{escape(row["title"])}</i></a> ({escape(details)})</li>')
+
+
+def sort_key(row):
+    """Author, then title, ignoring case and accents."""
+    text = unicodedata.normalize("NFD", f"{row['author']}\n{row['title']}")
+    return "".join(c for c in text if not unicodedata.combining(c)).lower()
 
 
 def main():
@@ -146,7 +151,7 @@ def main():
     for question, books in pages.items():
         name = re.sub(r"[^a-z0-9]", "", question.lower()) + ".html"
         with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="\n") as f:
-            f.write(PAGE.format(title=escape(question), items="\n".join(map(item, books))))
+            f.write(PAGE.format(title=escape(question), items="\n".join(map(item, sorted(books, key=sort_key)))))
         print(f"{name}: {len(books)} books")
 
 
