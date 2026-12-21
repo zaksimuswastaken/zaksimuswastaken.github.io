@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """Builds the "everything written" book pages from data/books.csv.
 
-Each row of the CSV is one book. Each question gets one page in
+Each row of the CSV is one book on one page, so a book on two pages has two rows.
+The "page" column is the page's title. Each page goes in
 archivedstuff/everythingwritten/, with its books sorted by author, then title.
-The questions are listed, in the order they first appear, on booksbyquestion.html.
+
+The "index" column says which list the page belongs to: "question" pages are listed
+on booksbyquestion.html and "tradition" pages on booksbytradition.html, in the order
+they first appear.
 
 The "route" column says where a book's link goes:
   hosted   a copy in archivedstuff/everythingwritten/texts/
@@ -100,8 +104,11 @@ PAGE = """<!DOCTYPE html>
 """
 
 
-INDEX = "booksbyquestion.html"
-BACK = f'\t\t<p style="margin-left: 10px;"><a href="{INDEX}"><i>back to books by question</i></a></p>\n'
+INDEXES = {
+    "question": ("booksbyquestion.html", "Books by Question"),
+    "tradition": ("booksbytradition.html", "Books by Tradition"),
+}
+BACK = '\t\t<p style="margin-left: 10px;"><a href="{}"><i>back to {}</i></a></p>\n'
 INTRO = "\t<p>Sorted alphabetically by author last name, first name, then book title.</p>\n"
 
 
@@ -111,6 +118,8 @@ def escape(text):
 
 def problem(row):
     """What is wrong with a row, or None."""
+    if row["index"] not in INDEXES:
+        return f"index is {row['index']!r}, not {' or '.join(INDEXES)}"
     if row["route"] not in ("hosted", "linked", "library"):
         return f"route is {row['route']!r}, not hosted, linked or library"
     if not row["link"]:
@@ -158,14 +167,17 @@ def main():
 
     pages = {}
     for r in rows:
-        pages.setdefault(r["question"], []).append(r)
-    links = []
-    for question, books in pages.items():
-        name = re.sub(r"[^a-z0-9]", "", question.lower()) + ".html"
-        write(name, question, map(item, sorted(books, key=sort_key)), BACK, INTRO)
-        links.append(f'\t\t\t<li><a href="{name}">{escape(question)}</a></li>')
+        pages.setdefault((r["index"], r["page"]), []).append(r)
+    links = {index: [] for index in INDEXES}
+    for (index, page), books in pages.items():
+        name = re.sub(r"[^a-z0-9]", "", page.lower()) + ".html"
+        index_name, index_title = INDEXES[index]
+        back = BACK.format(index_name, index_title.lower())
+        write(name, page, map(item, sorted(books, key=sort_key)), back, INTRO)
+        links[index].append(f'\t\t\t<li><a href="{name}">{escape(page)}</a></li>')
         print(f"{name}: {len(books)} books")
-    write(INDEX, "Books by Question", links)
+    for index, (name, title) in INDEXES.items():
+        write(name, title, links[index])
 
 
 if __name__ == "__main__":
