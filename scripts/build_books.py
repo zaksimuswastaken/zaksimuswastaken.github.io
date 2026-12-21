@@ -3,6 +3,7 @@
 
 Each row of the CSV is one book. Each question gets one page in
 archivedstuff/everythingwritten/, with its books sorted by author, then title.
+The questions are listed, in the order they first appear, on booksbyquestion.html.
 
 The "route" column says where a book's link goes:
   hosted   a copy in archivedstuff/everythingwritten/texts/
@@ -71,12 +72,11 @@ PAGE = """<!DOCTYPE html>
 	<header>
 		<p><a href="../../index.html"><i>back to home</i></a></p>
 		<p style="margin-left: 5px;"><a href="../archivehub.html"><i>back to archive hub</i></a></p>
-		<h1>{title}</h1>
+{back}		<h1>{title}</h1>
 	</header>
 	
 	<br>
-	<p>Sorted alphabetically by author last name, first name, then book title.</p>
-		<ul>
+{intro}		<ul>
 {items}
 		</ul>
 </body>
@@ -98,6 +98,11 @@ PAGE = """<!DOCTYPE html>
 
 </html>
 """
+
+
+INDEX = "booksbyquestion.html"
+BACK = f'\t\t<p style="margin-left: 10px;"><a href="{INDEX}"><i>back to books by question</i></a></p>\n'
+INTRO = "\t<p>Sorted alphabetically by author last name, first name, then book title.</p>\n"
 
 
 def escape(text):
@@ -127,14 +132,20 @@ def item(row):
         details = f"{row['translator']}'s translation, {row['source']}"
     else:
         details = row["source"]
-    return (f'\t\t\t<li><a href="{escape_html(row["link"])}"><b>{escape(row["author"])}</b> - '
-            f'<i>{escape(row["title"])}</i></a> ({escape(details)})</li>')
+    author = f"<b>{escape(row['author'])}</b> - " if row["author"] else ""
+    return (f'\t\t\t<li><a href="{escape_html(row["link"])}">{author}<i>{escape(row["title"])}</i></a> '
+            f'({escape(details)})</li>')
 
 
 def sort_key(row):
-    """Author, then title, ignoring case and accents."""
+    """Author, then title, ignoring case and accents. Books without an author come first."""
     text = unicodedata.normalize("NFD", f"{row['author']}\n{row['title']}")
     return "".join(c for c in text if not unicodedata.combining(c)).lower()
+
+
+def write(name, title, items, back="", intro=""):
+    with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="\n") as f:
+        f.write(PAGE.format(title=escape(title), back=back, intro=intro, items="\n".join(items)))
 
 
 def main():
@@ -148,11 +159,13 @@ def main():
     pages = {}
     for r in rows:
         pages.setdefault(r["question"], []).append(r)
+    links = []
     for question, books in pages.items():
         name = re.sub(r"[^a-z0-9]", "", question.lower()) + ".html"
-        with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="\n") as f:
-            f.write(PAGE.format(title=escape(question), items="\n".join(map(item, sorted(books, key=sort_key)))))
+        write(name, question, map(item, sorted(books, key=sort_key)), BACK, INTRO)
+        links.append(f'\t\t\t<li><a href="{name}">{escape(question)}</a></li>')
         print(f"{name}: {len(books)} books")
+    write(INDEX, "Books by Question", links)
 
 
 if __name__ == "__main__":
