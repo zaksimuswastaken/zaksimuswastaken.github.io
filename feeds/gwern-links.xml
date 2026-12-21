@@ -6,7 +6,35 @@
     <description>Papers and pages Gwern has newly annotated, from Gwern.net's newest-links page. Not affiliated with Gwern.net.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/gwern-links.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:47:59 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:56:40 GMT</lastBuildDate>
+    <item>
+      <title>Taxation and Innovation in the Twentieth Century</title>
+      <link>https://gwern.net/doc/economics/copyright/2022-akcigit.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/copyright/2022-akcigit.pdf</guid>
+      <pubDate>Mon, 21 Dec 2026 05:56:40 GMT</pubDate>
+      <description>Akcigit et al 2022</description>
+    </item>
+    <item>
+      <title>Opportunity Unraveled: Private Information and the Missing Markets for Financing Human Capital</title>
+      <link>https://gwern.net/doc/economics/mechanism-design/2024-herbst.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/economics/mechanism-design/2024-herbst.pdf</guid>
+      <pubDate>Mon, 21 Dec 2026 05:56:40 GMT</pubDate>
+      <description>Herbst &amp; Hendren 2024</description>
+    </item>
+    <item>
+      <title>In-Person Schooling and Youth Suicide: Evidence from School Calendars and Pandemic School Closures</title>
+      <link>https://gwern.net/doc/psychiatry/depression/2024-hansen.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/psychiatry/depression/2024-hansen.pdf</guid>
+      <pubDate>Mon, 21 Dec 2026 05:56:40 GMT</pubDate>
+      <description>Hansen et al 2024</description>
+    </item>
+    <item>
+      <title>Simple Actions, Complex Habits: Lessons from Hospital Hand Hygiene</title>
+      <link>https://gwern.net/doc/psychology/willpower/2022-wellsjo.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/psychology/willpower/2022-wellsjo.pdf</guid>
+      <pubDate>Mon, 21 Dec 2026 05:56:40 GMT</pubDate>
+      <description>Wellsjo 2022</description>
+    </item>
     <item>
       <title>Education, Poverty and Terrorism: Is There a Causal Connection?</title>
       <link>https://gwern.net/doc/crime/terrorism/2003-krueger.pdf</link>
@@ -50,13 +78,6 @@
       <description>Dean 2021</description>
     </item>
     <item>
-      <title>Taxation and Innovation in the Twentieth Century</title>
-      <link>https://gwern.net/doc/economics/2022-akcigit.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/economics/2022-akcigit.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Akcigit et al 2022</description>
-    </item>
-    <item>
       <title>Nexus Tax Laws and Economies of Density in E-Commerce: A Study of Amazon's Fulfillment Center Network</title>
       <link>https://gwern.net/doc/economics/2023-houde.pdf</link>
       <guid isPermaLink="true">https://gwern.net/doc/economics/2023-houde.pdf</guid>
@@ -69,13 +90,6 @@
       <guid isPermaLink="true">https://gwern.net/doc/economics/2023-jones-2.pdf</guid>
       <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
       <description>Jones 2023b</description>
-    </item>
-    <item>
-      <title>Opportunity Unraveled: Private Information and the Missing Markets for Financing Human Capital</title>
-      <link>https://gwern.net/doc/economics/2024-herbst.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/economics/2024-herbst.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Herbst &amp; Hendren 2024</description>
     </item>
     <item>
       <title>Negative Externalities of Temporary Reductions in Cognition: Evidence from Particulate Matter Pollution and Fatal Car Crashes</title>
@@ -197,25 +211,11 @@
       <description>Chinoy et al 2026</description>
     </item>
     <item>
-      <title>In-Person Schooling and Youth Suicide: Evidence from School Calendars and Pandemic School Closures</title>
-      <link>https://gwern.net/doc/psychiatry/2024-hansen.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/psychiatry/2024-hansen.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Hansen et al 2024</description>
-    </item>
-    <item>
       <title>Long-Run Effects of Lottery Wealth on Psychological Well-Being</title>
       <link>https://gwern.net/doc/psychology/2020-lindqvist.pdf</link>
       <guid isPermaLink="true">https://gwern.net/doc/psychology/2020-lindqvist.pdf</guid>
       <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
       <description>Lindqvist et al 2020</description>
-    </item>
-    <item>
-      <title>Simple Actions, Complex Habits: Lessons from Hospital Hand Hygiene</title>
-      <link>https://gwern.net/doc/psychology/2022-wellsjo.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/psychology/2022-wellsjo.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Wellsjo 2022</description>
     </item>
     <item>
       <title>Voicing Disagreement in Science: Missing Women</title>
