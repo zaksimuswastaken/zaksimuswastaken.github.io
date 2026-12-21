@@ -135,7 +135,9 @@ def problem(row):
 
 
 def item(row):
-    if row["route"] == "library":
+    if row["route"] == "library" and "no free copy" in row["note"]:
+        details = "no free copy found: find it in a library"
+    elif row["route"] == "library":
         details = "still under copyright: find it in a library"
     elif row["translator"]:
         details = f"{row['translator']}'s translation, {row['source']}"
