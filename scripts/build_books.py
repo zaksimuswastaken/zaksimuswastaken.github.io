@@ -129,8 +129,6 @@ def item(row):
             f'<i>{escape(row["title"])}</i></a> ({escape(details)})')
     if row["also_link"]:
         html += f' [<a href="{escape_html(row["also_link"])}">{escape(row["also_label"])}</a>]'
-    if row["gloss"]:
-        html += f'<br>{escape(row["gloss"])}'
     return f"\t\t\t<li>{html}</li>"
 
 

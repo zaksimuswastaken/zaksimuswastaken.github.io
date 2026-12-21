@@ -1,10 +1,10 @@
-question,author,title,gloss,edition,edition_year,source,route,link,note,also_label,also_link
-"What can be known, and how?",Plato,Theaetetus,knowledge,Benjamin Jowett's translation,1892,Project Gutenberg,hosted,texts/Plato_Theaetetus.htm,,,
-"What can be known, and how?",Sextus Empiricus,"Outlines of Pyrrhonism, Book I",suspend judgment,"Mary Mills Patrick's translation, printed with a study of Sextus",1899,Project Gutenberg,hosted,texts/SextusEmpiricus_OutlinesOfPyrrhonismBookI.htm#PYRRHONIC_SKETCHES,Book I of three,"all three books, in a library",https://search.worldcat.org/search?q=Sextus%20Empiricus%20Outlines%20of%20Pyrrhonism
-"What can be known, and how?",Nāgārjuna,Middle Way verses,emptiness,Stephen Batchelor's translation,2000,Wisdom Library,linked,https://www.wisdomlib.org/buddhism/book/m%C5%ABlamadhyamakak%C4%81rik%C4%81,still under copyright,,
-"What can be known, and how?","Descartes, René",Meditations on First Philosophy,"doubt, cogito, dualism",John Veitch's translation,1853,Standard Ebooks,hosted,texts/Descartes_PhilosophicalWorks.xhtml#meditations-on-the-first-philosophy,part of the Philosophical Works,,
-"What can be known, and how?","Hume, David",An Enquiry Concerning Human Understanding,the Treatise made readable,L. A. Selby-Bigge's edition,1902,Project Gutenberg,hosted,texts/Hume_EnquiryConcerningHumanUnderstanding.htm,,,
-"What can be known, and how?","Kant, Immanuel",Critique of Pure Reason,mind structures experience,J. M. D. Meiklejohn's translation,1855,Project Gutenberg,hosted,texts/Kant_CritiqueOfPureReason.htm,,,
-"What can be known, and how?","Wittgenstein, Ludwig",Tractatus Logico-Philosophicus,picture theory; the unsayable,C. K. Ogden's translation,1922,Standard Ebooks,hosted,texts/Wittgenstein_Tractatus.xhtml,,,
-"What can be known, and how?","Fleck, Ludwik",Genesis and Development of a Scientific Fact,thought collectives,Fred Bradley and Thaddeus J. Trenn's translation,1979,WorldCat,library,https://search.worldcat.org/title/14283058,,,
-"What can be known, and how?","Kuhn, Thomas S.",The Structure of Scientific Revolutions,paradigms,,1962,WorldCat,library,https://search.worldcat.org/title/756577696,,,
+question,author,title,edition,edition_year,source,route,link,note,also_label,also_link
+"What can be known, and how?",Plato,Theaetetus,Benjamin Jowett's translation,1892,Project Gutenberg,hosted,texts/Plato_Theaetetus.htm,,,
+"What can be known, and how?",Sextus Empiricus,"Outlines of Pyrrhonism, Book I","Mary Mills Patrick's translation, printed with a study of Sextus",1899,Project Gutenberg,hosted,texts/SextusEmpiricus_OutlinesOfPyrrhonismBookI.htm#PYRRHONIC_SKETCHES,Book I of three,"all three books, in a library",https://search.worldcat.org/search?q=Sextus%20Empiricus%20Outlines%20of%20Pyrrhonism
+"What can be known, and how?",Nāgārjuna,Middle Way verses,Stephen Batchelor's translation,2000,Wisdom Library,linked,https://www.wisdomlib.org/buddhism/book/m%C5%ABlamadhyamakak%C4%81rik%C4%81,still under copyright,,
+"What can be known, and how?","Descartes, René",Meditations on First Philosophy,John Veitch's translation,1853,Standard Ebooks,hosted,texts/Descartes_PhilosophicalWorks.xhtml#meditations-on-the-first-philosophy,part of the Philosophical Works,,
+"What can be known, and how?","Hume, David",An Enquiry Concerning Human Understanding,L. A. Selby-Bigge's edition,1902,Project Gutenberg,hosted,texts/Hume_EnquiryConcerningHumanUnderstanding.htm,,,
+"What can be known, and how?","Kant, Immanuel",Critique of Pure Reason,J. M. D. Meiklejohn's translation,1855,Project Gutenberg,hosted,texts/Kant_CritiqueOfPureReason.htm,,,
+"What can be known, and how?","Wittgenstein, Ludwig",Tractatus Logico-Philosophicus,C. K. Ogden's translation,1922,Standard Ebooks,hosted,texts/Wittgenstein_Tractatus.xhtml,,,
+"What can be known, and how?","Fleck, Ludwik",Genesis and Development of a Scientific Fact,Fred Bradley and Thaddeus J. Trenn's translation,1979,WorldCat,library,https://search.worldcat.org/title/14283058,,,
+"What can be known, and how?","Kuhn, Thomas S.",The Structure of Scientific Revolutions,,1962,WorldCat,library,https://search.worldcat.org/title/756577696,,,
