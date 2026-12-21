@@ -147,9 +147,11 @@ def item(row):
 
 
 def sort_key(row):
-    """Author, then title, ignoring case and accents. Books without an author come first."""
+    """Author, then title, ignoring case and accents, with "Books 9" before "Books 27".
+    Books without an author come first."""
     text = unicodedata.normalize("NFD", f"{row['author']}\n{row['title']}")
-    return "".join(c for c in text if not unicodedata.combining(c)).lower()
+    plain = "".join(c for c in text if not unicodedata.combining(c)).lower()
+    return re.sub(r"\d+", lambda number: number.group().zfill(6), plain)
 
 
 def write(name, title, items, back="", intro=""):
