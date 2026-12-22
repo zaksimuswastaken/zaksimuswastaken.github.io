@@ -6,7 +6,14 @@
     <description>New and revised SEP entries, converted to RSS from the SEP's What's New page. Not affiliated with the SEP.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/sep-new.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Revised: Civil Disobedience</title>
+      <link>https://plato.stanford.edu/entries/civil-disobedience/</link>
+      <guid isPermaLink="false">sep-civil-disobedience-revised-20261222</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Revised entry by Candice Delmas and Kimberley Brownlee. Changes to: Main text, Bibliography</description>
+    </item>
     <item>
       <title>Revised: Isaac Polqar</title>
       <link>https://plato.stanford.edu/entries/polqar/</link>
