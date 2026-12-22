@@ -51,10 +51,11 @@ question,How do societies face epidemics and shared risk?,"Snow, John",On the Mo
 question,How do societies face epidemics and shared risk?,"Virchow, Rudolf","Report on the Typhus Epidemic in Upper Silesia, excerpt",,2006,PubMed Central,linked,https://pmc.ncbi.nlm.nih.gov/articles/PMC1698167,excerpt; German original 1848
 question,How do societies face epidemics and shared risk?,"McNeill, William H.",Plagues and Peoples,,1976,WorldCat,library,https://search.worldcat.org/search?q=Plagues%20and%20Peoples%20McNeill,
 question,How do societies face epidemics and shared risk?,"Ostrom, Elinor",Governing the Commons,,1990,WorldCat,library,https://search.worldcat.org/search?q=Governing%20the%20Commons%20Ostrom,
-question,How do societies face epidemics and shared risk?,"O'Neill, Jim",Tackling Drug-Resistant Infections Globally,,2016,AMR Review,linked,https://amr-review.org/sites/default/files/160525_Final%20paper_with%20cover.pdf,final report of the O'Neill Review
+question,How do societies face epidemics and shared risk?,"O'Neill, Jim",Tackling Drug-Resistant Infections Globally,,2016,Review on Antimicrobial Resistance,linked,https://amr-review.org/sites/default/files/160525_Final%20paper_with%20cover.pdf,final report of the O'Neill Review
 question,How do societies face epidemics and shared risk?,"Ord, Toby",The Precipice,,2020,WorldCat,library,https://search.worldcat.org/search?q=The%20Precipice%20Ord,
 question,What is a self?,,The Upanishads,Swami Paramananda,1919,Project Gutenberg,hosted,texts/Upanishads_TheUpanishads.htm,
 question,What is a self?,,The Dhammapada,F. Max Müller,1881,Project Gutenberg,hosted,texts/Dhammapada_TheDhammapada.htm,from the Pali Canon
+question,What is a self?,,Buddhism in Translations,Henry Clarke Warren,1896,Internet Sacred Text Archive,linked,https://sacred-texts.com/book/buddhism-in-translations,"selections from the Pali Canon, which the board names"
 question,What is a self?,Augustine,Confessions,E. B. Pusey,1838,Project Gutenberg,hosted,texts/Augustine_Confessions.htm,
 question,What is a self?,"Descartes, René",Meditations on First Philosophy,John Veitch,1853,Standard Ebooks,hosted,texts/Descartes_PhilosophicalWorks.xhtml#meditations-on-the-first-philosophy,part of the Philosophical Works
 question,What is a self?,"Hume, David",A Treatise of Human Nature,,1740,Project Gutenberg,hosted,texts/Hume_ATreatiseOfHumanNature.htm,
@@ -86,7 +87,7 @@ question,Can reason reach God?,Anselm,Proslogium,Sidney Norton Deane,1903,Wikiso
 question,Can reason reach God?,al-Ghazali,The Incoherence of the Philosophers,,,WorldCat,library,https://search.worldcat.org/search?q=The%20Incoherence%20of%20the%20Philosophers%20al-Ghazali,
 question,Can reason reach God?,Averroes,The Incoherence of the Incoherence,Simon van den Bergh,1954,WorldCat,library,https://search.worldcat.org/search?q=The%20Incoherence%20of%20the%20Incoherence%20Averroes,
 question,Can reason reach God?,"Maimonides, Moses",The Guide for the Perplexed,M. Friedländer,1904,Project Gutenberg,hosted,texts/Maimonides_TheGuideForThePerplexed.htm,
-question,Can reason reach God?,"Aquinas, Thomas","Summa Theologica, Part I",,,Project Gutenberg,linked,https://www.gutenberg.org/ebooks/17611,"translated by the Fathers of the English Dominican Province; linked, not hosted: the date of the Benziger edition behind it is unclear"
+question,Can reason reach God?,"Aquinas, Thomas","Summa Theologica, Part I",Fathers of the English Dominican Province,,Project Gutenberg,linked,https://www.gutenberg.org/ebooks/17611,"translated by the Fathers of the English Dominican Province; linked, not hosted: the date of the Benziger edition behind it is unclear"
 question,Can reason reach God?,"Spinoza, Benedict de",Ethics,R. H. M. Elwes,1883,Project Gutenberg,hosted,texts/Spinoza_Ethics.htm,
 question,Can reason reach God?,"Pascal, Blaise",Pensées,C. Kegan Paul,1885,Project Gutenberg,hosted,texts/Pascal_Pensees.htm,printed as The Thoughts of Blaise Pascal
 question,Can reason reach God?,"Hume, David",Dialogues Concerning Natural Religion,,1779,Project Gutenberg,hosted,texts/Hume_DialoguesConcerningNaturalReligion.htm,
@@ -121,7 +122,10 @@ tradition,Western Philosophy,Augustine,Confessions,E. B. Pusey,1838,Project Gute
 tradition,Western Philosophy,Boethius,The Consolation of Philosophy,H. R. James,1897,Project Gutenberg,hosted,texts/Boethius_TheConsolationOfPhilosophy.htm,
 tradition,Western Philosophy,Anselm,Proslogium,Sidney Norton Deane,1903,Wikisource,linked,https://en.wikisource.org/wiki/Proslogium_and_Monologium/Proslogium,
 tradition,Western Philosophy,"Abelard, Peter",Sic et Non,,,WorldCat,library,https://search.worldcat.org/search?q=Sic%20et%20Non%20Abelard,
-tradition,Western Philosophy,"Aquinas, Thomas","Summa Theologica, Part I",,,Project Gutenberg,linked,https://www.gutenberg.org/ebooks/17611,"translated by the Fathers of the English Dominican Province; linked, not hosted: the date of the Benziger edition behind it is unclear"
+tradition,Western Philosophy,"Aquinas, Thomas","Summa Theologica, Part I",Fathers of the English Dominican Province,,Project Gutenberg,linked,https://www.gutenberg.org/ebooks/17611,"translated by the Fathers of the English Dominican Province; linked, not hosted: the date of the Benziger edition behind it is unclear"
+tradition,Western Philosophy,"Aquinas, Thomas","Summa Theologica, Part I-II",Fathers of the English Dominican Province,,Project Gutenberg,linked,https://www.gutenberg.org/ebooks/17897,
+tradition,Western Philosophy,"Aquinas, Thomas","Summa Theologica, Part II-II",Fathers of the English Dominican Province,,Project Gutenberg,linked,https://www.gutenberg.org/ebooks/18755,
+tradition,Western Philosophy,"Aquinas, Thomas","Summa Theologica, Part III",Fathers of the English Dominican Province,,Project Gutenberg,linked,https://www.gutenberg.org/ebooks/19950,
 tradition,Western Philosophy,"Duns Scotus, John",Philosophical Writings,Allan B. Wolter,1962,WorldCat,library,https://search.worldcat.org/search?q=Philosophical%20Writings%20Duns%20Scotus,"the board names no work, only ""univocity of being"""
 tradition,Western Philosophy,"Ockham, William of",Philosophical Writings,Philotheus Boehner,1957,WorldCat,library,https://search.worldcat.org/search?q=Philosophical%20Writings%20Ockham,"the board names no work, only ""nominalism, parsimony"""
 tradition,Western Philosophy,"Montaigne, Michel de",Essays,Charles Cotton,1877,Project Gutenberg,hosted,texts/Montaigne_Essays.htm,
@@ -238,7 +242,7 @@ tradition,Political & Social Thought,"Srinivasan, Amia",The Right to Sex,,2021,W
 tradition,Western Literature,Homer,The Iliad,William Cullen Bryant,1870,Standard Ebooks,hosted,texts/Homer_TheIliad.xhtml,
 tradition,Western Literature,Homer,The Odyssey,William Cullen Bryant,1879,Standard Ebooks,hosted,texts/Homer_TheOdyssey.xhtml,
 tradition,Western Literature,Hesiod,Theogony; Works and Days,Hugh G. Evelyn-White,1914,Project Gutenberg,hosted,texts/Hesiod_TheogonyAndWorksAndDays.htm,printed with the Homeric Hymns and Homerica
-tradition,Western Literature,Sappho,Fragments,H. De Vere Stacpoole,1920,Project Gutenberg,hosted,texts/Sappho_Fragments.htm,printed as Sappho: A New Rendering; a verse selection
+tradition,Western Literature,Sappho,Fragments (selections),H. De Vere Stacpoole,1920,Project Gutenberg,hosted,texts/Sappho_Fragments.htm,printed as Sappho: A New Rendering; a verse selection
 tradition,Western Literature,Aeschylus,Oresteia,E. D. A. Morshead,1881,Project Gutenberg,hosted,texts/Aeschylus_Oresteia.htm,printed as The House of Atreus
 tradition,Western Literature,Sophocles,The Theban Plays,F. Storr,1912,Project Gutenberg,hosted,texts/Sophocles_TheThebanPlays.htm,printed as The Oedipus Trilogy
 tradition,Western Literature,Euripides,The Bacchae,Gilbert Murray,1904,Project Gutenberg,hosted,texts/Euripides_TheBacchae.htm,
@@ -266,6 +270,7 @@ tradition,Western Literature,"Richardson, Samuel",Clarissa,,1748,Standard Ebooks
 tradition,Western Literature,Voltaire,Candide,,1918,Standard Ebooks,hosted,texts/Voltaire_Candide.xhtml,the Modern Library's translation
 tradition,Western Literature,"Sterne, Laurence",Tristram Shandy,,1767,Standard Ebooks,hosted,texts/Sterne_TristramShandy.xhtml,
 tradition,Western Literature,"Goethe, Johann Wolfgang von","Faust, Part One",Bayard Taylor,1870,Project Gutenberg,hosted,texts/Goethe_FaustPartOne.htm,Harry Clarke's illustrations are from 1925
+tradition,Western Literature,"Goethe, Johann Wolfgang von","Faust, Part Two",Bayard Taylor,1871,Wikisource,linked,https://en.wikisource.org/wiki/Faust_(trans._Bayard_Taylor)/Second-Part,from a 1912 printing
 tradition,Western Literature,"Austen, Jane",Emma,,1815,Standard Ebooks,hosted,texts/Austen_Emma.xhtml,
 tradition,Western Literature,"Austen, Jane",Persuasion,,1817,Standard Ebooks,hosted,texts/Austen_Persuasion.xhtml,
 tradition,Western Literature,Stendhal,The Red and the Black,Horace B. Samuel,1916,Project Gutenberg,hosted,texts/Stendhal_TheRedAndTheBlack.htm,
@@ -275,7 +280,7 @@ tradition,Western Literature,"Dickens, Charles",Bleak House,,1853,Standard Ebook
 tradition,Western Literature,"Melville, Herman",Moby-Dick,,1851,Standard Ebooks,hosted,texts/Melville_MobyDick.xhtml,
 tradition,Western Literature,"Whitman, Walt",Leaves of Grass,,1892,Standard Ebooks,hosted,texts/Whitman_LeavesOfGrass.xhtml,
 tradition,Western Literature,"Flaubert, Gustave",Madame Bovary,Eleanor Marx-Aveling,1886,Standard Ebooks,hosted,texts/Flaubert_MadameBovary.xhtml,
-tradition,Western Literature,"Baudelaire, Charles",The Flowers of Evil,Cyril Scott,1909,Project Gutenberg,hosted,texts/Baudelaire_TheFlowersOfEvil.htm,a selection
+tradition,Western Literature,"Baudelaire, Charles",The Flowers of Evil (selections),Cyril Scott,1909,Project Gutenberg,hosted,texts/Baudelaire_TheFlowersOfEvil.htm,a selection
 tradition,Western Literature,"Tolstoy, Lev Nikolayevich",War and Peace,Louise and Aylmer Maude,1922,Standard Ebooks,hosted,texts/Tolstoy_WarAndPeace.xhtml,
 tradition,Western Literature,"Tolstoy, Lev Nikolayevich",Anna Karenina,Constance Garnett,1901,Standard Ebooks,hosted,texts/Tolstoy_AnnaKarenina.xhtml,
 tradition,Western Literature,"Dostoevsky, Fyodor",Notes from Underground,Constance Garnett,1918,Standard Ebooks,hosted,texts/Dostoevsky_NotesFromUnderground.xhtml,
@@ -427,14 +432,16 @@ tradition,History & Historiography,Tacitus,The Annals,Alfred John Church and Wil
 tradition,History & Historiography,"Josephus, Flavius",The Jewish War,William Whiston,1737,Project Gutenberg,hosted,texts/Josephus_TheJewishWar.htm,printed as The Wars of the Jews
 tradition,History & Historiography,Procopius,"History of the Wars, Books 1 and 2: The Persian War",H. B. Dewing,1914,Project Gutenberg,hosted,texts/Procopius_ThePersianWar.htm,
 tradition,History & Historiography,Procopius,"History of the Wars, Books 3 and 4: The Vandalic War",H. B. Dewing,1916,Project Gutenberg,hosted,texts/Procopius_TheVandalicWar.htm,
-tradition,History & Historiography,Procopius,"History of the Wars, Books 5 and 6: The Gothic War",H. B. Dewing,1919,Project Gutenberg,hosted,texts/Procopius_TheGothicWar.htm,books 7 and 8 not found free
+tradition,History & Historiography,Procopius,"History of the Wars, Books 5 and 6 (to chapter 15): The Gothic War",H. B. Dewing,1919,Project Gutenberg,hosted,texts/Procopius_TheGothicWar.htm,"volume 3 of the Loeb edition, which breaks off inside book 6"
+tradition,History & Historiography,Procopius,"History of the Wars, Books 6 (from chapter 16) and 7 (to chapter 35): The Gothic War",H. B. Dewing,1924,Internet Archive,linked,https://archive.org/details/procopiuswitheng04procuoft,volume 4 of the Loeb edition
+tradition,History & Historiography,Procopius,"History of the Wars, Books 7 (from chapter 36) and 8: The Gothic War",H. B. Dewing,1928,Internet Archive,linked,https://archive.org/details/procopiuswitheng05procuoft,volume 5 of the Loeb edition
 tradition,History & Historiography,Procopius,The Secret History,Richard Atwater,1927,Standard Ebooks,hosted,texts/Procopius_TheSecretHistory.xhtml,
 tradition,History & Historiography,Bede,Ecclesiastical History of England,A. M. Sellar,1907,Project Gutenberg,hosted,texts/Bede_EcclesiasticalHistory.htm,
 tradition,History & Historiography,"Komnene, Anna",The Alexiad,Elizabeth A. Dawes,1928,Internet History Sourcebooks,linked,https://sourcebooks.web.fordham.edu/basis/AnnaComnena-Alexiad.asp,
 tradition,History & Historiography,"Froissart, Jean",Chronicles (selections),Lord Berners,1910,Project Gutenberg,hosted,texts/Froissart_Chronicles.htm,from the Harvard Classics; the volume also holds Malory and Holinshed
 tradition,History & Historiography,"Guicciardini, Francesco","The History of Italy, Volume 1",Austin Parke Goddard,1753,Internet Archive,linked,https://archive.org/details/bim_eighteenth-century_the-history-of-italy-fr_guicciardini-francesco_1753_1,first of ten scanned volumes
 tradition,History & Historiography,"Vico, Giambattista",The New Science,,,WorldCat,library,https://search.worldcat.org/search?q=The%20New%20Science%20Vico,
-tradition,History & Historiography,Voltaire,The Age of Louis XIV,William F. Fleming,1901,Online Library of Liberty,linked,https://oll.libertyfund.org/titles/fleming-the-works-of-voltaire-vol-xii-age-of-louis-xiv,contents there end at chapter 32; the original has more
+tradition,History & Historiography,Voltaire,The Age of Louis XIV (chapters 1 to 32),William F. Fleming,1901,Online Library of Liberty,linked,https://oll.libertyfund.org/titles/fleming-the-works-of-voltaire-vol-xii-age-of-louis-xiv,contents there end at chapter 32; the original has more
 tradition,History & Historiography,"Gibbon, Edward",The History of the Decline and Fall of the Roman Empire,,1789,Standard Ebooks,hosted,texts/Gibbon_DeclineAndFall.xhtml,
 tradition,History & Historiography,"Ranke, Leopold von",History of the Latin and Teutonic Nations,Philip A. Ashworth,1887,HathiTrust,linked,https://catalog.hathitrust.org/Record/000674118,the board names no book; this preface holds the phrase it quotes
 tradition,History & Historiography,"Carlyle, Thomas",The French Revolution,,1837,Project Gutenberg,hosted,texts/Carlyle_TheFrenchRevolution.htm,
@@ -518,16 +525,17 @@ tradition,Medicine & Public Health,"Horrox, Rosemary",The Black Death,,1994,Worl
 tradition,Medicine & Public Health,"Fracastoro, Girolamo",On Contagion,,1930,WorldCat,library,https://search.worldcat.org/search?q=On%20Contagion%20Fracastoro,no free copy found; Wright translation 1930 passes the US date test
 tradition,Medicine & Public Health,"Vesalius, Andreas",On the Fabric of the Human Body,,,WorldCat,library,https://search.worldcat.org/search?q=On%20the%20Fabric%20of%20the%20Human%20Body%20Vesalius,
 tradition,Medicine & Public Health,"Harvey, William",On the Motion of the Heart and Blood in Animals,Robert Willis,1906,Project Gutenberg,hosted,texts/Harvey_OnTheMotionOfTheHeart.htm,
-tradition,Medicine & Public Health,"Graunt, John",Natural and Political Observations upon the Bills of Mortality,,1676,Wellcome Collection,linked,https://wellcomecollection.org/works/jt43sbkc,
+tradition,Medicine & Public Health,"Graunt, John",Natural and Political Observations Made upon the Bills of Mortality,,1899,Wikisource,linked,https://en.wikisource.org/wiki/Natural_and_Political_Observations_Made_upon_the_Bills_of_Mortality_(Graunt_1676),"fifth edition of 1676, as reprinted in 1899"
 tradition,Medicine & Public Health,"Defoe, Daniel",A Journal of the Plague Year,,1722,Standard Ebooks,hosted,texts/Defoe_AJournalOfThePlagueYear.xhtml,
 tradition,Medicine & Public Health,"Lind, James",A Treatise on the Scurvy,,1757,Internet Archive,linked,https://archive.org/details/treatiseonscurvy00lind/treatiseonscurvy00lind,
 tradition,Medicine & Public Health,"Jenner, Edward",An Inquiry into the Causes and Effects of the Variolae Vaccinae,,1798,Project Gutenberg,hosted,texts/Jenner_VariolaeVaccinae.htm,
 tradition,Medicine & Public Health,"Chadwick, Edwin",Report on the Sanitary Condition of the Labouring Population of Great Britain,,1842,Internet Archive,linked,https://archive.org/details/b21307313/page/n3/mode/2up,
 tradition,Medicine & Public Health,"Semmelweis, Ignaz","The Etiology, Concept, and Prophylaxis of Childbed Fever",,1983,WorldCat,library,https://search.worldcat.org/search?q=The%20Etiology%20Concept%20and%20Prophylaxis%20of%20Childbed%20Fever%20Semmelweis,
-tradition,Medicine & Public Health,"Snow, John",On the Mode of Communication of Cholera,,1855,Project Gutenberg,hosted,texts/Snow_CommunicationOfCholera.htm,
+tradition,Medicine & Public Health,"Snow, John",On the Mode of Communication of Cholera,,1855,Project Gutenberg,hosted,texts/Snow_OnTheModeOfCommunicationOfCholera.htm,
 tradition,Medicine & Public Health,"Nightingale, Florence",Notes on Nursing,,1860,Project Gutenberg,hosted,texts/Nightingale_NotesOnNursing.htm,
 tradition,Medicine & Public Health,"Nightingale, Florence",Mortality of the British Army,,1858,Internet Archive,linked,https://archive.org/details/mortalityofbriti00lond,"published anonymously, from her diagrams"
 tradition,Medicine & Public Health,"Virchow, Rudolf",Cellular Pathology,Frank Chance,1860,Wellcome Collection,linked,https://wellcomecollection.org/works/hadpjk56,
+tradition,Medicine & Public Health,"Virchow, Rudolf","Report on the Typhus Epidemic in Upper Silesia, excerpt",,2006,PubMed Central,linked,https://pmc.ncbi.nlm.nih.gov/articles/PMC1698167,excerpt; German original 1848
 tradition,Medicine & Public Health,"Bernard, Claude",An Introduction to the Study of Experimental Medicine,Henry Copley Greene,1927,Internet Archive,linked,https://archive.org/details/b21270557,
 tradition,Medicine & Public Health,"Pasteur, Louis",The Germ Theory and Its Applications to Medicine and Surgery,H. C. Ernst,1910,Project Gutenberg,hosted,texts/Eliot_HarvardClassics38.htm#id01171,inside Harvard Classics volume 38
 tradition,Medicine & Public Health,"Koch, Robert",The Aetiology of Tuberculosis,T. Saure,1890,HathiTrust,linked,https://catalog.hathitrust.org/Record/011828231,untested; address from the Online Books Page
@@ -554,7 +562,7 @@ tradition,Medicine & Public Health,"Greene, Jeremy A.",Prescribing by Numbers,,2
 tradition,Medicine & Public Health,"Goldacre, Ben",Bad Pharma,,2012,WorldCat,library,https://search.worldcat.org/search?q=Bad%20Pharma%20Goldacre,
 tradition,Medicine & Public Health,"Gøtzsche, Peter C.",Deadly Medicines and Organised Crime,,2013,WorldCat,library,https://search.worldcat.org/search?q=Deadly%20Medicines%20and%20Organised%20Crime%20G%C3%B8tzsche,the board names no book
 tradition,Medicine & Public Health,"Quammen, David",Spillover,,2012,WorldCat,library,https://search.worldcat.org/search?q=Spillover%20Quammen,
-tradition,Medicine & Public Health,"O'Neill, Jim",Tackling Drug-Resistant Infections Globally,,2016,Review on Antimicrobial Resistance,linked,https://amr-review.org/sites/default/files/160525_Final%20paper_with%20cover.pdf,
+tradition,Medicine & Public Health,"O'Neill, Jim",Tackling Drug-Resistant Infections Globally,,2016,Review on Antimicrobial Resistance,linked,https://amr-review.org/sites/default/files/160525_Final%20paper_with%20cover.pdf,final report of the O'Neill Review
 tradition,Medicine & Public Health,"Osterholm, Michael T., and Olshaker, Mark",Deadliest Enemy,,2017,WorldCat,library,https://search.worldcat.org/search?q=Deadliest%20Enemy%20Osterholm,
 tradition,Medicine & Public Health,"Ord, Toby",The Precipice,,2020,WorldCat,library,https://search.worldcat.org/search?q=The%20Precipice%20Ord,
 tradition,Medicine & Public Health,"Muller, Jerry Z.",The Tyranny of Metrics,,2018,WorldCat,library,https://search.worldcat.org/search?q=The%20Tyranny%20of%20Metrics%20Muller,
@@ -567,13 +575,15 @@ tradition,South Asia,,"The Mahabharata, Books 8 to 12",Kisari Mohan Ganguli,1896
 tradition,South Asia,,"The Mahabharata, Books 13 to 18",Kisari Mohan Ganguli,1896,Project Gutenberg,hosted,texts/Mahabharata_Volume4.htm,
 tradition,South Asia,Valmiki,The Ramayana,Ralph T. H. Griffith,1874,Project Gutenberg,hosted,texts/Valmiki_TheRamayana.htm,
 tradition,South Asia,,The Dhammapada,F. Max Müller,1881,Project Gutenberg,hosted,texts/Dhammapada_TheDhammapada.htm,from the Pali Canon
+tradition,South Asia,,Buddhism in Translations,Henry Clarke Warren,1896,Internet Sacred Text Archive,linked,https://sacred-texts.com/book/buddhism-in-translations,"selections from the Pali Canon, which the board names"
 tradition,South Asia,Panini,Ashtadhyayi,Srisa Chandra Vasu,1897,HathiTrust,linked,https://catalog.hathitrust.org/Record/100325742,untested; archive.org has volume 6 only
 tradition,South Asia,Kautilya,Arthashastra,R. Shamasastry,1915,Wikisource,linked,https://en.wikisource.org/wiki/Arthashastra,
 tradition,South Asia,,Charaka Samhita,Shree Gulabkunverba Ayurvedic Society,1949,Wisdom Library,linked,https://www.wisdomlib.org/hinduism/book/charaka-samhita-english,
-tradition,South Asia,,Sushruta Samhita,Kaviraj Kunja Lal Bhishagratna,1907,Internet Archive,linked,https://archive.org/details/englishtranslati00susruoft/page/586/mode/2up,
+tradition,South Asia,,Sushruta Samhita,Kaviraj Kunja Lal Bhishagratna,1907,Internet Archive,linked,https://archive.org/details/englishtranslati00susruoft,
 tradition,South Asia,Nāgārjuna,Middle Way verses,Stephen Batchelor,2000,Wisdom Library,linked,https://www.wisdomlib.org/buddhism/book/m%C5%ABlamadhyamakak%C4%81rik%C4%81,still under copyright
 tradition,South Asia,Kalidasa,Shakuntala,Arthur W. Ryder,1912,Project Gutenberg,hosted,texts/Kalidasa_Shakuntala.htm,
 tradition,South Asia,Shankara,"Commentary on the Vedanta Sutras, Part 1",George Thibaut,1890,Project Gutenberg,hosted,texts/Shankara_VedantaSutras.htm,
+tradition,South Asia,Shankara,"Commentary on the Vedanta Sutras, Part 2",George Thibaut,1896,Internet Sacred Text Archive,linked,https://sacred-texts.com/book/vedanta-sutras-with-the-commentary-by-sankarakarya-part-ii,
 tradition,South Asia,Ramanuja,Commentary on the Vedanta Sutras,George Thibaut,1904,Project Gutenberg,hosted,texts/Ramanuja_VedantaSutras.htm,
 tradition,South Asia,Dharmakirti,"Buddhist Logic, Volume 2",,1930,WorldCat,library,https://search.worldcat.org/search?q=Buddhist%20Logic%20Volume%202%20Dharmakirti,"no free copy found; Stcherbatsky, contains the Nyayabindu"
 tradition,South Asia,Abhinavagupta,The Aesthetic Experience according to Abhinavagupta,,,WorldCat,library,https://search.worldcat.org/search?q=The%20Aesthetic%20Experience%20according%20to%20Abhinavagupta%20Abhinavagupta,Raniero Gnoli edition
@@ -606,11 +616,12 @@ tradition,East Asia,Sima Qian,Records of the Grand Historian,,,WorldCat,library,
 tradition,East Asia,Huineng,The Platform Sutra,John R. McRae,2000,Stanford University Libraries,linked,https://purl.stanford.edu/hf934kq5328,
 tradition,East Asia,Li Bai,The Poet Li Po,Arthur Waley,1919,Project Gutenberg,hosted,texts/LiBai_ThePoetLiPo.htm,
 tradition,East Asia,Du Fu,The Poetry of Du Fu,Stephen Owen,2015,De Gruyter open access,linked,https://directory.doabooks.org/handle/20.500.12854/30235,
-tradition,East Asia,Sei Shōnagon,The Pillow Book,Arthur Waley,1928,Project Gutenberg,hosted,texts/SeiShonagon_ThePillowBook.htm,Waley translated about a quarter of the book
+tradition,East Asia,Sei Shōnagon,The Pillow Book (selections),Arthur Waley,1928,Project Gutenberg,hosted,texts/SeiShonagon_ThePillowBook.htm,Waley translated about a quarter of the book
 tradition,East Asia,Murasaki Shikibu,"The Tale of Genji, Part 1",Arthur Waley,1925,Project Gutenberg,hosted,texts/Murasaki_TheTaleOfGenjiPart1.htm,
 tradition,East Asia,Murasaki Shikibu,"The Tale of Genji, Part 2",Arthur Waley,1926,Project Gutenberg,hosted,texts/Murasaki_TheTaleOfGenjiPart2.htm,printed as The Sacred Tree
 tradition,East Asia,Murasaki Shikibu,"The Tale of Genji, Part 3",Arthur Waley,1927,Project Gutenberg,hosted,texts/Murasaki_TheTaleOfGenjiPart3.htm,printed as A Wreath of Cloud
 tradition,East Asia,Murasaki Shikibu,"The Tale of Genji, Part 4",Arthur Waley,1928,Project Gutenberg,hosted,texts/Murasaki_TheTaleOfGenjiPart4.htm,"printed as Blue Trousers; parts 5 and 6 (1932, 1933) are not free in the US"
+tradition,East Asia,Murasaki Shikibu,"The Tale of Genji, Parts 5 and 6",,1933,WorldCat,library,https://search.worldcat.org/search?q=The%20Tale%20of%20Genji%20Waley,"Waley's last two parts, 1932 and 1933"
 tradition,East Asia,Zhu Xi,The Philosophy of Human Nature,J. Percy Bruce,1922,Internet Archive,linked,https://archive.org/details/thephilosophyofh00chuhuoft,the board names no book
 tradition,East Asia,Dōgen,Shōbōgenzō,Gudo Nishijima and Chodo Cross,2007,The Zen Site,linked,https://thezensite.com/MainPages/Dogen_teachings.html,
 tradition,East Asia,,The Tale of the Heike,,,WorldCat,library,https://search.worldcat.org/search?q=The%20Tale%20of%20the%20Heike,Sadler translation 1918 to 1921 not verified
@@ -623,7 +634,7 @@ tradition,East Asia,Shi Nai'an,Water Margin,,,WorldCat,library,https://search.wo
 tradition,East Asia,Bashō,The Narrow Road to the Deep North,,1966,WorldCat,library,https://search.worldcat.org/search?q=The%20Narrow%20Road%20to%20the%20Deep%20North%20Bash%C5%8D,
 tradition,East Asia,Chikamatsu Monzaemon,Major Plays of Chikamatsu,,1961,WorldCat,library,https://search.worldcat.org/search?q=Major%20Plays%20of%20Chikamatsu%20Chikamatsu%20Monzaemon,Donald Keene; the board names no play
 tradition,East Asia,Cao Xueqin,"Dream of the Red Chamber, Book 1",H. Bencraft Joly,1892,Project Gutenberg,hosted,texts/CaoXueqin_DreamOfTheRedChamberBook1.htm,
-tradition,East Asia,Cao Xueqin,"Dream of the Red Chamber, Book 2",H. Bencraft Joly,1893,Project Gutenberg,hosted,texts/CaoXueqin_DreamOfTheRedChamberBook2.htm,Joly stopped at chapter 56 of 120
+tradition,East Asia,Cao Xueqin,"Dream of the Red Chamber, Book 2 (to chapter 56 of 120)",H. Bencraft Joly,1893,Project Gutenberg,hosted,texts/CaoXueqin_DreamOfTheRedChamberBook2.htm,Joly stopped at chapter 56 of 120
 tradition,East Asia,Fukuzawa Yukichi,An Encouragement of Learning,,,WorldCat,library,https://search.worldcat.org/search?q=An%20Encouragement%20of%20Learning%20Fukuzawa%20Yukichi,
 tradition,East Asia,Natsume Sōseki,Kokoro,Edwin McClellan,1957,Eldritch Press,linked,https://ibiblio.org/eldritch/ns/soseki.html,reprinted there with the publisher permission
 tradition,East Asia,Lu Xun,The True Story of Ah Q,,1960,Marxists Internet Archive,linked,https://www.marxists.org/archive/lu-xun/1921/12/ah-q/index.htm,Foreign Languages Press translation
@@ -639,7 +650,7 @@ tradition,East Asia,Murakami Haruki,The Wind-Up Bird Chronicle,,1997,WorldCat,li
 tradition,East Asia,Liu Cixin,The Three-Body Problem,,2014,WorldCat,library,https://search.worldcat.org/search?q=The%20Three-Body%20Problem%20Liu%20Cixin,
 tradition,East Asia,Han Kang,The Vegetarian,,2015,WorldCat,library,https://search.worldcat.org/search?q=The%20Vegetarian%20Han%20Kang,
 tradition,Islamic World,,The Mu'allaqat,Anne and Wilfrid Scawen Blunt,1903,HathiTrust,linked,https://catalog.hathitrust.org/Record/001229726,untested; printed as The Seven Golden Odes of Pagan Arabia
-tradition,Islamic World,,The Qur'an,Marmaduke Pickthall,1930,Quran Archive,linked,https://quran-archive.org/explorer/marmaduke-pickthall-1930/index,
+tradition,Islamic World,,The Qur'an,Marmaduke Pickthall,1930,Internet Sacred Text Archive,linked,https://sacred-texts.com/book/the-meaning-of-the-glorious-quran,"Quran Archive, the earlier link, was offline on 2026-12-22; first published 1930"
 tradition,Islamic World,al-Bukhari,Sahih al-Bukhari,M. Muhsin Khan,,Sunnah.com,linked,https://sunnah.com/Bukhari,
 tradition,Islamic World,al-Khwarizmi,Algebra,Frederic Rosen,1831,Internet Archive,linked,https://archive.org/details/algebraofmohamme00khuwuoft,
 tradition,Islamic World,al-Farabi,The Virtuous City,,1985,WorldCat,library,https://search.worldcat.org/search?q=The%20Virtuous%20City%20al-Farabi,
@@ -658,11 +669,11 @@ tradition,Islamic World,al-Ghazali,The Incoherence of the Philosophers,,,WorldCa
 tradition,Islamic World,Omar Khayyam,Rubaiyat,Edward FitzGerald,1859,Standard Ebooks,hosted,texts/OmarKhayyam_Rubaiyat.xhtml,
 tradition,Islamic World,Ibn Tufayl,Hayy ibn Yaqzan,Simon Ockley,1708,Project Gutenberg,hosted,texts/IbnTufayl_HayyIbnYaqzan.htm,printed as The Improvement of Human Reason
 tradition,Islamic World,Averroes,The Incoherence of the Incoherence,Simon van den Bergh,1954,WorldCat,library,https://search.worldcat.org/search?q=The%20Incoherence%20of%20the%20Incoherence%20Averroes,
-tradition,Islamic World,Attar,The Conference of the Birds,Edward FitzGerald,1889,Internet Sacred Text Archive,linked,https://sacred-texts.com/isl/bp/index.htm,printed as Bird Parliament; abridged
+tradition,Islamic World,Attar,The Conference of the Birds (abridged),Edward FitzGerald,1889,Internet Sacred Text Archive,linked,https://sacred-texts.com/isl/bp/index.htm,printed as Bird Parliament; abridged
 tradition,Islamic World,Ibn Arabi,The Bezels of Wisdom,,1980,WorldCat,library,https://search.worldcat.org/search?q=The%20Bezels%20of%20Wisdom%20Ibn%20Arabi,
-tradition,Islamic World,Rumi,"Masnavi, Book 1",James W. Redhouse,1881,Project Gutenberg,hosted,texts/Rumi_MasnaviBook1.htm,
+tradition,Islamic World,Rumi,"Masnavi, Book 1 of 6",James W. Redhouse,1881,Project Gutenberg,hosted,texts/Rumi_MasnaviBook1.htm,
 tradition,Islamic World,Hafez,Poems from the Divan,Gertrude Lowthian Bell,1897,Project Gutenberg,hosted,texts/Hafez_PoemsFromTheDivan.htm,
-tradition,Islamic World,Ibn Battuta,Travels,Samuel Lee,1829,Wellcome Collection,linked,https://wellcomecollection.org/works/vvpem8g6/items?canvas=6,made from an abridged manuscript
+tradition,Islamic World,Ibn Battuta,Travels (abridged),Samuel Lee,1829,Wellcome Collection,linked,https://wellcomecollection.org/works/vvpem8g6/items?canvas=6,made from an abridged manuscript
 tradition,Islamic World,Ibn Khaldun,The Muqaddimah,Franz Rosenthal,1958,WorldCat,library,https://search.worldcat.org/search?q=The%20Muqaddimah%20Ibn%20Khaldun,
 tradition,Islamic World,,"The Thousand Nights and a Night, Volume 1",Richard F. Burton,1885,Project Gutenberg,hosted,texts/ThousandNights_Volume1.htm,
 tradition,Islamic World,,"The Thousand Nights and a Night, Volume 2",Richard F. Burton,1885,Project Gutenberg,hosted,texts/ThousandNights_Volume2.htm,
