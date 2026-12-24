@@ -6,56 +6,7 @@
     <description>New and updated essays on Gwern.net, from its newest-links page. Not affiliated with Gwern.net.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/gwern-writings.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:22:51 GMT</lastBuildDate>
-    <item>
-      <title>GANs Didn’t Fail, They Were Abandoned</title>
-      <link>https://gwern.net/gan</link>
-      <guid isPermaLink="true">https://gwern.net/gan</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Gwern 2022</description>
-    </item>
-    <item>
-      <title>Movie Reviews</title>
-      <link>https://gwern.net/review/movie</link>
-      <guid isPermaLink="true">https://gwern.net/review/movie</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Gwern 2014</description>
-    </item>
-    <item>
-      <title>The Scaling Hypothesis</title>
-      <link>https://gwern.net/scaling-hypothesis</link>
-      <guid isPermaLink="true">https://gwern.net/scaling-hypothesis</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Gwern 2020</description>
-    </item>
-    <item>
-      <title>Normalization-Free Bayes</title>
-      <link>https://www.lesswrong.com/posts/PQaZiATafCh7n5Luf/gwern-s-shortform?commentId=dC9PXpMCtzkJBEFQu</link>
-      <guid isPermaLink="true">https://www.lesswrong.com/posts/PQaZiATafCh7n5Luf/gwern-s-shortform?commentId=dC9PXpMCtzkJBEFQu</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Gwern 2021</description>
-    </item>
-    <item>
-      <title>A Precise Answer to the Wrong Question</title>
-      <link>https://www.lesswrong.com/posts/vwLxd6hhFvPbvKmBH/yudkowsky-and-christiano-discuss-takeoff-speeds?commentId=mKgEsfShs2xtaWz4K</link>
-      <guid isPermaLink="true">https://www.lesswrong.com/posts/vwLxd6hhFvPbvKmBH/yudkowsky-and-christiano-discuss-takeoff-speeds?commentId=mKgEsfShs2xtaWz4K</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Gwern 2021</description>
-    </item>
-    <item>
-      <title>Manual of Style</title>
-      <link>https://gwern.net/style-guide</link>
-      <guid isPermaLink="true">https://gwern.net/style-guide</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Gwern ⁠et ⁠al ⁠2025</description>
-    </item>
-    <item>
-      <title>Archiving URLs</title>
-      <link>https://gwern.net/archiving</link>
-      <guid isPermaLink="true">https://gwern.net/archiving</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Gwern 2011</description>
-    </item>
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
       <title>Do Personas Still Matter? No &amp; Yes (Presenter Notes)</title>
       <link>https://gwern.net/doc/reinforcement-learning/preference-learning/guardian-angel/2026-12-06-gwern-dopersonasstillmatter-coevcon-presenter.pdf</link>
