@@ -10,6 +10,11 @@ Undated items get the date this script first saw them, kept in a small state
 file, so items don't re-sort or re-appear. If parsing finds nothing, it exits
 with an error and leaves existing feeds untouched.
 
+The newest page also relists old essays whenever Gwern revises them, each
+with a fresh first-seen date. The writings feed keeps only items whose byline
+year ("Gwern 2014") is the year they were first seen, or the year before when
+first seen in January; older revisions are left out and logged.
+
 Usage: gwern_newest_to_rss.py OUTDIR [--input saved.html] [--debug]
 """
 import json, os, re, sys, html, urllib.request
@@ -80,9 +85,15 @@ def items(sec):
             text = text[len(title):].strip()
         desc = byline + (". " + text[:400] if text else "")
         d = re.search(r"(20\d\d)-(\d\d)-(\d\d)", href)
-        out.append(dict(href=href, title=title, extra=desc,
+        out.append(dict(href=href, title=title, extra=desc, year=int(m.group(3)),
                         date=datetime(int(d[1]), int(d[2]), int(d[3]), tzinfo=timezone.utc) if d else None))
     return out
+
+
+def is_new(item, state):
+    """True if the byline year fits the date this item was first seen."""
+    seen = datetime.fromisoformat(state[item["href"]])
+    return item["year"] >= seen.year - (1 if seen.month == 1 else 0)
 
 
 def main(argv):
@@ -116,7 +127,14 @@ def main(argv):
                 i["date"] = datetime.fromisoformat(state.setdefault(i["href"], now.isoformat()))
             else:
                 state.setdefault(i["href"], i["date"].isoformat())
+        if key == "gwern":
+            new = [i for i in its if is_new(i, state)]
+            for i in its:
+                if i not in new:
+                    print(f"skipped old essay: {i['title'][:60]} ({i['year']}, relisted {state[i['href']][:10]})")
+            its = new
         its.sort(key=lambda i: i["date"], reverse=True)
+        built = its[0]["date"] if its else now
         body = "\n".join(
             "    <item>\n"
             f"      <title>{escape(i['title'])}</title>\n"
@@ -130,8 +148,8 @@ def main(argv):
                f"    <title>{escape(title)}</title>\n    <link>{PAGE}</link>\n"
                f"    <description>{escape(desc)} Not affiliated with Gwern.net.</description>\n"
                f'    <atom:link href="{SITE}{fname}" rel="self" type="application/rss+xml"/>\n'
-               f"    <language>en</language>\n    <lastBuildDate>{format_datetime(its[0]['date'], usegmt=True)}</lastBuildDate>\n"
-               + body + "\n  </channel>\n</rss>\n")
+               f"    <language>en</language>\n    <lastBuildDate>{format_datetime(built, usegmt=True)}</lastBuildDate>\n"
+               + (body + "\n" if body else "") + "  </channel>\n</rss>\n")
         open(os.path.join(outdir, fname), "w", encoding="utf-8").write(xml)
         print(f"wrote {len(its)} items to {fname}")
     if not total:
