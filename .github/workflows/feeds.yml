@@ -24,6 +24,12 @@ jobs:
       - name: FDA Drug Safety Communications
         if: always()
         run: python3 scripts/fda_dsc_to_rss.py feeds/fda-drug-safety.xml
+      - name: WHO guidelines
+        if: always()
+        run: python3 scripts/who_guidelines_to_rss.py feeds/who-guidelines.xml
+      - name: NACI vaccine statements
+        if: always()
+        run: python3 scripts/naci_to_rss.py feeds/naci.xml
       - name: Commit if anything changed
         if: always()
         run: |
