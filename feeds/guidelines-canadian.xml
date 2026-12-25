@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Guidelines: Canadian (PubMed)</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/?term=%28%28practice+guideline%5Bpt%5D+OR+%22practice+guideline%22%5Bti%5D+OR+%22practice+guidelines%22%5Bti%5D+OR+%22Canadian+guideline%22%5Bti%5D+OR+%22Canadian+guidelines%22%5Bti%5D%29+AND+%28Canada%5Bti%5D+OR+Canadian%5Bti%5D+OR+%28%22CMAJ%22%5Bjour%5D+OR+%22Can+Commun+Dis+Rep%22%5Bjour%5D+OR+%22Can+J+Cardiol%22%5Bjour%5D+OR+%22Can+J+Diabetes%22%5Bjour%5D+OR+%22J+Obstet+Gynaecol+Can%22%5Bjour%5D+OR+%22Can+J+Psychiatry%22%5Bjour%5D+OR+%22Can+Fam+Physician%22%5Bjour%5D+OR+%22Can+J+Hosp+Pharm%22%5Bjour%5D+OR+%22J+Assoc+Med+Microbiol+Infect+Dis+Can%22%5Bjour%5D%29%29%29+OR+%28%22Can+Commun+Dis+Rep%22%5Bjour%5D+AND+%28NACI%5Bti%5D+OR+%22National+Advisory+Committee+on+Immunization%22%5Bti%5D+OR+guideline%5Bti%5D+OR+guidance%5Bti%5D+OR+recommendations%5Bti%5D%29%29+OR+%28%28%22Can+Pharm+J+%28Ott%29%22%5Bjour%5D+OR+%22Paediatr+Child+Health%22%5Bjour%5D%29+AND+%28practice+guideline%5Bpt%5D+OR+guideline%5Bti%5D+OR+guidelines%5Bti%5D+OR+guidance%5Bti%5D%29%29&amp;sort=date</link>
+    <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
+    <atom:link href="https://zaksimuswastaken.github.io/feeds/guidelines-canadian.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Mon, 21 Dec 2026 20:43:00 GMT</lastBuildDate>
+    <item>
+      <title>Canadian guidelines for post-COVID-19 condition: primary prevention.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43223604/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43223604/</guid>
+      <pubDate>Mon, 21 Dec 2026 20:43:00 GMT</pubDate>
+      <description>Hopkins JP et al. &lt;i&gt;CMAJ&lt;/i&gt;, 2026 Dec 20. &lt;a href="https://doi.org/10.1503/cmaj.251297"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Methodology for the development, implementation, evaluation and impact assessment of the Canadian Guidelines for post-COVID-19 condition.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43223602/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43223602/</guid>
+      <pubDate>Mon, 21 Dec 2026 20:43:00 GMT</pubDate>
+      <description>Schünemann HJ et al. &lt;i&gt;CMAJ&lt;/i&gt;, 2026 Dec 20. &lt;a href="https://doi.org/10.1503/cmaj.251208"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Summary of the National Advisory Committee on Sexually Transmitted and Blood-Borne Infections (NAC-STBBI) Statement: Recommendations on Screening for Chlamydia trachomatis and Neisseria gonorrhea in Pregnancy, 2023.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43202275/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43202275/</guid>
+      <pubDate>Thu, 17 Dec 2026 06:25:00 GMT</pubDate>
+      <description>Shanmugasegaram S et al. &lt;i&gt;Can Commun Dis Rep&lt;/i&gt;, 2026 Oct. &lt;a href="https://doi.org/10.14745/ccdr.v52i10a01"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Adherence to the Canadian Hemoglobinopathy Association neurological screening guidelines for pediatric patients with sickle cell disease in Alberta.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43190134/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43190134/</guid>
+      <pubDate>Tue, 15 Dec 2026 05:08:00 GMT</pubDate>
+      <description>Hooey P et al. &lt;i&gt;Paediatr Child Health&lt;/i&gt;, 2026 Dec. &lt;a href="https://doi.org/10.1093/pch/pxag073"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Mise à jour technique n° 473 : Dispositifs actuels pour la prise en charge de l'hémorragie du post-partum.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43186339/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43186339/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:01:00 GMT</pubDate>
+      <description>Kane DT et al. &lt;i&gt;J Obstet Gynaecol Can&lt;/i&gt;, 2026 Dec 14. &lt;a href="https://doi.org/10.1016/j.jogc.2026.103579"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Technical Update No. 473: Contemporary Devices for the Management of Postpartum Hemorrhage.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43186338/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43186338/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:01:00 GMT</pubDate>
+      <description>Kane DT et al. &lt;i&gt;J Obstet Gynaecol Can&lt;/i&gt;, 2026 Dec 14. &lt;a href="https://doi.org/10.1016/j.jogc.2026.103578"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Awareness, attitudes, accessibility, and use of the Canadian Guidelines for Post COVID-19 Condition: Perspectives from healthcare providers and the public.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43185991/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43185991/</guid>
+      <pubDate>Mon, 14 Dec 2026 13:33:00 GMT</pubDate>
+      <description>Elliott SA et al. &lt;i&gt;PLoS One&lt;/i&gt;, 2026. &lt;a href="https://doi.org/10.1371/journal.pone.0355146"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Diagnosis and Management of Trichophyton indotineae Infections in Canada: A Proposed Clinical Practice Guideline.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43175412/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43175412/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:29:00 GMT</pubDate>
+      <description>Gupta AK et al. &lt;i&gt;J Clin Med&lt;/i&gt;, 2026 Dec 2. &lt;a href="https://doi.org/10.3390/jcm15239461"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Corrigendum to "Cystic Fibrosis Related Diabetes: a first Canadian Clinical Practice guideline": [Canadian Journal of Diabetes (2025)49(1):19-28.e16].</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43137539/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43137539/</guid>
+      <pubDate>Fri, 04 Dec 2026 10:30:00 GMT</pubDate>
+      <description>Coriati A et al. &lt;i&gt;Can J Diabetes&lt;/i&gt;, 2026 Nov 15. &lt;a href="https://doi.org/10.1016/j.jcjd.2026.11.001"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum for:&lt;/b&gt; Can J Diabetes. 2025 Feb;49(1):19-28.e16. doi: 10.1016/j.jcjd.2024.09.001.</description>
+    </item>
+    <item>
+      <title>Summary of the National Advisory Committee on Immunization (NACI) Seasonal Influenza Vaccine Statement for 2026-2027.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43023159/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43023159/</guid>
+      <pubDate>Fri, 13 Nov 2026 06:01:00 GMT</pubDate>
+      <description>Sinilaite A et al. &lt;i&gt;Can Commun Dis Rep&lt;/i&gt;, 2026 Sep. &lt;a href="https://doi.org/10.14745/ccdr.v52i09a01"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Canadian guidelines for post COVID-19 condition (CAN-PCC): A summary for general practitioners.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43016329/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43016329/</guid>
+      <pubDate>Thu, 12 Nov 2026 04:13:00 GMT</pubDate>
+      <description>Aloosh M et al. &lt;i&gt;Eur J Gen Pract&lt;/i&gt;, 2026 Oct 13. &lt;a href="https://doi.org/10.1080/13814788.2026.2748765"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Corrigendum to Wilderness Medical Society Clinical Practice Guidelines for the Treatment of Pit Viper Envenomations in the United States and Canada: 2026 Update.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42999991/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42999991/</guid>
+      <pubDate>Sun, 08 Nov 2026 14:03:00 GMT</pubDate>
+      <description>&lt;i&gt;Wilderness Environ Med&lt;/i&gt;, 2026 Dec. &lt;a href="https://doi.org/10.1177/10806032261498706"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum for:&lt;/b&gt; Wilderness Environ Med. 2026 Dec;37(4):506-520. doi: 10.1177/10806032261451823.</description>
+    </item>
+    <item>
+      <title>Systematic review of clinical trials and cohort studies evaluating HIV post-exposure prophylaxis (PEP) regimens to inform updated Canadian guidelines.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42888371/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42888371/</guid>
+      <pubDate>Fri, 16 Oct 2026 23:46:00 GMT</pubDate>
+      <description>Onyegbule SO et al. &lt;i&gt;Br J Clin Pharmacol&lt;/i&gt;, 2026 Oct 16. &lt;a href="https://doi.org/10.1002/bcp.70860"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Canadian Cardiovascular Society/Canadian Society of Cardiovascular Surgery/Canadian Association of Interventional Cardiology Clinical Practice Update on Transcatheter Mitral and Tricuspid Valve Intervention: Patient Evaluation and Management.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42862133/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42862133/</guid>
+      <pubDate>Mon, 12 Oct 2026 10:29:00 GMT</pubDate>
+      <description>Asgar AW et al. &lt;i&gt;Can J Cardiol&lt;/i&gt;, 2026 Nov. &lt;a href="https://doi.org/10.1016/j.cjca.2026.07.372"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Technical Update No. 472: The Resuscitative Use of Intact Umbilical Cord Milking for Non-Vigorous Late Preterm (≥35(0) weeks of gestation) and Term Infants.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42837684/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42837684/</guid>
+      <pubDate>Tue, 06 Oct 2026 17:59:00 GMT</pubDate>
+      <description>McDonald SD et al. &lt;i&gt;J Obstet Gynaecol Can&lt;/i&gt;, 2026 Nov. &lt;a href="https://doi.org/10.1016/j.jogc.2026.103523"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Mise à jour technique n° 472 : Utilisation de la traite du cordon ombilical intact lors de la réanimation des nouveau-nés non vigoureux, nés à terme ou prématurés tardifs (≥35(0) semaines de gestation).</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42837683/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42837683/</guid>
+      <pubDate>Tue, 06 Oct 2026 17:59:00 GMT</pubDate>
+      <description>McDonald SD et al. &lt;i&gt;J Obstet Gynaecol Can&lt;/i&gt;, 2026 Nov. &lt;a href="https://doi.org/10.1016/j.jogc.2026.103524"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Reducing distress during vaccine injections: 2026 clinical practice guideline update.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42767684/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42767684/</guid>
+      <pubDate>Mon, 21 Sep 2026 20:33:00 GMT</pubDate>
+      <description>Taddio A et al. &lt;i&gt;CMAJ&lt;/i&gt;, 2026 Sep 20. &lt;a href="https://doi.org/10.1503/cmaj.260123"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>SOGC Clinical Practice Guideline No. 471: Alcohol and Pregnancy.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42753357/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42753357/</guid>
+      <pubDate>Thu, 17 Sep 2026 18:03:00 GMT</pubDate>
+      <description>Allen V et al. &lt;i&gt;J Obstet Gynaecol Can&lt;/i&gt;, 2026 Oct. &lt;a href="https://doi.org/10.1016/j.jogc.2026.103505"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Ligne directrice de pratique clinique n° 471 - Alcool et grossesse.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42753356/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42753356/</guid>
+      <pubDate>Thu, 17 Sep 2026 18:03:00 GMT</pubDate>
+      <description>Allen V et al. &lt;i&gt;J Obstet Gynaecol Can&lt;/i&gt;, 2026 Oct. &lt;a href="https://doi.org/10.1016/j.jogc.2026.103506"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Home alone: aligning childhood supervision guidelines with child neurodevelopment.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42751645/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42751645/</guid>
+      <pubDate>Thu, 17 Sep 2026 07:15:00 GMT</pubDate>
+      <description>Lavoie CC &lt;i&gt;Paediatr Child Health&lt;/i&gt;, 2026 Sep. &lt;a href="https://doi.org/10.1093/pch/pxag059"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Deprescribing statins for adults 65 years of age and older: Evidence-based clinical practice guideline.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42728062/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42728062/</guid>
+      <pubDate>Fri, 11 Sep 2026 21:23:00 GMT</pubDate>
+      <description>Thompson W et al. &lt;i&gt;Can Fam Physician&lt;/i&gt;, 2026 Sep. &lt;a href="https://doi.org/10.46747/cfp.7209534"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>A qualitative inquiry into the environmental barriers and facilitators to non-specific low back pain clinical practice guideline adherence among Canadian physiotherapists.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42635377/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42635377/</guid>
+      <pubDate>Mon, 24 Aug 2026 08:34:00 GMT</pubDate>
+      <description>Sargent S et al. &lt;i&gt;Physiother Theory Pract&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1080/09593985.2026.2716384"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Summary of the National Advisory Committee on Immunization (NACI) Statement: Updated guidance on respiratory syncytial virus (RSV) vaccines for older adults and for adults at high risk of severe RSV disease.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42592157/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42592157/</guid>
+      <pubDate>Thu, 13 Aug 2026 07:02:00 GMT</pubDate>
+      <description>Zafack J et al. &lt;i&gt;Can Commun Dis Rep&lt;/i&gt;, 2026 Jun. &lt;a href="https://doi.org/10.14745/ccdr.v52i06a02"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Summary of the National Advisory Committee on Immunization (NACI) Statement: Updated guidance to protect infants and children from respiratory syncytial virus disease.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42592141/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42592141/</guid>
+      <pubDate>Thu, 13 Aug 2026 07:02:00 GMT</pubDate>
+      <description>Killikelly A et al. &lt;i&gt;Can Commun Dis Rep&lt;/i&gt;, 2026 Jun. &lt;a href="https://doi.org/10.14745/ccdr.v52i06a01"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Ligne directrice de pratique clinique n° 470 : La Nicotine et la Grossess.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42552161/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42552161/</guid>
+      <pubDate>Tue, 04 Aug 2026 21:56:00 GMT</pubDate>
+      <description>Porto L et al. &lt;i&gt;J Obstet Gynaecol Can&lt;/i&gt;, 2026 Sep. &lt;a href="https://doi.org/10.1016/j.jogc.2026.103465"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Guideline No. 470: Nicotine and Pregnancy.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42547374/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42547374/</guid>
+      <pubDate>Mon, 03 Aug 2026 21:57:00 GMT</pubDate>
+      <description>Porto L et al. &lt;i&gt;J Obstet Gynaecol Can&lt;/i&gt;, 2026 Sep. &lt;a href="https://doi.org/10.1016/j.jogc.2026.103464"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>A novel multi-stream triangulation method to define decision thresholds for clinical practice guidelines: a Canadian Association of Gastroenterology consensus report.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42537857/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42537857/</guid>
+      <pubDate>Fri, 31 Jul 2026 19:13:00 GMT</pubDate>
+      <description>Tse F et al. &lt;i&gt;J Clin Epidemiol&lt;/i&gt;, 2026 Nov. &lt;a href="https://doi.org/10.1016/j.jclinepi.2026.112437"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Kawasaki disease: practical guidance on diagnosis and management.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42518651/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42518651/</guid>
+      <pubDate>Tue, 28 Jul 2026 12:49:00 GMT</pubDate>
+      <description>Chen A et al. &lt;i&gt;Paediatr Child Health&lt;/i&gt;, 2026 Jul. &lt;a href="https://doi.org/10.1093/pch/pxag014"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Perceptions and Use of Clinical Practice Guidelines in Psychosocial Oncology-A Pan-Canadian Survey of Mental Health and Social Service Professionals.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42505182/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42505182/</guid>
+      <pubDate>Mon, 27 Jul 2026 09:23:00 GMT</pubDate>
+      <description>Bergeron C et al. &lt;i&gt;Curr Oncol&lt;/i&gt;, 2026 Jun 24. &lt;a href="https://doi.org/10.3390/curroncol33070380"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>A Survey of Knowledge, Attitudes, and Behaviours of Canadian Family Physicians in Response to the Canadian Guideline on Prescribing Opioids for Chronic Non-cancer Pain.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42491953/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42491953/</guid>
+      <pubDate>Thu, 23 Jul 2026 16:20:00 GMT</pubDate>
+      <description>Saberian L et al. &lt;i&gt;Can J Pain&lt;/i&gt;, 2026. &lt;a href="https://doi.org/10.1080/24740527.2026.2682926"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Guidelines for detection and management of hyperbilirubinemia in term and late preterm newborns (≥35 weeks gestational age).</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42488358/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42488358/</guid>
+      <pubDate>Thu, 23 Jul 2026 04:50:00 GMT</pubDate>
+      <description>Ng E et al. &lt;i&gt;Paediatr Child Health&lt;/i&gt;, 2026 Jul. &lt;a href="https://doi.org/10.1093/pch/pxaf034"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>From Evidence to Practice: Implementing the 2026 Canadian Clinical Practice Guideline Update on Vaccination-Related Distress in the Dutch National Immunization Program.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42444177/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42444177/</guid>
+      <pubDate>Tue, 14 Jul 2026 02:23:00 GMT</pubDate>
+      <description>Huijten DCM et al. &lt;i&gt;Clin J Pain&lt;/i&gt;, 2026 Aug 1. &lt;a href="https://doi.org/10.1097/AJP.0000000000001380"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Dépistage de la consommation d’alcool à risque élevé et du trouble d’utilisation de l’alcool : mise à jour du guide de pratique clinique national de 2023.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42442794/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42442794/</guid>
+      <pubDate>Mon, 13 Jul 2026 20:43:00 GMT</pubDate>
+      <description>Wood E et al. &lt;i&gt;CMAJ&lt;/i&gt;, 2026 Jul 12. &lt;a href="https://doi.org/10.1503/cmaj.251759-f"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Canadian Network for Mood and Anxiety Treatments (CANMAT) and International College of Obsessive-Compulsive Spectrum Disorders (ICOCS) 2025 international guidelines for the management of patients with obsessive-compulsive disorder.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42441734/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42441734/</guid>
+      <pubDate>Mon, 13 Jul 2026 13:56:00 GMT</pubDate>
+      <description>Van Ameringen M et al. &lt;i&gt;J Psychiatr Res&lt;/i&gt;, 2026 Aug. &lt;a href="https://doi.org/10.1016/j.jpsychires.2025.12.039"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>No. 469 Iron Deficiency and Iron Deficiency Anemia in Obstetrics and Gynaecology.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42425828/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42425828/</guid>
+      <pubDate>Thu, 09 Jul 2026 21:52:00 GMT</pubDate>
+      <description>Chen I et al. &lt;i&gt;J Obstet Gynaecol Can&lt;/i&gt;, 2026 Aug. &lt;a href="https://doi.org/10.1016/j.jogc.2026.103428"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>N° 469 Carence en fer et anémie ferriprive en obstétrique et en gynécologie.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42425827/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42425827/</guid>
+      <pubDate>Thu, 09 Jul 2026 21:52:00 GMT</pubDate>
+      <description>Chen I et al. &lt;i&gt;J Obstet Gynaecol Can&lt;/i&gt;, 2026 Aug. &lt;a href="https://doi.org/10.1016/j.jogc.2026.103429"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Sustainability indicators for gastrointestinal endoscopy: a framework proposed by the Canadian Association of Gastroenterology and the American Society for Gastrointestinal Endoscopy.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42377291/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42377291/</guid>
+      <pubDate>Tue, 30 Jun 2026 10:27:00 GMT</pubDate>
+      <description>Leddin D et al. &lt;i&gt;Gastrointest Endosc&lt;/i&gt;, 2026 Oct. &lt;a href="https://doi.org/10.1016/j.gie.2026.03.016"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Summary of approach to inclusive language in vaccine guidance from the National Advisory Committee on Immunization (NACI).</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42339189/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42339189/</guid>
+      <pubDate>Wed, 24 Jun 2026 04:43:00 GMT</pubDate>
+      <description>Howarth A et al. &lt;i&gt;Can Commun Dis Rep&lt;/i&gt;, 2026 Apr. &lt;a href="https://doi.org/10.14745/ccdr.v52i04a01"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Laboratory Perspectives on Assay Selection and Implementation of PlGF-Based Testing for Suspected Preterm Preeclampsia.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42336060/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42336060/</guid>
+      <pubDate>Tue, 23 Jun 2026 19:32:00 GMT</pubDate>
+      <description>Yip PM et al. &lt;i&gt;J Obstet Gynaecol Can&lt;/i&gt;, 2026 Aug. &lt;a href="https://doi.org/10.1016/j.jogc.2026.103427"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>The National Advisory Committee on Sexually Transmitted and Blood-Borne Infections (NAC-STBBI) Statement: Chlamydia and Gonorrhea screening recommendations for non-pregnant adults and adolescents.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42305996/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42305996/</guid>
+      <pubDate>Wed, 17 Jun 2026 05:17:00 GMT</pubDate>
+      <description>Begum H et al. &lt;i&gt;Can Commun Dis Rep&lt;/i&gt;, 2026 Apr. &lt;a href="https://doi.org/10.14745/ccdr.v52i04a07"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Summary of the National Advisory Committee on Immunization (NACI) rapid response: Updated guidance on the use of Imvamune® for the prevention of mpox.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42290704/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42290704/</guid>
+      <pubDate>Mon, 15 Jun 2026 07:15:00 GMT</pubDate>
+      <description>Montroy J et al. &lt;i&gt;Can Commun Dis Rep&lt;/i&gt;, 2026 Apr. &lt;a href="https://doi.org/10.14745/ccdr.v52i04a02"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Clinical practice guidelines: Important tools to teach the art of medicine.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42285723/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42285723/</guid>
+      <pubDate>Fri, 12 Jun 2026 21:13:00 GMT</pubDate>
+      <description>McCabe J &lt;i&gt;Can Fam Physician&lt;/i&gt;, 2026 Jun. &lt;a href="https://doi.org/10.46747/cfp.7206408"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Physical Activity: An Accessible Prescription for Perinatal Mental Health.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42285506/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42285506/</guid>
+      <pubDate>Fri, 12 Jun 2026 19:36:00 GMT</pubDate>
+      <description>Diaz NS et al. &lt;i&gt;J Obstet Gynaecol Can&lt;/i&gt;, 2026 Sep. &lt;a href="https://doi.org/10.1016/j.jogc.2026.103422"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Implementation of the Registered Nurses' Association of Ontario Best Practice Guidelines for delirium-specific recommendations in a digital practice setting at Humber River Health, Canada.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42266862/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42266862/</guid>
+      <pubDate>Wed, 10 Jun 2026 04:41:00 GMT</pubDate>
+      <description>Yoon J et al. &lt;i&gt;Int J Nurs Sci&lt;/i&gt;, 2026 May. &lt;a href="https://doi.org/10.1016/j.ijnss.2026.04.015"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Improvement of newly diagnosed immune thrombocytopenia management in children by implementing revised practice guidelines.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42266261/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42266261/</guid>
+      <pubDate>Wed, 10 Jun 2026 04:34:00 GMT</pubDate>
+      <description>Hautefeuille C et al. &lt;i&gt;Paediatr Child Health&lt;/i&gt;, 2026 Jun. &lt;a href="https://doi.org/10.1093/pch/pxaf126"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Canadian Society of Nephrology Commentary on the 2025 Kidney Disease Improving Global Outcomes Clinical Practice Guidelines for Autosomal Dominant Polycystic Kidney Disease.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42257014/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42257014/</guid>
+      <pubDate>Mon, 08 Jun 2026 07:45:00 GMT</pubDate>
+      <description>Lanktree MB et al. &lt;i&gt;Can J Kidney Health Dis&lt;/i&gt;, 2026. &lt;a href="https://doi.org/10.1177/20543581261455635"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Wilderness Medical Society Clinical Practice Guidelines for the Treatment of Pit Viper Envenomations in the United States and Canada: 2026 Update.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42217172/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42217172/</guid>
+      <pubDate>Sat, 30 May 2026 11:52:00 GMT</pubDate>
+      <description>Brandehoff N et al. &lt;i&gt;Wilderness Environ Med&lt;/i&gt;, 2026 Dec. &lt;a href="https://doi.org/10.1177/10806032261451823"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Wilderness Environ Med. 2026 Dec;37(4):NP9. doi: 10.1177/10806032261498706.</description>
+    </item>
+    <item>
+      <title>Guidelines for the prevention of psychosis from the World Federation of Societies of Biological Psychiatry (WFSBP) and EPI Canada.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42201755/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42201755/</guid>
+      <pubDate>Wed, 27 May 2026 11:53:00 GMT</pubDate>
+      <description>Solmi M et al. &lt;i&gt;World J Biol Psychiatry&lt;/i&gt;, 2026 Jul. &lt;a href="https://doi.org/10.1080/15622975.2026.2651738"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Prise en charge de la multimorbidité cœur–cerveau : un guide de pratique clinique.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42185004/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42185004/</guid>
+      <pubDate>Mon, 25 May 2026 20:33:00 GMT</pubDate>
+      <description>Edwards JD et al. &lt;i&gt;CMAJ&lt;/i&gt;, 2026 May 24. &lt;a href="https://doi.org/10.1503/cmaj.251137-f"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Implementing Canadian practice guidelines for children and adolescents with eating disorders: a qualitative study on barriers, facilitating factors and implementation strategies.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42163412/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42163412/</guid>
+      <pubDate>Thu, 21 May 2026 01:14:00 GMT</pubDate>
+      <description>Couturier J et al. &lt;i&gt;J Eat Disord&lt;/i&gt;, 2026 May 20. &lt;a href="https://doi.org/10.1186/s40337-026-01645-3"&gt;Full article&lt;/a&gt;</description>
+    </item>
+  </channel>
+</rss>

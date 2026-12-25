@@ -30,6 +30,12 @@ jobs:
       - name: NACI vaccine statements
         if: always()
         run: python3 scripts/naci_to_rss.py feeds/naci.xml
+      - name: PubMed guideline searches
+        if: always()
+        run: python3 scripts/pubmed_to_rss.py feeds
+      - name: ISMP Canada, UCalgary School of Public Policy, Auditor General
+        if: always()
+        run: python3 scripts/listings_to_rss.py feeds
       - name: Commit if anything changed
         if: always()
         run: |

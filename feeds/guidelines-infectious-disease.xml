@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Guidelines: infectious disease (PubMed)</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/?term=%28practice+guideline%5Bpt%5D+OR+%28%28guideline%5Bti%5D+OR+guidelines%5Bti%5D+OR+guidance%5Bti%5D%29+NOT+%28comment%5Bpt%5D+OR+editorial%5Bpt%5D+OR+letter%5Bpt%5D%29%29%29+AND+%28%22Clin+Infect+Dis%22%5Bjour%5D+OR+%22Infect+Control+Hosp+Epidemiol%22%5Bjour%5D+OR+%22Clin+Microbiol+Infect%22%5Bjour%5D%29&amp;sort=date</link>
+    <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
+    <atom:link href="https://zaksimuswastaken.github.io/feeds/guidelines-infectious-disease.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Mon, 14 Dec 2026 19:16:00 GMT</lastBuildDate>
+    <item>
+      <title>ESCMID Guidelines on Vaccination of Adult Solid Organ Transplant Recipients.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43186927/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43186927/</guid>
+      <pubDate>Mon, 14 Dec 2026 19:16:00 GMT</pubDate>
+      <description>Epaulard O et al. &lt;i&gt;Clin Microbiol Infect&lt;/i&gt;, 2028 Jul 10. &lt;a href="https://doi.org/10.1016/j.cmi.2026.07.015"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2026 Clinical Practice Guideline Update by the Infectious Diseases Society of America on the Treatment and Management of COVID-19: Antiviral Treatment for Mild to Moderate COVID-19 in Infants, Children, and Adolescents.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43147590/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43147590/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:48:00 GMT</pubDate>
+      <description>Nakamura MM et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Dec 7. &lt;a href="https://doi.org/10.1093/cid/ciag616"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Guidance Without Clinical Evidence: Beware the Trojan Horse for Stenotrophomonas maltophilia Infections.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43109625/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43109625/</guid>
+      <pubDate>Mon, 30 Nov 2026 08:13:00 GMT</pubDate>
+      <description>Cabanilla MG et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Nov 30. &lt;a href="https://doi.org/10.1093/cid/ciag765"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2026 IDSA Clinical Practice Guidelines on Prevention of Invasive Aspergillosis in Adult Solid Organ Transplant Recipients - Liver, Kidney and Pancreas Transplant Recipients.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43062965/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43062965/</guid>
+      <pubDate>Fri, 20 Nov 2026 12:32:00 GMT</pubDate>
+      <description>Nguyen MH et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Nov 20. &lt;a href="https://doi.org/10.1093/cid/ciag433"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2026 IDSA Clinical Practice Guidelines on Prevention of Invasive Aspergillosis in Adult Solid Organ Transplant Recipients.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43062051/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43062051/</guid>
+      <pubDate>Fri, 20 Nov 2026 08:14:00 GMT</pubDate>
+      <description>Morrissey CO et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Nov 20. &lt;a href="https://doi.org/10.1093/cid/ciag431"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2026 IDSA Clinical Practice Guidelines on Prevention of Invasive Aspergillosis in Adult Solid Organ Transplant Recipients.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43062047/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43062047/</guid>
+      <pubDate>Fri, 20 Nov 2026 08:13:00 GMT</pubDate>
+      <description>Schuster MG et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Nov 20. &lt;a href="https://doi.org/10.1093/cid/ciag430"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2026 IDSA Clinical Practice Guidelines on Prevention of Invasive Aspergillosis in Adult Solid Organ Transplant Recipients - Lung and Heart Transplant Recipients.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43062039/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43062039/</guid>
+      <pubDate>Fri, 20 Nov 2026 08:13:00 GMT</pubDate>
+      <description>Husain S et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Nov 20. &lt;a href="https://doi.org/10.1093/cid/ciag432"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Clarifying IDSA's Position on Antibiotic Timing in Sepsis: Distinguishing Hospital Strategies from Clinical Guidance.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43049103/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43049103/</guid>
+      <pubDate>Wed, 18 Nov 2026 07:43:00 GMT</pubDate>
+      <description>Rhee C et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Nov 18. &lt;a href="https://doi.org/10.1093/cid/ciag738"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Enabling Ciprofloxacin Resistance-Guided Therapy for Neisseria gonorrhoeae: Aligning Diagnostics, Regulation, Guidelines, and Reimbursement.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42911991/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42911991/</guid>
+      <pubDate>Fri, 23 Oct 2026 13:23:00 GMT</pubDate>
+      <description>Trainor BW et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Oct 22. &lt;a href="https://doi.org/10.1093/cid/ciag640"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Oral Fosfomycin for Pyelonephritis: Time for Evidence Over Eminence-based Guidelines.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42873563/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42873563/</guid>
+      <pubDate>Wed, 14 Oct 2026 15:27:00 GMT</pubDate>
+      <description>Spellberg B et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Oct 14. &lt;a href="https://doi.org/10.1093/cid/ciag552"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Diagnosis and management of infectious encephalitis in adults: Guidelines from the European Academy of Neurology and European Society of Clinical Microbiology and Infectious Diseases.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42854782/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42854782/</guid>
+      <pubDate>Fri, 09 Oct 2026 19:34:00 GMT</pubDate>
+      <description>Granerod J et al. &lt;i&gt;Clin Microbiol Infect&lt;/i&gt;, 2026 Dec. &lt;a href="https://doi.org/10.1016/j.cmi.2026.03.009"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Electronic measurement of compliance with a Surgical Care Improvement Program (SCIP) antimicrobial prophylaxis guidelines in the Veterans health administration.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42839855/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42839855/</guid>
+      <pubDate>Wed, 07 Oct 2026 04:04:00 GMT</pubDate>
+      <description>Mull HJ et al. &lt;i&gt;Infect Control Hosp Epidemiol&lt;/i&gt;, 2026 Oct 7. &lt;a href="https://doi.org/10.1017/ice.2026.10552"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Improving urine testing stewardship with a technology-leveraged urine testing guideline - ERRATUM.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42676151/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42676151/</guid>
+      <pubDate>Tue, 01 Sep 2026 03:42:00 GMT</pubDate>
+      <description>Ostrowski CJ et al. &lt;i&gt;Infect Control Hosp Epidemiol&lt;/i&gt;, 2026 Oct. &lt;a href="https://doi.org/10.1017/ice.2026.10495"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum for:&lt;/b&gt; Infect Control Hosp Epidemiol. 2026 Apr 28:1-6. doi: 10.1017/ice.2026.10430.</description>
+    </item>
+    <item>
+      <title>Extending the Duration of Artemether-Lumefantrine Treatment for Uncomplicated Plasmodium falciparum Malaria: Updated US Centers for Disease Control and Prevention Guidance Based on Review of Surveillance, Consultations, and Published Data.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42616037/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42616037/</guid>
+      <pubDate>Wed, 19 Aug 2026 11:07:00 GMT</pubDate>
+      <description>Hwang J et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 19. &lt;a href="https://doi.org/10.1093/cid/ciag456"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Infectious Diseases Society of America 2026 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42570093/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42570093/</guid>
+      <pubDate>Sat, 08 Aug 2026 11:13:00 GMT</pubDate>
+      <description>Tamma PD et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 8. &lt;a href="https://doi.org/10.1093/cid/ciag481"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Clarification to HIVMA/IDSA HIV Primary Care Guidance Immunization Recommendations.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42341174/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42341174/</guid>
+      <pubDate>Wed, 24 Jun 2026 14:43:00 GMT</pubDate>
+      <description>Horberg M et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Dec 22. &lt;a href="https://doi.org/10.1093/cid/ciag384"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>The ESCMID framework for reaching consensus in clinical guidelines.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42302994/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42302994/</guid>
+      <pubDate>Tue, 16 Jun 2026 19:34:00 GMT</pubDate>
+      <description>Nagavci B et al. &lt;i&gt;Clin Microbiol Infect&lt;/i&gt;, 2026 Oct. &lt;a href="https://doi.org/10.1016/j.cmi.2026.06.007"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Adherence to Hepatocellular Carcinoma Surveillance Guidelines Among People With HIV and Chronic Hepatitis B Virus Infection.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42219602/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42219602/</guid>
+      <pubDate>Mon, 01 Jun 2026 00:13:00 GMT</pubDate>
+      <description>Berenguer J et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Oct 28. &lt;a href="https://doi.org/10.1093/cid/ciag341"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Improving urine testing stewardship with a technology-leveraged urine testing guideline.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42047178/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42047178/</guid>
+      <pubDate>Tue, 28 Apr 2026 05:53:00 GMT</pubDate>
+      <description>Ostrowski CJ et al. &lt;i&gt;Infect Control Hosp Epidemiol&lt;/i&gt;, 2026 Apr 28. &lt;a href="https://doi.org/10.1017/ice.2026.10430"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Infect Control Hosp Epidemiol. 2026 Oct;47(10):1077. doi: 10.1017/ice.2026.10495.</description>
+    </item>
+    <item>
+      <title>Rethinking How We Provide Guidance When Evidence Is Limited.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42015520/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42015520/</guid>
+      <pubDate>Wed, 22 Apr 2026 01:42:00 GMT</pubDate>
+      <description>Al Mohajer M et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Oct 7. &lt;a href="https://doi.org/10.1093/cid/ciag268"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Evidence Over Eminence: Rethinking Specialty Guidelines Amid the American Thoracic Society-Infectious Diseases Society of America Debate.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42013300/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42013300/</guid>
+      <pubDate>Tue, 21 Apr 2026 14:53:00 GMT</pubDate>
+      <description>Spellberg B et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Oct 7. &lt;a href="https://doi.org/10.1093/cid/ciag267"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Reply to Dissent: Guidelines for Management of Community-Acquired Pneumonia.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41965122/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41965122/</guid>
+      <pubDate>Sat, 11 Apr 2026 16:43:00 GMT</pubDate>
+      <description>Musher DM &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Jul 23. &lt;a href="https://doi.org/10.1093/cid/ciag159"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on the Treatment and Management of COVID-19: Antiviral Treatment for Mild to Moderate COVID-19 in Adults.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41920902/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41920902/</guid>
+      <pubDate>Wed, 01 Apr 2026 13:45:00 GMT</pubDate>
+      <description>Shumaker AH et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1093/cid/ciaf680"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on the Treatment and Management of COVID-19: Baricitinib vs. Tocilizumab.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41920901/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41920901/</guid>
+      <pubDate>Wed, 01 Apr 2026 13:44:00 GMT</pubDate>
+      <description>Nadig N et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1093/cid/ciaf681"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2026 Clinical Practice Guideline Update by the Infectious Diseases Society of America and the Pediatric Infectious Diseases Society on The Management of Community-acquired Pneumonia in Infants and Children Older than 3 Months of Age: The Use of tPa and DNase or tPa Alone for Fibrinolysis.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41841257/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41841257/</guid>
+      <pubDate>Tue, 17 Mar 2026 05:03:00 GMT</pubDate>
+      <description>St Peter SD et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Mar 17. &lt;a href="https://doi.org/10.1093/cid/ciag191"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2026 Clinical Practice Guideline Update by the Infectious Diseases Society of America and the Pediatric Infectious Diseases Society on The Management of Community-acquired Pneumonia in Infants and Children Older than 3 Months of Age: The Choice of Chest Tube Size.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41840880/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41840880/</guid>
+      <pubDate>Tue, 17 Mar 2026 01:53:00 GMT</pubDate>
+      <description>St Peter SD et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Mar 17. &lt;a href="https://doi.org/10.1093/cid/ciag190"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Clinical Practice Guideline by the Infectious Diseases Society of America and the Pediatric Infectious Diseases Society: 2026 Guideline Update on The Management of Community-Acquired Pneumonia in Infants and Children Older than 3 Months of Age.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41839546/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41839546/</guid>
+      <pubDate>Mon, 16 Mar 2026 21:03:00 GMT</pubDate>
+      <description>St Peter SD et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Mar 16. &lt;a href="https://doi.org/10.1093/cid/ciag186"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2026 Clinical Practice Guideline Update by the Infectious Diseases Society of America and the Pediatric Infectious Diseases Society on The Management of Community-Acquired Pneumonia in Infants and Children Older than 3 Months of Age: The Use of Chest Ultrasound in Children with Parapneumonic Effusion.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41839537/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41839537/</guid>
+      <pubDate>Mon, 16 Mar 2026 21:02:00 GMT</pubDate>
+      <description>St Peter SD et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Mar 16. &lt;a href="https://doi.org/10.1093/cid/ciag187"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2026 Clinical Practice Guideline Update by the Infectious Diseases Society of America and the Pediatric Infectious Diseases Society on The Management of Community-Acquired Pneumonia in Infants and Children Older than 3 Months of Age: The Use of Pleural Fluid Drainage versus Observation.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41834682/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41834682/</guid>
+      <pubDate>Mon, 16 Mar 2026 04:33:00 GMT</pubDate>
+      <description>St Peter SD et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Mar 16. &lt;a href="https://doi.org/10.1093/cid/ciag188"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2026 Clinical Practice Guideline Update by the Infectious Diseases Society of America and the Pediatric Infectious Diseases Society on The Management of Community-Acquired Pneumonia in Infants and Children Older than 3 Months of Age: The Use of Pleural fluid drainage compared to Surgical Debridement.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41834669/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41834669/</guid>
+      <pubDate>Mon, 16 Mar 2026 04:33:00 GMT</pubDate>
+      <description>St Peter SD et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Mar 16. &lt;a href="https://doi.org/10.1093/cid/ciag189"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Balance Versus Bias: Correcting Misinformation About the 2025 American Thoracic Society Community-Acquired Pneumonia Guidelines.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41787921/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41787921/</guid>
+      <pubDate>Fri, 06 Mar 2026 03:03:00 GMT</pubDate>
+      <description>Ramirez JA et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Jul 23. &lt;a href="https://doi.org/10.1093/cid/ciag153"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>IDSA 2025 Guidelines on the Use of Vaccines for the Prevention of Seasonal RSV Infections in Immunocompromised Patients.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41766598/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41766598/</guid>
+      <pubDate>Mon, 02 Mar 2026 05:42:00 GMT</pubDate>
+      <description>Tan CS et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1093/cid/ciag117"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>IDSA 2025 Guidelines on the Use of Vaccines for the Prevention of Seasonal COVID-19, Influenza, and RSV Infections in Immunocompromised Patients.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41766454/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41766454/</guid>
+      <pubDate>Mon, 02 Mar 2026 03:53:00 GMT</pubDate>
+      <description>Nellore A et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1093/cid/ciag114"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>IDSA 2025 Guideline on the Use of Vaccines for the Prevention of Seasonal Influenza Infections in Immunocompromised Patients.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41762115/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41762115/</guid>
+      <pubDate>Sat, 28 Feb 2026 09:07:00 GMT</pubDate>
+      <description>Goepfert P et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1093/cid/ciag116"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>IDSA 2025 Guidelines on the Use of Vaccines for the Prevention of Seasonal COVID-19 Infections in Immunocompromised Patients.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41739597/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41739597/</guid>
+      <pubDate>Wed, 25 Feb 2026 12:03:00 GMT</pubDate>
+      <description>Nellore A et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1093/cid/ciag115"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Evidence Review for Centers for Disease Control and Prevention Guidance Development on the Detection of Chlamydia trachomatis and Neisseria gonorrhoeae.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41733542/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41733542/</guid>
+      <pubDate>Tue, 24 Feb 2026 10:34:00 GMT</pubDate>
+      <description>Smith AC et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Feb 24. &lt;a href="https://doi.org/10.1093/cid/ciaf665"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Antibiotic guideline concordance and area deprivation in the US emergency departments, 2015-2024.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41717790/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41717790/</guid>
+      <pubDate>Fri, 20 Feb 2026 05:44:00 GMT</pubDate>
+      <description>Al Mohajer M et al. &lt;i&gt;Infect Control Hosp Epidemiol&lt;/i&gt;, 2026 Feb 20. &lt;a href="https://doi.org/10.1017/ice.2026.10410"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>ESCMID clinical guidelines on the evaluation and management of a reported antibiotic allergy.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41707748/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41707748/</guid>
+      <pubDate>Wed, 18 Feb 2026 19:26:00 GMT</pubDate>
+      <description>Joean O et al. &lt;i&gt;Clin Microbiol Infect&lt;/i&gt;, 2026 May. &lt;a href="https://doi.org/10.1016/j.cmi.2026.02.011"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>New French Guidelines on Subcutaneous Antibiotic Therapy: A Response to Di Bella et al.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41706537/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41706537/</guid>
+      <pubDate>Wed, 18 Feb 2026 12:03:00 GMT</pubDate>
+      <description>Forestier E et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Jul 8. &lt;a href="https://doi.org/10.1093/cid/ciag088"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Overview of 2025 Clinical Practice Guideline Update by the Infectious Diseases Society of America on Group A Streptococcal (GAS) Pharyngitis: Risk Assessment Using Clinical Scoring Systems in Children and Adults.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41692530/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41692530/</guid>
+      <pubDate>Sun, 15 Feb 2026 20:53:00 GMT</pubDate>
+      <description>Barshak MB et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1093/cid/ciag098"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Guiding principles for implementing ESCMID clinical practice guidelines.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41610951/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41610951/</guid>
+      <pubDate>Thu, 29 Jan 2026 19:32:00 GMT</pubDate>
+      <description>Albers B et al. &lt;i&gt;Clin Microbiol Infect&lt;/i&gt;, 2026 Jul. &lt;a href="https://doi.org/10.1016/j.cmi.2026.01.012"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Methodology Misrepresented: Correcting the Record on the American Thoracic Society Community-acquired Pneumonia Guideline Process.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41572910/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41572910/</guid>
+      <pubDate>Fri, 23 Jan 2026 04:22:00 GMT</pubDate>
+      <description>Wilson KC et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 May 20. &lt;a href="https://doi.org/10.1093/cid/ciag040"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>2025 US Public Health Service Guidelines for the Management of Occupational Exposures to Human Immunodeficiency Virus and Recommendations for Post-exposure Prophylaxis in Healthcare Settings.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41569270/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41569270/</guid>
+      <pubDate>Thu, 22 Jan 2026 11:03:00 GMT</pubDate>
+      <description>Kofman AD et al. &lt;i&gt;Infect Control Hosp Epidemiol&lt;/i&gt;, 2025 Sep. &lt;a href="https://doi.org/10.1017/ice.2025.10254"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Clinical Practice Guidelines by Infectious Diseases Society of America 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Introduction and Methods.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41467387/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41467387/</guid>
+      <pubDate>Tue, 30 Dec 2025 05:32:00 GMT</pubDate>
+      <description>Trautner BW et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1093/cid/ciaf459"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Guidance on the Management of Asymptomatic Blood Donors Who Test Positive for Babesia.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41452032/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41452032/</guid>
+      <pubDate>Fri, 26 Dec 2025 07:53:00 GMT</pubDate>
+      <description>Bloch EM et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Jul 23. &lt;a href="https://doi.org/10.1093/cid/ciaf721"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Commentary: navigating practice decisions when guidelines offer "no recommendation".</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41427649/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41427649/</guid>
+      <pubDate>Mon, 22 Dec 2025 08:23:00 GMT</pubDate>
+      <description>Schaffzin JK et al. &lt;i&gt;Infect Control Hosp Epidemiol&lt;/i&gt;, 2026 Feb. &lt;a href="https://doi.org/10.1017/ice.2025.10383"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Duration of Antibiotics for Complicated UTI.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41419448/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41419448/</guid>
+      <pubDate>Fri, 19 Dec 2025 23:02:00 GMT</pubDate>
+      <description>Trautner BW et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1093/cid/ciaf462"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Clinical Practice Guidelines by Infectious Diseases Society of America: 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections-Patient Perspectives.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41419214/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41419214/</guid>
+      <pubDate>Fri, 19 Dec 2025 19:54:00 GMT</pubDate>
+      <description>Trautner BW et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1093/cid/ciaf463"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Clinical Practice Guidelines by Infectious Diseases Society of America: 2025 Guideline on Management and Treatment of Complicated Urinary Tract Infections-Selection of Antibiotic Therapy for Complicated Urinary Tract Infections.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41419213/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41419213/</guid>
+      <pubDate>Fri, 19 Dec 2025 19:54:00 GMT</pubDate>
+      <description>Trautner BW et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1093/cid/ciaf460"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Clinical Practice Guidelines by Infectious Diseases Society of America: 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections - Timing of Intravenous to Oral Antibiotics Transition for Complicated Urinary Tract Infections.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/41414903/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41414903/</guid>
+      <pubDate>Fri, 19 Dec 2025 03:53:00 GMT</pubDate>
+      <description>Trautner BW et al. &lt;i&gt;Clin Infect Dis&lt;/i&gt;, 2026 Aug 24. &lt;a href="https://doi.org/10.1093/cid/ciaf461"&gt;Full article&lt;/a&gt;</description>
+    </item>
+  </channel>
+</rss>
