@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NACI vaccine statements, Canada (unofficial feed)</title>
+    <link>https://www.canada.ca/en/public-health/services/immunization/national-advisory-committee-on-immunization-naci.html</link>
+    <description>Statements from Canada's National Advisory Committee on Immunization, converted to RSS from its publications page. Not affiliated with NACI or the Government of Canada.</description>
+    <atom:link href="https://zaksimuswastaken.github.io/feeds/naci.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Thu, 01 Oct 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Recommendations for routine pediatric hepatitis B vaccination</title>
+      <link>https://www.canada.ca/en/public-health/services/publications/vaccines-immunization/national-advisory-committee-immunization-summary-recommendations-routine-pediatric-hepatitis-b-vaccination.html</link>
+      <guid isPermaLink="true">https://publications.gc.ca/collections/collection_2026/aspc-phac/HP40-411-2026-eng.pdf</guid>
+      <pubDate>Thu, 01 Oct 2026 12:00:00 GMT</pubDate>
+      <description>Published October 2026. &lt;a href="https://www.canada.ca/en/public-health/services/publications/vaccines-immunization/national-advisory-committee-immunization-summary-recommendations-routine-pediatric-hepatitis-b-vaccination.html"&gt;Summary&lt;/a&gt; | &lt;a href="https://publications.gc.ca/collections/collection_2026/aspc-phac/HP40-411-2026-eng.pdf"&gt;Full PDF&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Guidance on the use of COVID-19 vaccines starting fall 2026</title>
+      <link>https://www.canada.ca/en/public-health/services/publications/vaccines-immunization/national-advisory-committee-immunization-summary-guidance-covid-19-vaccines-starting-fall-2026.html</link>
+      <guid isPermaLink="true">https://publications.gc.ca/collections/collection_2026/aspc-phac/HP40-376-2026-eng.pdf</guid>
+      <pubDate>Mon, 01 Jun 2026 12:00:00 GMT</pubDate>
+      <description>Published June 2026. &lt;a href="https://www.canada.ca/en/public-health/services/publications/vaccines-immunization/national-advisory-committee-immunization-summary-guidance-covid-19-vaccines-starting-fall-2026.html"&gt;Summary&lt;/a&gt; | &lt;a href="https://publications.gc.ca/collections/collection_2026/aspc-phac/HP40-376-2026-eng.pdf"&gt;Full PDF&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Rapid response: Update on the use of quadrivalent conjugate meningococcal vaccines in children under 2 years of age</title>
+      <link>https://www.canada.ca/en/public-health/services/publications/vaccines-immunization/national-advisory-committee-immunization-summary-rapid-response-update-use-quadrivalent-conjugate-meningococcal-vaccines-children-under-2-years-age.html</link>
+      <guid isPermaLink="true">https://publications.gc.ca/collections/collection_2026/aspc-phac/HP40-403-2026-eng.pdf</guid>
+      <pubDate>Fri, 01 May 2026 12:00:00 GMT</pubDate>
+      <description>Published May 2026. &lt;a href="https://www.canada.ca/en/public-health/services/publications/vaccines-immunization/national-advisory-committee-immunization-summary-rapid-response-update-use-quadrivalent-conjugate-meningococcal-vaccines-children-under-2-years-age.html"&gt;Summary&lt;/a&gt; | &lt;a href="https://publications.gc.ca/collections/collection_2026/aspc-phac/HP40-403-2026-eng.pdf"&gt;Full PDF&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Statement on seasonal influenza vaccines for 2026–2027</title>
+      <link>https://www.canada.ca/en/public-health/services/publications/vaccines-immunization/national-advisory-committee-immunization-summary-statement-seasonal-influenza-vaccines-2026-2027.html</link>
+      <guid isPermaLink="true">https://publications.gc.ca/collections/collection_2026/aspc-phac/HP37-45-2026-eng.pdf</guid>
+      <pubDate>Fri, 01 May 2026 12:00:00 GMT</pubDate>
+      <description>Published May 2026. &lt;a href="https://www.canada.ca/en/public-health/services/publications/vaccines-immunization/national-advisory-committee-immunization-summary-statement-seasonal-influenza-vaccines-2026-2027.html"&gt;Summary&lt;/a&gt; | &lt;a href="https://publications.gc.ca/collections/collection_2026/aspc-phac/HP37-45-2026-eng.pdf"&gt;Full PDF&lt;/a&gt;</description>
+    </item>
+  </channel>
+</rss>

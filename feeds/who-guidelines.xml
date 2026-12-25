@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>WHO guidelines (unofficial feed)</title>
+    <link>https://www.who.int/publications/who-guidelines</link>
+    <description>New WHO guidelines, vaccine position papers and medicine lists, converted to RSS from WHO's public API. Not affiliated with WHO.</description>
+    <atom:link href="https://zaksimuswastaken.github.io/feeds/who-guidelines.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Fri, 11 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <item>
+      <title>WHO guidelines on the clinical management of sepsis</title>
+      <link>https://www.who.int/publications/i/item/9789240127418</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240127418#2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Sepsis is a life-threatening condition and a major global public health challenge, affecting millions of people every year. The burden is particularly high in low- and middle-income countries, where limited resources and barriers to timely diagnosis and treatment contribute to preventable illness and death. Early recognition and appropriate clinical management are essential to improving survival.
+
+The WHO guidelines on the clinical management of sepsis provide evidence-based recommendations to support health professionals in delivering timely, effective and safe care for adults and children with sepsis and septic shock.</description>
+    </item>
+    <item>
+      <title>WHO consolidated guidelines for the management of common childhood illness: management of type 1 diabetes mellitus in children and adolescents</title>
+      <link>https://www.who.int/publications/i/item/9789240126121</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240126121#2026-11-13</guid>
+      <pubDate>Fri, 13 Nov 2026 03:00:00 GMT</pubDate>
+      <description>This is the first WHO guideline on the diagnosis, management and follow-up care of children and adolescents up to 19 years of age with type 1 diabetes mellitus. Developed to address global inequalities in outcomes and access to care, it focuses on primary and secondary health care, particularly in resource-limited settings.</description>
+    </item>
+    <item>
+      <title>Guidelines on insulin use for type 1 diabetes in adults, including in emergency and humanitarian settings</title>
+      <link>https://www.who.int/publications/i/item/9789240126244</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240126244#2026-11-12</guid>
+      <pubDate>Thu, 12 Nov 2026 07:00:00 GMT</pubDate>
+      <description>This guideline provides evidence-based recommendations on insulin use for adults with type 1 diabetes across diverse health system contexts, including low-resource, emergency and humanitarian settings.</description>
+    </item>
+    <item>
+      <title>WHO consolidated guidelines on tuberculosis: module 3: diagnosis, 2nd ed.</title>
+      <link>https://www.who.int/publications/i/item/9789240125421</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240125421#2026-11-03</guid>
+      <pubDate>Tue, 03 Nov 2026 07:00:00 GMT</pubDate>
+      <description>The WHO consolidated guidelines on tuberculosis. Module 3: Diagnosis. Second edition combines the WHO policy guidance on detection of TB infection, disease and drug resistance into a single reference document. Compared to the previous edition, the updated guidelines present new recommendations on a new near point-of-care diagnostic class that enables diagnosis of TB at peripheral levels of the health system, tongue swabs as new sample types for TB that enable testing of people who are unable to produce sputum, and pooling of sputa as a new diagnostic strategy for diagnosis of TB and rifampicin resistance that improves efficiency while reduces costs for settings with exceptional resource constraints.</description>
+    </item>
+    <item>
+      <title>Establishing and operating cancer registries: Resource-adapted guidelines for the context of WHO South-East Asia Region</title>
+      <link>https://www.who.int/publications/i/item/9789292800321</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789292800321#2026-11-02</guid>
+      <pubDate>Mon, 02 Nov 2026 04:30:00 GMT</pubDate>
+      <description>Across the WHO SE Asia Region, about 15% of the populations is covered by Population-Based Cancer Registries, with marked disparities across the countries. Developed collaboratively by the member institutions of the South-East Asia Cancer Grid (SEACanGrid) in coordination of Centre for Cancer Epidemiology, TMC ACTREC and support from WHO Regional Office for South-East Asia, this publication aims to bridge the gap between international standards and local realities.</description>
+    </item>
+    <item>
+      <title>WHO guidelines on the integrated management of obesity in adolescents</title>
+      <link>https://www.who.int/publications/i/item/9789240123878</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240123878#2026-10-07</guid>
+      <pubDate>Wed, 07 Oct 2026 13:17:43 GMT</pubDate>
+      <description>This WHO guideline provides practice- and science-informed global clinical and public health recommendations for the integrated management of obesity in adolescents aged 10–19 years, responding to the growing global burden of obesity and supporting improved case management and care pathways through a primary health care approach.</description>
+    </item>
+    <item>
+      <title>WHO guidelines on the integrated management of obesity in children</title>
+      <link>https://www.who.int/publications/i/item/9789240123397</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240123397#2026-10-07</guid>
+      <pubDate>Wed, 07 Oct 2026 07:23:07 GMT</pubDate>
+      <description>This WHO guideline provides adoptable and adaptable, practice- and science-informed global clinical and public health recommendations on the integrated management of obesity in children aged 29 days to under 10 years, using a primary health care approach.</description>
+    </item>
+    <item>
+      <title>WHO consolidated guidelines on tuberculosis: module 4: treatment and care, 2nd edition</title>
+      <link>https://www.who.int/publications/i/item/9789240125124</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240125124#2026-09-25</guid>
+      <pubDate>Fri, 25 Sep 2026 11:00:00 GMT</pubDate>
+      <description>This second edition consolidates recommendations on TB management in children and adolescents and incorporates new and updated recommendations for drug-resistant TB treatment, including shorter treatment regimens for pre-extensively drug-resistant TB according to disease severity and a new recommendation on palliative care for people with multidrug- or rifampicin-resistant TB.</description>
+    </item>
+    <item>
+      <title>WHO guidelines on expanding contraceptive options</title>
+      <link>https://www.who.int/publications/i/item/9789240124578</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240124578#2026-09-23</guid>
+      <pubDate>Wed, 23 Sep 2026 09:00:00 GMT</pubDate>
+      <description>The WHO Expanding contraceptive options (ECO) guideline provides evidence-based recommendations on contraceptive methods and practices that are not currently included in the WHO Medical eligibility criteria for contraceptive use (MEC) or that differ from practice guidance in the WHO Selected practice recommendations for contraceptive use (SPR). The guideline addresses five topics: three contraceptive methods not previously included in WHO guidance (ormeloxifene, quinestrol-containing pills and mifepristone for emergency contraception) and two contraceptive practices (continuous or extended use of combined oral contraceptive pills and extended use of the etonogestrel-releasing implant).
+
+Drawing on rigorous systematic reviews and expert assessment of the evidence on effectiveness, safety and acceptability, the guideline presents recommendations for each method and practice. The recommendations can support ministries of health, programme managers and policymakers in determining whether these methods and practices should be incorporated into national contraceptive programmes and clinical guidelines as part of efforts to expand the contraceptive method mix. Methods recommended for inclusion may be considered in future updates of the WHO Medical eligibility criteria for contraceptive use and Selected practice recommendations for contraceptive use guidelines.</description>
+    </item>
+    <item>
+      <title>WHO guidelines for malaria</title>
+      <link>https://www.who.int/publications/i/item/guidelines-for-malaria</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/guidelines-for-malaria#2026-09-10</guid>
+      <pubDate>Thu, 10 Sep 2026 21:00:00 GMT</pubDate>
+      <description>The Guidelines bring together WHO's most up-to-date recommendations for malaria in one easy-to-navigate online platform (MAGICapp) </description>
+    </item>
+    <item>
+      <title>WHO position paper on typhoid vaccines, August 2026</title>
+      <link>https://www.who.int/publications/i/item/who-wer10132-166-180</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/who-wer10132-166-180#2026-08-18</guid>
+      <pubDate>Tue, 18 Aug 2026 11:20:00 GMT</pubDate>
+      <description>This vaccine position paper summarizes essential background information on diseases and vaccines and concludes with the current WHO position on the use of typhoid vaccines worldwide. This document replaces the 2018 WHO position paper on typhoid vaccines and, given the new available evidence, focuses primarily on TCVs.</description>
+    </item>
+    <item>
+      <title>WHO position paper on COVID-19 vaccines - July 2026</title>
+      <link>https://www.who.int/publications/i/item/who-wer10130-138-156</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/who-wer10130-138-156#2026-07-31</guid>
+      <pubDate>Fri, 31 Jul 2026 17:00:00 GMT</pubDate>
+      <description>This WHO Position Paper updates WHO recommendations on the use of COVID-19 vaccines in the context of sustained SARS-CoV-2 circulation, high levels of population immunity, and the availability of variant-adapted vaccines.</description>
+    </item>
+    <item>
+      <title>WHO guidelines on leishmaniases: treatment of visceral leishmaniasis and post-kala-azar dermal leishmaniasis in eastern Africa and South-East Asia</title>
+      <link>https://www.who.int/publications/i/item/9789240123298</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240123298#2026-07-28</guid>
+      <pubDate>Tue, 28 Jul 2026 12:00:00 GMT</pubDate>
+      <description>These guidelines provide updated WHO recommendations on the pharmacological treatment of visceral leishmaniasis and post-kala-azar dermal leishmaniasis in eastern Africa and South-East Asia. They address treatment of visceral leishmaniasis in eastern Africa, relapse in South-East Asia, and post-kala-azar dermal leishmaniasis in both regions, incorporating new evidence from clinical trials and systematic reviews.</description>
+    </item>
+    <item>
+      <title>Consolidated HIV guidelines: service delivery</title>
+      <link>https://www.who.int/publications/i/item/9789240124233</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240124233#2026-07-22</guid>
+      <pubDate>Wed, 22 Jul 2026 12:00:00 GMT</pubDate>
+      <description>These consolidated WHO guidelines provide evidence-based recommendations to strengthen HIV service delivery through people-centred, integrated and equitable approaches that improve access to care, continuity of treatment and progress towards ending AIDS as a public health threat.</description>
+    </item>
+    <item>
+      <title>Risk reduction of cognitive decline and dementia: WHO guidelines, second edition</title>
+      <link>https://www.who.int/publications/i/item/9789240123557</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240123557#2026-07-15</guid>
+      <pubDate>Wed, 15 Jul 2026 13:31:55 GMT</pubDate>
+      <description>This publication provides updated evidence-based recommendations on interventions to reduce the risk of cognitive decline and dementia. The guidelines are designed to help health-care providers, policy-makers and other stakeholders strengthen action on dementia risk reduction as an essential public health strategy, especially given the absence of widely available curative treatment.</description>
+    </item>
+    <item>
+      <title>Guideline on doxycycline post-exposure prophylaxis for sexually transmitted infections among men who have sex with men and transgender women</title>
+      <link>https://www.who.int/publications/i/item/9789240124110</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240124110#2026-07-14</guid>
+      <pubDate>Tue, 14 Jul 2026 09:00:00 GMT</pubDate>
+      <description>This guideline provides evidence-informed recommendations on the use of doxycycline post-exposure prophylaxis (PEP) for the prevention of bacterial sexually transmitted infections (STIs) among men who have sex with men and transgender women, populations disproportionately affected by STIs. </description>
+    </item>
+    <item>
+      <title>Guidelines for drinking-water quality: fourth edition incorporating the first, second and third addenda</title>
+      <link>https://www.who.int/publications/i/item/9789240121225</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240121225#2026-06-17</guid>
+      <pubDate>Wed, 17 Jun 2026 22:00:00 GMT</pubDate>
+      <description>The Guidelines provide a comprehensive framework for protecting public health through the management of drinking-water quality risks, from catchment to consumer. This latest version incorporates updates that reflect new evidence and substantive implementation experience to better support the effective application of the Guidelines in a range of settings.</description>
+    </item>
+    <item>
+      <title>WHO guidelines for the clinical management of filovirus disease</title>
+      <link>https://www.who.int/publications/i/item/B09774</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/B09774#2026-06-11</guid>
+      <pubDate>Thu, 11 Jun 2026 09:18:18 GMT</pubDate>
+      <description>This WHO guideline provides evidence-based recommendations for the clinical management of filovirus disease, including disease caused by Ebola, Sudan, Bundibugyo, Taï Forest and Marburg viruses. The document presents recommendations on systematic clinical and laboratory monitoring, oral and intravenous fluid therapy, management of shock, use of vasopressors, treatment of suspected bacterial co-infection, management of haemorrhagic complications, and post-discharge follow-up of survivors. Emphasizing patient-centred supportive care, the guideline highlights the importance of timely assessment, individualized treatment, and integration with infection prevention and control measures and related WHO guidance to strengthen the quality of care and improve outcomes during filovirus disease outbreaks.</description>
+    </item>
+    <item>
+      <title>Meeting of the Strategic Advisory Group of Experts on Immunization, March 2026: conclusions and recommendations</title>
+      <link>https://www.who.int/publications/i/item/who-wer10118-66-77</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/who-wer10118-66-77#2026-05-29</guid>
+      <pubDate>Fri, 29 May 2026 07:51:17 GMT</pubDate>
+      <description>66th Meeting of the Strategic Advisory Group of Experts on Immunization, March 2026: conclusions and recommendations  </description>
+    </item>
+    <item>
+      <title>Guidelines for the prevention of bloodstream infections and other infections associated with the use of intravascular catheters: part 2: central venous catheters</title>
+      <link>https://www.who.int/publications/i/item/9789240121805</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240121805#2026-05-28</guid>
+      <pubDate>Thu, 28 May 2026 12:48:11 GMT</pubDate>
+      <description>These WHO guidelines provide evidence-based recommendations for the prevention of bloodstream infections (BSIs) and other infections associated with the use of central venous catheters (CVCs) across health care settings. </description>
+    </item>
+    <item>
+      <title>Infection prevention and control guideline for Ebola and Marburg diseases</title>
+      <link>https://www.who.int/publications/i/item/9789240111332</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240111332#2026-05-17</guid>
+      <pubDate>Sun, 17 May 2026 12:00:00 GMT</pubDate>
+      <description>This WHO guideline provides evidence-informed recommendations for infection prevention and control (IPC) during Ebola disease and Marburg disease outbreaks, with an initial focus on health-care settings. It updates and consolidates previous WHO guidance using the GRADE and evidence-to-decision methodology to support policy-makers, health-care administrators, IPC specialists, logisticians, community workers, burial teams, and health and care workers. The guideline aims to reduce transmission risks, protect patients, health and care workers, and visitors, and strengthen preparedness and response across different levels of health-care delivery. The document addresses key IPC measures including screening and triage, patient isolation, personal protective equipment, hand hygiene, glove disinfection, management of occupational exposures, environmental cleaning and disinfection, waste management, and the safe handling of deceased persons. It presents new recommendations and good practice statements while retaining selected recommendations from earlier WHO guidance where appropriate. Recognizing that the available evidence remains limited in several areas, the guideline incorporates expert consensus and implementation considerations and is intended to be updated as new evidence emerges.</description>
+    </item>
+    <item>
+      <title>WHO guideline for screening and treatment of cervical pre-cancer lesions for cervical cancer prevention: use of human papillomavirus (HPV) DNA genotyping</title>
+      <link>https://www.who.int/publications/i/item/9789240121744</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240121744#2026-05-08</guid>
+      <pubDate>Fri, 08 May 2026 05:00:00 GMT</pubDate>
+      <description>This guideline presents evidence-based recommendations from the World Health Organization on the use of human papillomavirus (HPV) DNA genotyping in screening programmes for the prevention of cervical pre-cancer and cancer.</description>
+    </item>
+    <item>
+      <title>WHO consolidated guidelines for the management of common childhood illness: management of sickle-cell disease in children and adolescents</title>
+      <link>https://www.who.int/publications/i/item/9789240122666</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240122666#2026-05-07</guid>
+      <pubDate>Thu, 07 May 2026 22:00:00 GMT</pubDate>
+      <description>Sickle-cell disease is a leading inherited blood disorder and a significant contributor to childhood morbidity and mortality, particularly in low- and middle-income countries where access to early diagnosis and comprehensive care remains limited. This guideline presents evidence-based recommendations developed by the World Health Organization to support the diagnosis, prevention and clinical management of sickle-cell disease in children and adolescents aged 0–19 years. </description>
+    </item>
+    <item>
+      <title>WHO consolidated guidelines for the management of common childhood illness: management of asthma in children and adolescents and bronchiolitis in infants and young children</title>
+      <link>https://www.who.int/publications/i/item/9789240122680</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240122680#2026-05-07</guid>
+      <pubDate>Thu, 07 May 2026 22:00:00 GMT</pubDate>
+      <description>Respiratory illness remains a major contributor to morbidity and mortality among children worldwide, particularly in low- and middle-income settings where access to timely diagnosis and treatment may be limited. This document presents consolidated World Health Organization guidelines addressing the management of asthma in children and adolescents and bronchiolitis in infants and young children, two of the most common causes of paediatric respiratory illness and wheezing presentations .</description>
+    </item>
+    <item>
+      <title>WHO guideline on public health and social measures for mitigating the risk and impact of epidemic and pandemic influenza</title>
+      <link>https://www.who.int/publications/i/item/9789240116658</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240116658#2026-04-23</guid>
+      <pubDate>Thu, 23 Apr 2026 12:00:00 GMT</pubDate>
+      <description>Influenza epidemics and pandemics remain persistent global public health challenges, characterized by rapid transmission, variable severity and significant impacts on health systems and societies. This guideline examines the role of public health and social measures (PHSM) as non-pharmaceutical interventions to mitigate the spread and consequences of influenza in community settings, particularly when vaccines and antivirals are unavailable or limited.
+
+It outlines a set of evidence-based recommendations on the use of PHSM, developed through systematic reviews and the GRADE approach, including both recommendations supporting and discouraging specific measures depending on their effectiveness and context. The document addresses five main domains: personal protection measures, environmental interventions, case-finding and contact management, social measures, and travel-related actions. It also considers implementation factors such as equity, human rights, acceptability, feasibility, resource requirements and socioeconomic effects, and clarifies its scope by excluding pharmaceutical interventions and specific guidance for health-care settings. Intended for national and subnational authorities and stakeholders involved in preparedness and response, it supports context-sensitive decision-making to reduce transmission, delay epidemic peaks and limit overall health and societal impact.</description>
+    </item>
+    <item>
+      <title>WHO guideline on environmentally friendly and less invasive oral health care for preventing and managing dental caries</title>
+      <link>https://www.who.int/publications/i/item/9789240116948</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240116948#2026-03-05</guid>
+      <pubDate>Thu, 05 Mar 2026 15:02:40 GMT</pubDate>
+      <description>This WHO guideline provides evidence‑based recommendations for the safe and effective use of mercury‑free dental materials and minimal interventions to prevent and manage dental caries, in alignment with the Minamata Convention on Mercury and global oral health priorities.</description>
+    </item>
+    <item>
+      <title>Policies and interventions to create healthy school food environments: WHO guideline</title>
+      <link>https://www.who.int/publications/i/item/9789240118324</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240118324#2026-01-27</guid>
+      <pubDate>Tue, 27 Jan 2026 13:18:05 GMT</pubDate>
+      <description> This WHO guideline provides Member States with evidence-based recommendations and implementation considerations on policies to improve school food environments. It covers three areas: direct food provision in schools; nutrition standards or rules for foods and beverages served or sold at school; and nudging interventions that modify the school food environment to promote healthier choices.</description>
+    </item>
+    <item>
+      <title>WHO updated recommendations on HIV clinical management: recommendations for a public health approach</title>
+      <link>https://www.who.int/publications/i/item/9789240119468</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240119468#2025-12-24</guid>
+      <pubDate>Wed, 24 Dec 2025 07:00:00 GMT</pubDate>
+      <description>This document provides an overview of the updated World Health Organization recommendations for HIV clinical management, which focus on optimizing antiretroviral therapy, preventing vertical transmission, and enhancing tuberculosis prevention among individuals with HIV.</description>
+    </item>
+    <item>
+      <title>WHO guidelines on the management of advanced HIV disease</title>
+      <link>https://www.who.int/publications/i/item/9789240118164</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240118164#2025-12-18</guid>
+      <pubDate>Thu, 18 Dec 2025 15:00:00 GMT</pubDate>
+      <description>The 2025 WHO guidelines on the management of advanced HIV disease respond to the need for better approaches to identify advanced HIV disease, improve the poor outcomes of people living with HIV being discharged from hospital and provide updated guidance for treatment for Kaposi’s sarcoma through evidence-informed recommendations. </description>
+    </item>
+    <item>
+      <title>Meeting of the Strategic Advisory Group of Experts on Immunization, September 2025: Conclusions and recommendations</title>
+      <link>https://www.who.int/publications/i/item/who-wer10049-605-626</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/who-wer10049-605-626#2025-12-05</guid>
+      <pubDate>Fri, 05 Dec 2025 13:11:10 GMT</pubDate>
+      <description>The Strategic Advisory Group of Experts on Immunization (SAGE) met on 
+22–25 September 2025. This report summarizes their discussions, conclusions, and 
+recommendations. All SAGE recommendations are made using evidence-based 
+methods.</description>
+    </item>
+    <item>
+      <title>Guideline for the prevention, diagnosis and treatment of infertility</title>
+      <link>https://www.who.int/publications/i/item/9789240115774</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240115774#2025-11-28</guid>
+      <pubDate>Fri, 28 Nov 2025 08:00:00 GMT</pubDate>
+      <description>The objective of this guideline is to provide evidence-based recommendations to prevent, diagnose and treat infertility. It provides a source for countries to adopt, adapt or update their national clinical guidelines for infertility. </description>
+    </item>
+    <item>
+      <title>WHO position paper on varicella vaccines – November 2025</title>
+      <link>https://www.who.int/publications/i/item/who-wer10047-567-590</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/who-wer10047-567-590#2025-11-21</guid>
+      <pubDate>Fri, 21 Nov 2025 19:00:00 GMT</pubDate>
+      <description>The vaccine position papers are drafted by the WHO SAGE secretariat. They summarize essential background information on diseases and vaccines and conclude with the current WHO position on the use of vaccines worldwide. Before finalization, the papers are reviewed by a large group of external subject-matter experts and end-users. The Grading of Recommendations, Assessment, Development and Evaluation (GRADE) and evidence-to-recommendation tables are published alongside the position paper.</description>
+    </item>
+    <item>
+      <title>WHO recommendations on care for women with diabetes during pregnancy</title>
+      <link>https://www.who.int/publications/i/item/9789240117044</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240117044#2025-11-14</guid>
+      <pubDate>Fri, 14 Nov 2025 08:00:00 GMT</pubDate>
+      <description>WHO maternal and perinatal health guidelines are relevant to those providing care and support during pregnancy, labour, childbirth and postnatal periods, in any health-care setting.</description>
+    </item>
+    <item>
+      <title>Selected practice recommendations for contraceptive use, 4th ed.</title>
+      <link>https://www.who.int/publications/i/item/9789240115606</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240115606#2025-11-03</guid>
+      <pubDate>Mon, 03 Nov 2025 16:00:00 GMT</pubDate>
+      <description>Selected practice recommendations for contraceptive use (SPR) presents current World Health Organization (WHO) recommendations on how to use contraceptive methods safely and effectively once they are deemed to be medically appropriate.</description>
+    </item>
+    <item>
+      <title>WHO guideline on fortification of edible oils and fats with vitamins A and D for public health</title>
+      <link>https://www.who.int/publications/i/item/9789240115101</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240115101#2025-10-24</guid>
+      <pubDate>Fri, 24 Oct 2025 08:19:17 GMT</pubDate>
+      <description>This guideline provides clear, evidence-informed global recommendations on the fortification of edible oils and fats with vitamins A and D as a strategy to improve the intake of these vitamins and the nutritional and health status of populations. </description>
+    </item>
+    <item>
+      <title>Guidelines on hand hygiene in community settings</title>
+      <link>https://www.who.int/publications/i/item/9789240116559</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240116559#2025-10-15</guid>
+      <pubDate>Wed, 15 Oct 2025 08:00:00 GMT</pubDate>
+      <description>These Guidelines are concerned with the practice of hand hygiene to protect community health outcomes, in particular, the reduction of diarrhoeal diseases and acute respiratory infections.</description>
+    </item>
+    <item>
+      <title>WHO consolidated guidelines on tuberculosis: module 6: tuberculosis and comorbidities, 2nd ed.</title>
+      <link>https://www.who.int/publications/i/item/9789240111967</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240111967#2025-10-07</guid>
+      <pubDate>Tue, 07 Oct 2025 06:11:00 GMT</pubDate>
+      <description>The guidelines are a living document and will include dedicated sections for each key TB comorbidity or health-related risk factor. The first edition focused on HIV-associated TB, updating the WHO policy on collaborative TB/HIV activities. </description>
+    </item>
+    <item>
+      <title>Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage</title>
+      <link>https://www.who.int/publications/i/item/9789240115637</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240115637#2025-10-05</guid>
+      <pubDate>Sun, 05 Oct 2025 11:00:00 GMT</pubDate>
+      <description>These consolidated guidelines focus on the care of women during pregnancy, childbirth and the immediate postpartum period in any health care setting. </description>
+    </item>
+    <item>
+      <title>Therapeutics and COVID-19: living guideline, August 2025</title>
+      <link>https://www.who.int/publications/i/item/B09540</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/B09540#2025-09-29</guid>
+      <pubDate>Mon, 29 Sep 2025 12:00:00 GMT</pubDate>
+      <description>The WHO Therapeutics and COVID-19: living guideline contains recommendations for the use of therapeutics in the treatment of COVID-19. </description>
+    </item>
+    <item>
+      <title>WHO position paper: Pneumococcal conjugate vaccines in infants and children aged &lt;5 years – September 2025</title>
+      <link>https://www.who.int/publications/i/item/who-wer10039-411-437</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/who-wer10039-411-437#2025-09-26</guid>
+      <pubDate>Fri, 26 Sep 2025 18:00:00 GMT</pubDate>
+      <description>The position papers are intended for use by national public health officials and managers of immunization programmes. They may also be of interest to international funding agencies, vaccine advisory groups, vaccine manufacturers, health professionals, researchers, the scientific media and the public.</description>
+    </item>
+    <item>
+      <title>WHO recommendation on antibiotic prophylaxis during labour for vaginal birth</title>
+      <link>https://www.who.int/publications/i/item/9789240115750</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240115750#2025-09-24</guid>
+      <pubDate>Wed, 24 Sep 2025 11:00:00 GMT</pubDate>
+      <description>The primary audience for this guideline is health professionals who are responsible for developing national and local health protocols and policies, as well as managers of maternal and child health programmes and policy-makers in all settings. The guideline will also be useful to those directly providing care to pregnant women, including obstetricians, midwives, nurses and general practitioners. The information in this guideline will be useful for developing job aids and tools for both pre- and in-service training of health workers to enhance their delivery of care to prevent and treat maternal peripartum infections.</description>
+    </item>
+    <item>
+      <title>The selection and use of essential medicines, 2025: WHO AWaRe (Access, Watch, Reserve) classification of antibiotics for evaluation and monitoring of use</title>
+      <link>https://www.who.int/publications/i/item/B09489</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/B09489#2025-09-05</guid>
+      <pubDate>Fri, 05 Sep 2025 12:27:35 GMT</pubDate>
+      <description>The AWaRe classification is intended as a tool for monitoring antibiotic use, defining targets and monitoring the impact of stewardship policies and interventions that aim to optimize antibiotic use and curb antibiotic resistance.</description>
+    </item>
+    <item>
+      <title>The selection and use of essential medicines, 2025: WHO Model List of Essential Medicines for Children, 10th list</title>
+      <link>https://www.who.int/publications/i/item/B09475</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/B09475#2025-09-05</guid>
+      <pubDate>Fri, 05 Sep 2025 12:26:14 GMT</pubDate>
+      <description>Essential medicines are those that satisfy the priority health care needs of a population. They are selected with due regard to disease prevalence and public health relevance, evidence of efficacy and safety and comparative cost-effectiveness. They are intended to be available in functioning health systems at all times, in appropriate dosage forms, of assured quality, and at prices individuals and health systems can afford.</description>
+    </item>
+    <item>
+      <title>The selection and use of essential medicines, 2025: WHO Model List of Essential Medicines, 24th list</title>
+      <link>https://www.who.int/publications/i/item/B09474</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/B09474#2025-09-05</guid>
+      <pubDate>Fri, 05 Sep 2025 12:24:13 GMT</pubDate>
+      <description>Essential medicines are those that satisfy the priority health care needs of a population. They are selected with due regard to disease prevalence and public health relevance, evidence of efficacy and safety and comparative cost-effectiveness. They are intended to be available in functioning health systems at all times, in appropriate dosage forms, of assured quality, and at prices individuals and health systems can afford.</description>
+    </item>
+    <item>
+      <title>WHO guideline on HIV service delivery</title>
+      <link>https://www.who.int/publications/i/item/9789240113879</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240113879#2025-09-01</guid>
+      <pubDate>Mon, 01 Sep 2025 21:00:00 GMT</pubDate>
+      <description>This WHO guideline recommends integrating services for hypertension, diabetes, and mental health (including depression, anxiety, and substance use) into HIV service delivery. It also provides updated recommendations on adherence support interventions shown to improve viral suppression and other health outcomes. </description>
+    </item>
+    <item>
+      <title>Abortion care guideline, 2nd ed</title>
+      <link>https://www.who.int/publications/i/item/9789240104204</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240104204#2025-08-24</guid>
+      <pubDate>Sun, 24 Aug 2025 22:01:00 GMT</pubDate>
+      <description>In this guideline, recommendations are presented across three domains that are essential to the provision of abortion care: Law and policy, Clinical services and Service delivery.</description>
+    </item>
+    <item>
+      <title>WHO guideline on balanced national controlled medicines policies to ensure medical access and safety</title>
+      <link>https://www.who.int/publications/i/item/9789240112100</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240112100#2025-07-23</guid>
+      <pubDate>Wed, 23 Jul 2025 09:05:05 GMT</pubDate>
+      <description>Access to medicines is essential for attainment of universal health coverage, which is central to achievement of the health-related Sustainable Development Goals. </description>
+    </item>
+    <item>
+      <title>Clinical management of COVID-19: living guideline, June 2025</title>
+      <link>https://www.who.int/publications/i/item/B09467</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/B09467#2025-07-15</guid>
+      <pubDate>Tue, 15 Jul 2025 12:00:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>Recommendations on the delivery of health services for the prevention and care of sexually transmitted infections</title>
+      <link>https://www.who.int/publications/i/item/9789240113114</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240113114#2025-07-14</guid>
+      <pubDate>Mon, 14 Jul 2025 11:00:00 GMT</pubDate>
+      <description>These guidelines promote the delivery of people-centred health services for STIs by providing evidence-based recommendations related to decentralization, integration, task sharing and digital health.</description>
+    </item>
+    <item>
+      <title>Guidelines on lenacapavir for HIV prevention and testing strategies for long-acting injectable pre-exposure prophylaxis</title>
+      <link>https://www.who.int/publications/i/item/9789240111608</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240111608#2025-07-14</guid>
+      <pubDate>Mon, 14 Jul 2025 02:00:00 GMT</pubDate>
+      <description>In this guideline, WHO recommends an offering long-acting injectable lenacapavir (LEN) as an additional HIV prevention choice, as part of combination HIV prevention approaches, as well as using HIV rapid diagnostic tests (RDTs) for individuals initiating or continuing long-acting injectable PrEP, such as LEN and long acting injectable cabotegravir (CAB-LA). </description>
+    </item>
+    <item>
+      <title>Guidelines for the management of asymptomatic sexually transmitted infections</title>
+      <link>https://www.who.int/publications/i/item/9789240104907</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240104907#2025-07-09</guid>
+      <pubDate>Wed, 09 Jul 2025 06:00:00 GMT</pubDate>
+      <description>WHO’s new guidelines focus on managing asymptomatic sexually transmitted infections (STIs) with evidence-based recommendations for screening N. gonorrhoeae and C. trachomatis, complementing existing guidelines for syphilis, STI partner services, and symptomatic infections. </description>
+    </item>
+    <item>
+      <title>WHO position paper on herpes zoster vaccines</title>
+      <link>https://www.who.int/publications/i/item/WER10027-28-265-284</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/WER10027-28-265-284#2025-07-04</guid>
+      <pubDate>Fri, 04 Jul 2025 18:00:00 GMT</pubDate>
+      <description>This position paper focuses on HZ vaccination, supersedes the 2014 vaccine position paper on varicella and HZ vaccines</description>
+    </item>
+    <item>
+      <title>WHO guidelines for clinical management of arboviral diseases: dengue, chikungunya, Zika and yellow fever</title>
+      <link>https://www.who.int/publications/i/item/9789240111110</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240111110#2025-07-04</guid>
+      <pubDate>Fri, 04 Jul 2025 13:00:00 GMT</pubDate>
+      <description>The new WHO guidelines provide clinical management recommendations for four of the most widespread arboviruses affecting humans: dengue, chikungunya, Zika, and yellow fever.</description>
+    </item>
+    <item>
+      <title>WHO recommendations on the management of sickle-cell disease during pregnancy, childbirth and the interpregnancy period</title>
+      <link>https://www.who.int/publications/i/item/9789240109124</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240109124#2025-06-19</guid>
+      <pubDate>Thu, 19 Jun 2025 11:00:00 GMT</pubDate>
+      <description>Sickle-cell disease (SCD) is a group of autosomal recessive haemoglobin disorders that results from a gene mutation in the β-subunit of haemoglobin. It is a common inherited condition worldwide, affecting 7.74 million people. </description>
+    </item>
+    <item>
+      <title>WHO guidelines for the treatment of patients with cystic echinococcosis</title>
+      <link>https://www.who.int/publications/i/item/9789240110472</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240110472#2025-06-16</guid>
+      <pubDate>Mon, 16 Jun 2025 13:09:40 GMT</pubDate>
+      <description>The purpose of these guidelines is to provide guidance on the choice of treatment so that patients (adults and children) with CE cysts can be offered and receive appropriate and equitable treatment. The aim is to ensure that patients receive the most appropriate and affordable management in the context of infrastructure and expertise sufficient to ensure its safety, and without unnecessary invasive procedures or treatment, to avoid iatrogenic complications by using invasive interventions.</description>
+    </item>
+    <item>
+      <title>Meeting of the Strategic Advisory Group of Experts on Immunization, March 2025: Conclusions and recommendations</title>
+      <link>https://www.who.int/publications/i/item/who-wer10023-219-238</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/who-wer10023-219-238#2025-06-06</guid>
+      <pubDate>Fri, 06 Jun 2025 18:00:00 GMT</pubDate>
+      <description>The Strategic Advisory Group of Experts on Immunization (SAGE) met on 10–13  March 2025. This report summarizes their discussions, conclusions, and recommendations. All SAGE recommendations are made using evidence-based methods, the details of which are included in the background materials of the meeting.</description>
+    </item>
+    <item>
+      <title>Clinical management and infection prevention and control for mpox: living guideline, May 2025</title>
+      <link>https://www.who.int/publications/i/item/B09434</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/B09434#2025-06-02</guid>
+      <pubDate>Mon, 02 Jun 2025 12:00:00 GMT</pubDate>
+      <description>This document is for public health specialists, health emergency responders,
+clinicians, health facility managers, health and care workers and IPC practitioners including but not limited to those working in primary care clinics, sexual health clinics, emergency departments, dental practices, infectious diseases clinics, genitourinary clinics, maternity services, paediatrics, obstetrics and gynaecology and acute care facilities that provide care for patients with suspected or confirmed mpox.
+
+This living guideline from WHO incorporates new evidence to dynamically update recommendations for clinical management and IPC for mpox infection. The
+GDG typically evaluates an intervention when WHO judges sufficient evidence is available to make a recommendation. While the GDG takes an individual patient perspective in making recommendations, it also considers resource implications, acceptability, feasibility, equity and human rights. Some IPC interventions are listed as good practice statements and have been formulated according to the principles outlined in the GRADE (Grading of Recommendations Assessment, Development and Evaluation) framework and further described in the Methods section of the document. This updated version of the guideline was developed according to standards and methods for trustworthy guidelines. </description>
+    </item>
+    <item>
+      <title>WHO position paper on immunization to protect infants against respiratory syncytial virus disease, May 2025</title>
+      <link>https://www.who.int/publications/i/item/who-wer-10022-193-218</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/who-wer-10022-193-218#2025-05-30</guid>
+      <pubDate>Fri, 30 May 2025 18:00:00 GMT</pubDate>
+      <description>Recommendations on the use of maternal respiratory syncytial virus (RSV) vaccines and long-acting RSV monoclonal antibodies (mAbs) to prevent severe RSV disease in infants were issued by the WHO Strategic Advisory Group of Experts (SAGE) on Immunization in September 2024 and endorsed by WHO thereafter.</description>
+    </item>
+    <item>
+      <title>Guidelines for the treatment of tungiasis</title>
+      <link>https://www.who.int/publications/i/item/9789275130018</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789275130018#2025-05-20</guid>
+      <pubDate>Tue, 20 May 2025 22:00:00 GMT</pubDate>
+      <description>Tungiasis, a neglected tropical disease caused by the sand flea Tunga penetrans, continues to affect millions of people in vulnerable communities across South America, the Caribbean, and sub-Saharan Africa. This condition causes severe pain, inflammation, disability, and social stigma, particularly among children, and can lead to long-term cognitive impairment. Despite its widespread impact, tungiasis remains largely neglected in global public health agendas.</description>
+    </item>
+    <item>
+      <title>WHO guideline on balanced national controlled medicines policies to ensure medical access and safety: rapid communication</title>
+      <link>https://www.who.int/publications/i/item/B09419</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/B09419#2025-05-14</guid>
+      <pubDate>Wed, 14 May 2025 22:00:00 GMT</pubDate>
+      <description>WHO recommends that essential medicines, including those that are controlled, be available to all patients at all times at a price that the individual and the community can afford. In line with their obligations under the United Nation’s drug treaties, governments and health systems must ensure that people who need controlled medicines for medical and scientific purposes can access them and also ensure that these medicines are used safely and appropriately. Policies should seek to maximize 
+access to essential and beneficial controlled medicines for all people who need them, while effectively restricting non-medical use, which poses serious risks to safety and has harmful consequences for individuals and societies. This guideline provides evidence-informed recommendations on pharmaceuticals with an identified or emergent clinical application the active principles of which are listed in international drug control conventions and the manufacture, possession and use of which are
+regulated by national law.</description>
+    </item>
+    <item>
+      <title>WHO guideline on the prevention of female genital mutilation and clinical management of complications</title>
+      <link>https://www.who.int/publications/i/item/9789240107281</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240107281#2025-04-28</guid>
+      <pubDate>Mon, 28 Apr 2025 08:01:32 GMT</pubDate>
+      <description>The current revised guideline has an expanded scope, providing up-to-date, evidenceinformed recommendations for the health sector on FGM prevention as well as clinical management of complications.</description>
+    </item>
+    <item>
+      <title>WHO guideline on preventing early pregnancy and poor reproductive outcomes among adolescents in low- and middle-income countries</title>
+      <link>https://www.who.int/publications/i/item/B09322</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/B09322#2025-04-22</guid>
+      <pubDate>Tue, 22 Apr 2025 22:02:00 GMT</pubDate>
+      <description></description>
+    </item>
+    <item>
+      <title>WHO guideline on preventing early pregnancy and poor reproductive outcomes among adolescents in low- and middle-income countries</title>
+      <link>https://www.who.int/publications/i/item/9789240104105</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240104105#2025-04-22</guid>
+      <pubDate>Tue, 22 Apr 2025 22:02:00 GMT</pubDate>
+      <description>This guideline updates and replaces the recommendations in the following previous WHO guideline: WHO guidelines on preventing early pregnancy and poor reproductive outcomes among adolescents in developing countries. Geneva: World Health Organization; 2011</description>
+    </item>
+    <item>
+      <title>WHO consolidated guidelines on tuberculosis: module 3: diagnosis</title>
+      <link>https://www.who.int/publications/i/item/9789240107984</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240107984#2025-04-16</guid>
+      <pubDate>Wed, 16 Apr 2025 06:00:00 GMT</pubDate>
+      <description>The “WHO consolidated guidelines on tuberculosis. Module 3: diagnosis” combines the WHO policy guidance on detection of TB infection, disease and drug resistance into a single reference document. Compared to the previous edition, the updated guidelines present new recommendations on concurrent testing of respiratory and non-respiratory samples among people of all ages living with HIV and children without HIV or with unknown HIV status; establish two new classes of TB diagnostic technologies for the initial detection of TB and resistance to rifampicin, and; outline current WHO TB diagnostic class determination and product assessment definitions and pathways</description>
+    </item>
+    <item>
+      <title>WHO consolidated guidelines on tuberculosis: module 4: treatment and care</title>
+      <link>https://www.who.int/publications/i/item/9789240107243</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240107243#2025-04-15</guid>
+      <pubDate>Tue, 15 Apr 2025 06:00:00 GMT</pubDate>
+      <description>The World Health Organization’s Global Programme on Tuberculosis &amp; Lung Health (WHO/GTB) has integrated all existing recommendations into a single, unified set of consolidated tuberculosis (TB) guidelines. These guidelines are organized into modules, each tailored to specific programmatic areas. </description>
+    </item>
+    <item>
+      <title>WHO guidelines on meningitis diagnosis, treatment and care</title>
+      <link>https://www.who.int/publications/i/item/9789240108042</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240108042#2025-04-10</guid>
+      <pubDate>Thu, 10 Apr 2025 08:00:00 GMT</pubDate>
+      <description>In line with the Defeating meningitis by 2030: a global road map, the WHO guidelines on meningitis diagnosis, treatment and care provide evidence-based recommendations for the clinical management of children and adults with community-acquired meningitis, including acute and long-term care.</description>
+    </item>
+    <item>
+      <title>WHO recommendations on maternal health: guidelines approved by the WHO Guidelines Review Committee, 2nd ed</title>
+      <link>https://www.who.int/publications/i/item/9789240080591</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240080591#2025-03-21</guid>
+      <pubDate>Fri, 21 Mar 2025 18:00:00 GMT</pubDate>
+      <description>This document provides a summary of all WHO recommendations on maternal health based on guidelines approved by the WHO Guidelines Review Committee.  The summary includes promotion, prevention and prevention of maternal complications during pregnancy, childbirth and postnatal periods as well as management of maternal complications.  Each summary includes the recommendations as well as what is not recommended.  The summary is a useful resource for policy makers and programme managers.</description>
+    </item>
+    <item>
+      <title>Fasciola: background document for the WHO guidelines for drinking-water quality and the WHO guidelines on sanitation and health</title>
+      <link>https://www.who.int/publications/i/item/B09245</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/B09245#2025-03-01</guid>
+      <pubDate>Sat, 01 Mar 2025 23:00:00 GMT</pubDate>
+      <description>Fasciola are vector-borne zoonotic organisms with complex life cycles involving several stages of development, including metacercariae, flukes, eggs, miracidia and cercariae and two-hosts (snails and humans).</description>
+    </item>
+    <item>
+      <title>Dracunculus: background document for the WHO guidelines for drinking-water quality</title>
+      <link>https://www.who.int/publications/i/item/B09270</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/B09270#2025-03-01</guid>
+      <pubDate>Sat, 01 Mar 2025 23:00:00 GMT</pubDate>
+      <description>Dracunculus medinensis, also called guinea-worm, is a nematode (round worm) that infects people, dogs and possibly other mammalian hosts (Hopkins &amp; Ruiz-Tiben, 2011; Biswas et al., 2013; WHO, 2022a) The worm has a complex life cycle involving human (or dog) hosts, copepods (e.g. water fleas, usually cyclops) (WHO, 2022a) and fish and frogs (CDC, 2023). Fertilized female worms measure 60 cm to 100 cm long (WHO, 2022a).
+</description>
+    </item>
+    <item>
+      <title>Use of lower-sodium salt substitutes: WHO guideline ﻿</title>
+      <link>https://www.who.int/publications/i/item/9789240105591</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240105591#2025-01-27</guid>
+      <pubDate>Mon, 27 Jan 2025 10:42:15 GMT</pubDate>
+      <description>This guideline provides evidence-informed guidance on the use of lower-sodium salt substitutes (LSSS).</description>
+    </item>
+  </channel>
+</rss>
