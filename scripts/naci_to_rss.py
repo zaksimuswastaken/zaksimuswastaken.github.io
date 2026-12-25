@@ -3,7 +3,8 @@
 
 NACI's page lists "Publications from past 6 months" as nested bullets: a month,
 then a PDF, then its web summary. It offers email updates but no feed. The page
-gives months only, so items are dated to the 1st of the month.
+gives months only, so new items get the day they first appear here, and the
+ones listed when the feed began are dated to the 1st of the month.
 If the fetch fails or that section is missing, this exits with an error. If the
 section is there but empty (a quiet half-year), it says so and exits cleanly.
 Either way the existing feed is left untouched.
@@ -11,10 +12,11 @@ Either way the existing feed is left untouched.
 Usage: naci_to_rss.py OUTPUT.xml [--input saved.html]
 """
 import re, sys, urllib.request
-from datetime import datetime, timezone
-from email.utils import format_datetime
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime, parsedate_to_datetime
 from html.parser import HTMLParser
 from urllib.parse import urljoin
+from xml.etree import ElementTree
 from xml.sax.saxutils import escape
 
 PAGE = ("https://www.canada.ca/en/public-health/services/immunization/"
@@ -24,6 +26,29 @@ SECTION = "publications from past 6 months"
 MONTHS = ("January February March April May June July August September "
           "October November December").split()
 MONTH = re.compile(rf"^({'|'.join(MONTHS)}) (\d{{4}})$")
+
+
+def settle(when, link, old):
+    """Date for an item whose source gives only a month.
+
+    Keep the date an earlier run gave it. If it is new since the last run, use
+    today, so readers and digests that go by date don't miss it. Otherwise (the
+    first run, or an old item) use the 1st of the month.
+    """
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+    if link in old:
+        return old[link]
+    return now if old and now - when < timedelta(days=62) else when
+
+
+def old_dates(path):
+    """Dates in the feed as it stands, by item id."""
+    try:
+        items = ElementTree.parse(path).iter("item")
+    except (OSError, ElementTree.ParseError):
+        return {}
+    return {i.findtext("guid"): parsedate_to_datetime(i.findtext("pubDate"))
+            for i in items}
 
 
 def squash(s):
@@ -91,7 +116,9 @@ def main(argv):
     if not page.items:
         print("nothing published in the past 6 months; feed unchanged")
         return
-    items = sorted(page.items, key=lambda i: i[0], reverse=True)
+    old = old_dates(out)
+    items = [[settle(i[0], i[3], old), *i[1:]] for i in page.items]
+    items.sort(key=lambda i: i[0], reverse=True)
 
     parts = []
     for when, month, title, link, summary in items:

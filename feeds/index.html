@@ -57,8 +57,19 @@
 				<br>feed: <a href="./fda-drug-safety.xml">fda-drug-safety.xml</a> | source: <a href="https://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications">fda.gov</a> | checked every 6 hours | added 2026-12</li>
 			<li><b>WHO guidelines</b>: new guidelines from the world health organization, plus its vaccine position papers and its essential medicine, antibiotic and priority pathogen lists. WHO's own guidelines page leaves many out, so this reads its public publications data instead.
 				<br>feed: <a href="./who-guidelines.xml">who-guidelines.xml</a> | source: <a href="https://www.who.int/publications/who-guidelines">who.int</a> | checked every 6 hours | added 2026-12</li>
-			<li><b>NACI vaccine statements</b>: recommendations from canada's national advisory committee on immunization. NACI offers email updates only, so this turns its list of recent publications into a feed. it gives months, not days, so items are dated to the 1st.
+			<li><b>NACI vaccine statements</b>: recommendations from canada's national advisory committee on immunization. NACI offers email updates only, so this turns its list of recent publications into a feed. it gives months, not days, so items are dated by when they first showed up here.
 				<br>feed: <a href="./naci.xml">naci.xml</a> | source: <a href="https://www.canada.ca/en/public-health/services/immunization/national-advisory-committee-on-immunization-naci.html">canada.ca</a> | checked every 6 hours | added 2026-12</li>
+			<li><b>ISMP Canada safety bulletins</b>: medication errors that happened in canada, how they happened, and how to prevent them. their built-in feed is empty, so this reads the site's own data. english only.
+				<br>feed: <a href="./ismp-canada.xml">ismp-canada.xml</a> | source: <a href="https://ismpcanada.ca/safety-bulletins/">ismpcanada.ca</a> | checked every 6 hours | added 2026-12</li>
+			<li><b>clinical guidelines from PubMed</b>: new guidelines from the journals where medical societies publish them, split into five feeds. PubMed can make feeds itself, but it blocks some readers, so these run the same kind of search through its public data service. some commentary about guidelines gets through too.
+				<br>feeds: <a href="./guidelines-infectious-disease.xml">infectious disease</a> | <a href="./guidelines-canadian.xml">canadian</a> | <a href="./guidelines-us-societies.xml">major US societies</a> | <a href="./guidelines-other-specialties.xml">other specialties</a> | <a href="./guidelines-european.xml">european societies</a>
+				<br>source: <a href="https://pubmed.ncbi.nlm.nih.gov/">pubmed</a> | checked every 6 hours | added 2026-12</li>
+			<li><b>Campbell systematic reviews</b>: reviews of the evidence on social policy: crime, education, welfare. also through PubMed, with protocols left out.
+				<br>feed: <a href="./campbell-reviews.xml">campbell-reviews.xml</a> | source: <a href="https://pubmed.ncbi.nlm.nih.gov/">pubmed</a> | checked every 6 hours | added 2026-12</li>
+			<li><b>UCalgary school of public policy</b>: policy papers, mostly on alberta and canada. the site lists them by date but has no feed.
+				<br>feed: <a href="./ucalgary-spp.xml">ucalgary-spp.xml</a> | source: <a href="https://spp.ucalgary.ca/publications">spp.ucalgary.ca</a> | checked every 6 hours | added 2026-12</li>
+			<li><b>Auditor General of Canada</b>: audits of federal programs, and of the territories. the site gives months, not days, so items are dated by when they first showed up here.
+				<br>feed: <a href="./auditor-general-canada.xml">auditor-general-canada.xml</a> | source: <a href="https://www.canada.ca/en/auditor-general/our-work/audit-reports.html">canada.ca</a> | checked every 6 hours | added 2026-12</li>
 		</ul>
 
 	<h2>how it works</h2>

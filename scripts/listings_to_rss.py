@@ -4,7 +4,8 @@
 ISMP Canada          its WordPress API gives titles and dates (English only)
 UCalgary SPP         its list links start with a date, e.g. "2026-12-17 Title"
 Auditor General      its report links contain year and month, e.g. "-202612-";
-                     items are dated to the 1st of that month
+                     new items get the day they first appear here, and the
+                     backlog is dated to the 1st of the month
 
 If a source fails or yields nothing, its feed is left untouched and the others
 still run; the script then exits with an error.
@@ -12,13 +13,15 @@ still run; the script then exits with an error.
 Usage: listings_to_rss.py OUTPUT_DIR
 """
 import html, json, os, re, sys, urllib.request
-from datetime import datetime, timezone
-from email.utils import format_datetime
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime, parsedate_to_datetime
 from html.parser import HTMLParser
 from urllib.parse import urljoin
+from xml.etree import ElementTree
 from xml.sax.saxutils import escape
 
 SITE = "https://zaksimuswastaken.github.io/feeds/"
+ITEMS = 40       # most items to keep in a feed
 
 
 def fetch(url):
@@ -52,6 +55,29 @@ class Links(HTMLParser):
 
 def day(y, m, d=1):
     return datetime(int(y), int(m), int(d), 12, tzinfo=timezone.utc)
+
+
+def settle(when, link, old):
+    """Date for an item whose source gives only a month.
+
+    Keep the date an earlier run gave it. If it is new since the last run, use
+    today, so readers and digests that go by date don't miss it. Otherwise (the
+    first run, or an old item) use the 1st of the month.
+    """
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+    if link in old:
+        return old[link]
+    return now if old and now - when < timedelta(days=62) else when
+
+
+def old_dates(path):
+    """Dates in the feed as it stands, by item id."""
+    try:
+        items = ElementTree.parse(path).iter("item")
+    except (OSError, ElementTree.ParseError):
+        return {}
+    return {i.findtext("guid"): parsedate_to_datetime(i.findtext("pubDate"))
+            for i in items}
 
 
 def ismp(url):
@@ -92,11 +118,11 @@ SOURCES = {     # file name: (reader, address to read, public page, title, about
         "https://www.canada.ca/en/auditor-general/our-work/audit-reports.html",
         "https://www.canada.ca/en/auditor-general/our-work/audit-reports.html",
         "Auditor General of Canada reports (unofficial feed)",
-        "Reports from the Auditor General of Canada, dated to the 1st of the month."),
+        "Reports from the Auditor General of Canada, dated by when they first appeared here (older ones to the 1st of the month)."),
 }
 
 
-def build(name, reader, url, page, title, about):
+def build(path, name, reader, url, page, title, about):
     seen, items = set(), []
     for item in reader(url):
         if item[2] not in seen:
@@ -104,7 +130,11 @@ def build(name, reader, url, page, title, about):
             items.append(item)
     if not items:
         raise ValueError("no items found")
+    if reader is auditor:
+        old = old_dates(path)
+        items = [(settle(w, link, old), t, link) for w, t, link in items]
     items.sort(key=lambda i: i[0], reverse=True)
+    del items[ITEMS:]
     parts = [
         "    <item>\n"
         f"      <title>{escape(' '.join(t.split()))}</title>\n"
@@ -131,13 +161,14 @@ def build(name, reader, url, page, title, about):
 def main(argv):
     failed = []
     for name, source in SOURCES.items():
+        path = os.path.join(argv[1], name + ".xml")
         try:
-            n, xml = build(name, *source)
+            n, xml = build(path, name, *source)
         except Exception as e:      # one bad source shouldn't stop the rest
             print(f"{name}: {type(e).__name__}: {e}; feed unchanged", file=sys.stderr)
             failed.append(name)
             continue
-        with open(os.path.join(argv[1], name + ".xml"), "w", encoding="utf-8") as f:
+        with open(path, "w", encoding="utf-8") as f:
             f.write(xml)
         print(f"wrote {n} items to {name}.xml")
     if failed:
