@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ISMP Canada Safety Bulletins (unofficial feed)</title>
+    <link>https://ismpcanada.ca/safety-bulletins/</link>
+    <description>Medication-error bulletins from ISMP Canada. Converted to RSS from its website; not affiliated.</description>
+    <atom:link href="https://zaksimuswastaken.github.io/feeds/ismp-canada.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Wed, 16 Dec 2026 13:41:14 GMT</lastBuildDate>
+    <item>
+      <title>Significant Patient Harm from Incidents Involving Non-Interchangeable Medications</title>
+      <link>https://ismpcanada.ca/bulletin/non-interchangeable-medications/</link>
+      <guid isPermaLink="true">https://ismpcanada.ca/bulletin/non-interchangeable-medications/</guid>
+      <pubDate>Wed, 16 Dec 2026 13:41:14 GMT</pubDate>
+    </item>
+    <item>
+      <title>Analysis of Medication Incident Data across Care Settings Informs Quality Improvement in Cancer Care</title>
+      <link>https://ismpcanada.ca/bulletin/qi-cancer-care/</link>
+      <guid isPermaLink="true">https://ismpcanada.ca/bulletin/qi-cancer-care/</guid>
+      <pubDate>Wed, 25 Nov 2026 14:11:08 GMT</pubDate>
+    </item>
+    <item>
+      <title>Preventing and Managing Hyperkalemia: A Multi-Incident Analysis</title>
+      <link>https://ismpcanada.ca/bulletin/hyperkalemia/</link>
+      <guid isPermaLink="true">https://ismpcanada.ca/bulletin/hyperkalemia/</guid>
+      <pubDate>Thu, 12 Nov 2026 13:53:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>Advancing Appropriate Use of Antipsychotic Medications in Long-Term Care: Collaborative Action Needed across the Health Care System</title>
+      <link>https://ismpcanada.ca/bulletin/antipsychotic-medications-ltc/</link>
+      <guid isPermaLink="true">https://ismpcanada.ca/bulletin/antipsychotic-medications-ltc/</guid>
+      <pubDate>Wed, 21 Oct 2026 15:57:31 GMT</pubDate>
+    </item>
+    <item>
+      <title>ALERT: Risk of Dose Errors with Transition to New Formulation of Rybelsus</title>
+      <link>https://ismpcanada.ca/bulletin/rybelsus-alert/</link>
+      <guid isPermaLink="true">https://ismpcanada.ca/bulletin/rybelsus-alert/</guid>
+      <pubDate>Wed, 30 Sep 2026 12:10:53 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

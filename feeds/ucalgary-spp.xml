@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>UCalgary School of Public Policy (unofficial feed)</title>
+    <link>https://spp.ucalgary.ca/publications</link>
+    <description>Publications from the University of Calgary's School of Public Policy. Converted to RSS from its website; not affiliated.</description>
+    <atom:link href="https://zaksimuswastaken.github.io/feeds/ucalgary-spp.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Early Exposure and MSME Success: Evidence from Selected APEC Economies</title>
+      <link>https://spp.ucalgary.ca/early-exposure-and-MSME-success</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/early-exposure-and-MSME-success</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Social Policy Trends: Lengths of Stay in Shelter</title>
+      <link>https://spp.ucalgary.ca/SPT-Lengths-of-Stay</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/SPT-Lengths-of-Stay</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Response to the Open Consultation on the Proposed Federal Legislative, Regulatory and Policy Reforms</title>
+      <link>https://spp.ucalgary.ca/Response-to-Consultation-Proposed-Federal-Reforms</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/Response-to-Consultation-Proposed-Federal-Reforms</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>MSMEs, Biodiversity-Based Exports and Regulatory Exposure: Evidence from Andean and Southeast Economies</title>
+      <link>https://spp.ucalgary.ca/MSMEsBiodiversRegExpos</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/MSMEsBiodiversRegExpos</guid>
+      <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Measuring and Evaluating the Frequency and Intensity of Food Bank Use</title>
+      <link>https://spp.ucalgary.ca/measuring-and-evaluating-the-frequency-and-intensity-of-food-bank-use</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/measuring-and-evaluating-the-frequency-and-intensity-of-food-bank-use</guid>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Social Policy Trends: Before the First Charge</title>
+      <link>https://spp.ucalgary.ca/publications/social-policy-trends-before-the-first-charge</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/publications/social-policy-trends-before-the-first-charge</guid>
+      <pubDate>Tue, 03 Nov 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Beyond Admiring the Problem: Solutions for a Stronger Canada</title>
+      <link>https://spp.ucalgary.ca/publications/Beyond-Admiring-the-Problem-Solutions-for-a-Stronger-Canada</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/publications/Beyond-Admiring-the-Problem-Solutions-for-a-Stronger-Canada</guid>
+      <pubDate>Mon, 26 Oct 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Empowering SMEs Through Managerial Engagement in the Digital Economy</title>
+      <link>https://spp.ucalgary.ca/publications/Empowering-SMEs-Through-Managerial-Engagement-in-the-Digital-Economy</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/publications/Empowering-SMEs-Through-Managerial-Engagement-in-the-Digital-Economy</guid>
+      <pubDate>Thu, 22 Oct 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Social Policy Trends: The Growth in Food Bank Use in Calgary</title>
+      <link>https://spp.ucalgary.ca/publications/Growth-in-Food-Bank-Use-in-Calgary</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/publications/Growth-in-Food-Bank-Use-in-Calgary</guid>
+      <pubDate>Wed, 21 Oct 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Replicating Federal Government Services In A Separate Alberta</title>
+      <link>https://spp.ucalgary.ca/publications/Replicating-Federal-Government-Services-In-A-Separate-Alberta</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/publications/Replicating-Federal-Government-Services-In-A-Separate-Alberta</guid>
+      <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>"Equalization” In The U.S. Context</title>
+      <link>https://spp.ucalgary.ca/publications/Equalization-in-the-US-Context</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/publications/Equalization-in-the-US-Context</guid>
+      <pubDate>Wed, 14 Oct 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Canada’s Mining Taxation Needs to Be Efficient and Simple, Not Riddled With Over-the-Top Incentives</title>
+      <link>https://spp.ucalgary.ca/publications/Canadas-Mining-Taxations-Needs-to-be-Efficient-and-Simple</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/publications/Canadas-Mining-Taxations-Needs-to-be-Efficient-and-Simple</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Before the First Charge: Using Police Data to Identify Opportunities for Domestic Violence Prevention</title>
+      <link>https://spp.ucalgary.ca/publications/before-the-first-charge</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/publications/before-the-first-charge</guid>
+      <pubDate>Thu, 17 Sep 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The First Year of Homeless Shelter Use and What it Tells Us</title>
+      <link>https://spp.ucalgary.ca/publications/The-First-Year-of-Homeless-Shelter-Use</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/publications/The-First-Year-of-Homeless-Shelter-Use</guid>
+      <pubDate>Wed, 16 Sep 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Unlocking the Potential of Immigrant Exporters: Digital Resources as a Catalyst for Scalability and International Success</title>
+      <link>https://spp.ucalgary.ca/publications/Unlocking-the-Potential-of-Immigrant-Exporters</link>
+      <guid isPermaLink="true">https://spp.ucalgary.ca/publications/Unlocking-the-Potential-of-Immigrant-Exporters</guid>
+      <pubDate>Mon, 14 Sep 2026 12:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
