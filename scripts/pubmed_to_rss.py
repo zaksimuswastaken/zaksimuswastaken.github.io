@@ -24,6 +24,10 @@ PHRASES = ('(practice guideline[pt] OR (("practice guideline"[ti] OR '
            '"practice guidelines"[ti] OR "clinical guideline"[ti]) ' + NOISE + "))")
 
 
+EVIDENCE = ("(Randomized Controlled Trial[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] "
+            "OR Practice Guideline[pt])")
+
+
 def journals(names):
     return "(" + " OR ".join(f'"{n.strip()}"[jour]' for n in names.split(";")) + ")"
 
@@ -74,6 +78,21 @@ FEEDS = {
     "australian-prescriber": (
         "Australian Prescriber (PubMed)",
         '"Aust Prescr"[jour]'),
+    "trials-nejm": (
+        "NEJM: trials, reviews and guidelines (PubMed)",
+        '"N Engl J Med"[jour] AND ' + EVIDENCE),
+    "trials-lancet": (
+        "The Lancet: trials, reviews and guidelines (PubMed)",
+        '"Lancet"[jour] AND ' + EVIDENCE),
+    "trials-jama": (
+        "JAMA: trials, reviews and guidelines (PubMed)",
+        '"JAMA"[jour] AND ' + EVIDENCE),
+    "trials-bmj": (
+        "BMJ: trials, reviews and guidelines (PubMed)",
+        '"BMJ"[jour] AND ' + EVIDENCE),
+    "trials-annals": (
+        "Annals of Internal Medicine: trials, reviews and guidelines (PubMed)",
+        '"Ann Intern Med"[jour] AND ' + EVIDENCE),
 }
 
 
