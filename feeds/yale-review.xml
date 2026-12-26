@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Yale Review: essays (unofficial feed)</title>
+    <link>https://yalereview.org/essays</link>
+    <description>New essays from The Yale Review's essays page. Not affiliated with The Yale Review.</description>
+    <atom:link href="https://zaksimuswastaken.github.io/feeds/yale-review.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Mon, 07 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Past Imperfect</title>
+      <link>https://yalereview.org/article/yiyun-li-past-imperfect</link>
+      <guid isPermaLink="true">https://yalereview.org/article/yiyun-li-past-imperfect</guid>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Yiyun Li, the author of "Music Against the Night," on why she writes.</description>
+    </item>
+    <item>
+      <title>A Playwright Steps Onstage</title>
+      <link>https://yalereview.org/article/sarah-ruhl-fourth-wall</link>
+      <guid isPermaLink="true">https://yalereview.org/article/sarah-ruhl-fourth-wall</guid>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Sarah Ruhl on performing in her play "Eurydice" alongside Maya Hawke and learning about the true nature of the fourth wall.</description>
+    </item>
+    <item>
+      <title>The New Autodidacts</title>
+      <link>https://yalereview.org/article/charlie-tyson-new-autodidacts</link>
+      <guid isPermaLink="true">https://yalereview.org/article/charlie-tyson-new-autodidacts</guid>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Charlie Tyson on MasterClass and the expansion of life-long learning.</description>
+    </item>
+    <item>
+      <title>A Writer Queer History Forgot</title>
+      <link>https://yalereview.org/article/b-pladek-writer-queer-history-forgot</link>
+      <guid isPermaLink="true">https://yalereview.org/article/b-pladek-writer-queer-history-forgot</guid>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 GMT</pubDate>
+      <description>B. Pladek on the proto-trans novels of Bryher, who is best known as the partner of the poet H.D.</description>
+    </item>
+    <item>
+      <title>Hating and Loving Kiarostami</title>
+      <link>https://yalereview.org/article/amir-ahmadi-arian-kiarostami</link>
+      <guid isPermaLink="true">https://yalereview.org/article/amir-ahmadi-arian-kiarostami</guid>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 GMT</pubDate>
+      <description>Amir Ahmadi Arian on why Abbas Kiarostami, the director of "Taste of Cherry" and "Where Is the Friend's House?" was disliked at home in Iran.</description>
+    </item>
+    <item>
+      <title>Moby-Dick and the Indefinite Sublime</title>
+      <link>https://yalereview.org/article/tom-mccarthy-indefinite-sublime</link>
+      <guid isPermaLink="true">https://yalereview.org/article/tom-mccarthy-indefinite-sublime</guid>
+      <pubDate>Mon, 31 Aug 2026 10:00:00 GMT</pubDate>
+      <description>The novelist on Herman Melville's tale and the sublime.</description>
+    </item>
+    <item>
+      <title>Famous Writers School</title>
+      <link>https://yalereview.org/article/lucy-sante-famous-writers-school</link>
+      <guid isPermaLink="true">https://yalereview.org/article/lucy-sante-famous-writers-school</guid>
+      <pubDate>Mon, 31 Aug 2026 10:00:00 GMT</pubDate>
+      <description>The writer Lucy Sante recalls her early encounters with her literary idols.</description>
+    </item>
+    <item>
+      <title>In Search of John Canoe</title>
+      <link>https://yalereview.org/article/kei-miller-john-canoe</link>
+      <guid isPermaLink="true">https://yalereview.org/article/kei-miller-john-canoe</guid>
+      <pubDate>Mon, 31 Aug 2026 10:00:00 GMT</pubDate>
+      <description>Kei Miller on the mysterious origins of the Caribbean festival of Junkanoo.</description>
+    </item>
+    <item>
+      <title>The Reticent Auteur</title>
+      <link>https://yalereview.org/article/bilge-ebiri-reticent-auteur</link>
+      <guid isPermaLink="true">https://yalereview.org/article/bilge-ebiri-reticent-auteur</guid>
+      <pubDate>Mon, 31 Aug 2026 10:00:00 GMT</pubDate>
+      <description>The film critic on Terrence Malick, Lance Hammer, Elaine May, and other directors who went long stretches without making films.</description>
+    </item>
+    <item>
+      <title>Chasing Alice</title>
+      <link>https://yalereview.org/article/sheila-heti-chasing-alice</link>
+      <guid isPermaLink="true">https://yalereview.org/article/sheila-heti-chasing-alice</guid>
+      <pubDate>Mon, 08 Jun 2026 10:00:00 GMT</pubDate>
+      <description>Sheila Heti remembers the early Chai chatbot she built, and considers how Chai’s users, well, used it—speaking to it violently about sex and more.</description>
+    </item>
+    <item>
+      <title>Donna Haraway’s Utopian Promise</title>
+      <link>https://yalereview.org/article/meghan-o-gieblyn-donna-haraway-utopian-promise</link>
+      <guid isPermaLink="true">https://yalereview.org/article/meghan-o-gieblyn-donna-haraway-utopian-promise</guid>
+      <pubDate>Mon, 08 Jun 2026 10:00:00 GMT</pubDate>
+      <description>Meghan O’Gieblyn revisits Haraway’s “Cyborg Manifesto” and lays out why AI has not ushered in the feminist hybrid utopia that Haraway hoped for.</description>
+    </item>
+    <item>
+      <title>Do You Actually Have to Finish That Novel?</title>
+      <link>https://yalereview.org/article/michel-chaouli-ending-it</link>
+      <guid isPermaLink="true">https://yalereview.org/article/michel-chaouli-ending-it</guid>
+      <pubDate>Mon, 16 Mar 2026 10:00:00 GMT</pubDate>
+      <description>A critic and self-described "nonfinisher" considers why we feel guilty about abandoning books—and what the endings of novels can teach us about the meaning of our own lives.</description>
+    </item>
+    <item>
+      <title>A Unified Theory of the Handbag</title>
+      <link>https://yalereview.org/article/audrey-wollen-theory-of-handbag</link>
+      <guid isPermaLink="true">https://yalereview.org/article/audrey-wollen-theory-of-handbag</guid>
+      <pubDate>Tue, 11 Mar 2025 10:00:00 GMT</pubDate>
+      <description>Audrey Wollen examines the handbag as a symbol of femininity, desire, and control—unpacking its cultural weight through feminist theory and alternative evolutionary ideas.</description>
+    </item>
+  </channel>
+</rss>
