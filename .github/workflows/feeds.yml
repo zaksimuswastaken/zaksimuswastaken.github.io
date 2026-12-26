@@ -36,6 +36,9 @@ jobs:
       - name: ISMP Canada, UCalgary School of Public Policy, Auditor General
         if: always()
         run: python3 scripts/listings_to_rss.py feeds
+      - name: The Yale Review essays
+        if: always()
+        run: python3 scripts/yale_review_to_rss.py feeds
       - name: Commit if anything changed
         if: always()
         run: |
