@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Lancet: trials, reviews and guidelines (PubMed)</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/?term=%22Lancet%22%5Bjour%5D+AND+%28Randomized+Controlled+Trial%5Bpt%5D+OR+Systematic+Review%5Bpt%5D+OR+Meta-Analysis%5Bpt%5D+OR+Practice+Guideline%5Bpt%5D%29&amp;sort=date</link>
+    <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
+    <atom:link href="https://zaksimuswastaken.github.io/feeds/trials-lancet.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Mon, 30 Nov 2026 18:52:00 GMT</lastBuildDate>
+    <item>
+      <title>Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43112881/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43112881/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:52:00 GMT</pubDate>
+      <description>Gold LS et al. &lt;i&gt;Lancet&lt;/i&gt;, 2027 Dec 19. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01499-6"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Seasonal mass vaccination with R21/Matrix-M against malaria in The Gambia and Burkina Faso: an open-label, cluster-randomised, controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43057277/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43057277/</guid>
+      <pubDate>Thu, 19 Nov 2026 18:53:00 GMT</pubDate>
+      <description>Dabira ED et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Dec 12. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01562-X"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Empirical tuberculosis treatment in infants living with HIV hospitalised with severe pneumonia in Africa (EMPIRICAL): a multicentre, randomised, open-label, 2 × 2 factorial, controlled superiority trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43020097/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43020097/</guid>
+      <pubDate>Thu, 12 Nov 2026 18:52:00 GMT</pubDate>
+      <description>Domínguez-Rodríguez S et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Nov 14. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01418-2"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43014326/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43014326/</guid>
+      <pubDate>Wed, 11 Nov 2026 18:52:00 GMT</pubDate>
+      <description>Mosenzon O et al. &lt;i&gt;Lancet&lt;/i&gt;, 2027 Dec 19. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01953-7"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>A blended digital parenting intervention for the prevention of sexual violence, exploitative sex, and maltreatment of children at scale in Tanzania: a cluster-randomised, controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43008768/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43008768/</guid>
+      <pubDate>Tue, 10 Nov 2026 18:53:00 GMT</pubDate>
+      <description>Cluver LD et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Nov 28. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01819-2"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43003106/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43003106/</guid>
+      <pubDate>Mon, 09 Nov 2026 18:54:00 GMT</pubDate>
+      <description>Bozkurt B et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Dec 12. &lt;a href="https://doi.org/10.1016/S0140-6736(26)02140-9"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Lancet. 2026 Dec 12;408(10572):2524. doi: 10.1016/S0140-6736(26)02469-4.</description>
+    </item>
+    <item>
+      <title>Efficacy and safety of efinopegdutide in adults with metabolic dysfunction-associated steatohepatitis and stage 2-3 fibrosis: a phase 2b, randomised, placebo-controlled study.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43003105/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43003105/</guid>
+      <pubDate>Mon, 09 Nov 2026 18:54:00 GMT</pubDate>
+      <description>Lawitz E et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Nov 28. &lt;a href="https://doi.org/10.1016/S0140-6736(26)02043-X"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Preparing for responsive management versus renal dialysis in older people living with kidney failure and frailty or multimorbidity in the UK (Prepare for Kidney Care): a two-arm, superiority, parallel-group, open-label, pragmatic, phase 3, individually randomised controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42982076/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42982076/</guid>
+      <pubDate>Wed, 04 Nov 2026 18:53:00 GMT</pubDate>
+      <description>Caskey FJ et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Dec 12. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01818-0"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Lancet. 2026 Dec 12;408(10572):2524. doi: 10.1016/S0140-6736(26)02470-0.</description>
+    </item>
+    <item>
+      <title>Performance of 0/1 h versus 0/3 h pathways in patients with suspected myocardial infarction: a systematic review and individual participant data meta-analysis of randomised controlled trials.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42956796/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42956796/</guid>
+      <pubDate>Thu, 29 Oct 2026 19:53:00 GMT</pubDate>
+      <description>Boeddinghaus J et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Nov 7. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01767-8"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Prone positioning and high-frequency oscillatory ventilation in early paediatric acute respiratory distress syndrome (PROSpect): an international, two-by-two factorial, response-adaptive, phase 3, randomised controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42956771/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42956771/</guid>
+      <pubDate>Thu, 29 Oct 2026 19:52:00 GMT</pubDate>
+      <description>Curley MAQ et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 31. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01949-5"&gt;Full article&lt;/a&gt; · PMC13821753: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13821753/"&gt;free full text&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Izalontamab brengitecan versus platinum-based chemotherapy in EGFR-mutated advanced non-squamous non-small-cell lung cancer after progression on third-generation EGFR tyrosine kinase inhibitors (PANKU-Lung01): a multicentre, randomised, open-label, phase 3 trial in China.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42933461/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42933461/</guid>
+      <pubDate>Mon, 26 Oct 2026 19:52:00 GMT</pubDate>
+      <description>Hong S et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Nov 21. &lt;a href="https://doi.org/10.1016/S0140-6736(26)02026-X"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Sacituzumab tirumotecan versus treatment of physician's choice in previously treated endometrial cancer (TroFuse-005/ENGOT-en23/GOG-3095): a randomised, open-label, phase 3 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42933460/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42933460/</guid>
+      <pubDate>Mon, 26 Oct 2026 19:52:00 GMT</pubDate>
+      <description>Lorusso D et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Nov 21. &lt;a href="https://doi.org/10.1016/S0140-6736(26)02099-4"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Izalontamab brengitecan for HR+/HER2- breast cancer in China (PANKU-Breast01): a randomised, phase 3 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42933459/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42933459/</guid>
+      <pubDate>Mon, 26 Oct 2026 19:52:00 GMT</pubDate>
+      <description>Lan B et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Nov 28. &lt;a href="https://doi.org/10.1016/S0140-6736(26)02096-9"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>First-line pembrolizumab versus carboplatin plus paclitaxel in participants with mismatch repair-deficient advanced or recurrent endometrial cancer (KEYNOTE-C93/GOG-3064/ENGOT-en15): interim analysis of a multicentre, open-label, randomised, active-comparator controlled, phase 3 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42933458/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42933458/</guid>
+      <pubDate>Mon, 26 Oct 2026 19:52:00 GMT</pubDate>
+      <description>Slomovitz BM et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Nov 14. &lt;a href="https://doi.org/10.1016/S0140-6736(26)02095-7"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Lancet. 2026 Nov 14;408(10568):2068. doi: 10.1016/S0140-6736(26)02294-4.</description>
+    </item>
+    <item>
+      <title>Ruzaltatug rezetecan versus chemotherapy for EGFR-mutated advanced non-small-cell lung cancer progressing after EGFR tyrosine kinase inhibitor therapy (HERON-Lung01): interim analysis of a randomised, open-label, phase 3 trial in China.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42933457/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42933457/</guid>
+      <pubDate>Mon, 26 Oct 2026 19:52:00 GMT</pubDate>
+      <description>Xu CR et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Nov 7. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01899-4"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>14-day versus 28-day trifluridine-tipiracil plus bevacizumab for refractory metastatic colorectal cancer (PRABITAS): a pragmatic, multicentre, open-label, randomised, phase 3, non-inferiority trial in Japan.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42925880/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42925880/</guid>
+      <pubDate>Sat, 24 Oct 2026 18:52:00 GMT</pubDate>
+      <description>Sakakida T et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Nov 14. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01782-4"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Remibrutinib versus teriflunomide in relapsing multiple sclerosis (REMODEL-1 and REMODEL-2): two randomised, phase 3 trials.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42915009/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42915009/</guid>
+      <pubDate>Fri, 23 Oct 2026 18:53:00 GMT</pubDate>
+      <description>Wiendl H et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Nov 21. &lt;a href="https://doi.org/10.1016/S0140-6736(26)02058-1"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Efficacy and safety of mitapivat in patients with sickle cell disease (RISE UP): a phase 3, double-blind, global, randomised, placebo-controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42913682/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42913682/</guid>
+      <pubDate>Fri, 23 Oct 2026 17:57:00 GMT</pubDate>
+      <description>Andemariam B et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 24. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01480-7"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Endometrial ablation plus levonorgestrel-releasing intrauterine system versus endometrial ablation alone in women with heavy menstrual bleeding in The Netherlands (MIRA2): a multicentre, open-label, randomised, controlled, superiority trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42906565/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42906565/</guid>
+      <pubDate>Thu, 22 Oct 2026 19:46:00 GMT</pubDate>
+      <description>Oderkerk TJ et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 31. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01536-9"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Lancet. 2027 Dec 19;408(10573):2641. doi: 10.1016/S0140-6736(26)02588-2.</description>
+    </item>
+    <item>
+      <title>Oral deucrictibant for on-demand treatment of hereditary angioedema attacks: a phase 3, multicentre, randomised, double-blind, placebo-controlled crossover trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42849489/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42849489/</guid>
+      <pubDate>Thu, 08 Oct 2026 18:53:00 GMT</pubDate>
+      <description>Riedl MA et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 24. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01296-1"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>8 weeks versus 12 weeks of sofosbuvir-velpatasvir for treatment-naive, non-cirrhotic, chronic hepatitis C (RESOLVE): a multicentre, open-label, non-inferiority, randomised controlled trial in India.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42815507/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42815507/</guid>
+      <pubDate>Wed, 30 Sep 2026 18:52:00 GMT</pubDate>
+      <description>Goel A et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 17. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01380-2"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Cardiovascular safety of orforglipron versus insulin glargine in adults with type 2 diabetes at increased cardiovascular risk (ACHIEVE-4): a phase 3, event-driven, randomised, open-label, non-inferiority, active comparator trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42815506/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42815506/</guid>
+      <pubDate>Wed, 30 Sep 2026 18:52:00 GMT</pubDate>
+      <description>Klein KR et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 17. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01865-9"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Lancet. 2026 Oct 17;408(10564):1556. doi: 10.1016/S0140-6736(26)02055-6.</description>
+    </item>
+    <item>
+      <title>Retatrutide in adults with obesity and type 2 diabetes (TRIUMPH-2): a double-blind, parallel-group, randomised, placebo-controlled, phase 3 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42810372/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42810372/</guid>
+      <pubDate>Tue, 29 Sep 2026 18:54:00 GMT</pubDate>
+      <description>Bellido V et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 10. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01861-1"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Efficacy and safety of garetosmab, an activin A-blocking antibody, in fibrodysplasia ossificans progressiva (OPTIMA): a randomised, double-blind, placebo-controlled, phase 3 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42805227/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42805227/</guid>
+      <pubDate>Mon, 28 Sep 2026 18:54:00 GMT</pubDate>
+      <description>Papa R et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 17. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01599-0"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Radiotherapy versus observation following surgical resection of WHO grade 2 atypical meningioma (ROAM/EORTC-1308): an international, multicentre, open-label, phase 3, randomised controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42790456/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42790456/</guid>
+      <pubDate>Fri, 25 Sep 2026 18:52:00 GMT</pubDate>
+      <description>Jenkinson MD et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 10. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01804-0"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Lancet. 2026 Oct 10;408(10563):1454. doi: 10.1016/S0140-6736(26)01998-7.&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Lancet. 2026 Nov 21;408(10569):2200. doi: 10.1016/S0140-6736(26)02308-1.</description>
+    </item>
+    <item>
+      <title>Faecal microbiota transplantation in irritable bowel syndrome (REFIT2): a randomised, double-blind, placebo-controlled, phase 3 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42785338/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42785338/</guid>
+      <pubDate>Thu, 24 Sep 2026 19:00:00 GMT</pubDate>
+      <description>Johnsen PH et al. &lt;i&gt;Lancet&lt;/i&gt;, 2027 Dec 19. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01424-8"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Switch to injectable cabotegravir-rilpivirine given every 8 weeks in adolescents living with HIV with virological suppression in sub-Saharan Africa (LATA): a randomised, open-label, multicentre, 96-week non-inferiority trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42753775/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42753775/</guid>
+      <pubDate>Thu, 17 Sep 2026 18:53:00 GMT</pubDate>
+      <description>Bwakura-Dangarembizi M et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 10. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01537-0"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Immunogenicity of fractional one-fifth and one-half doses of 17DD yellow fever vaccine compared with full dose in children aged 9-23 months in Uganda: a phase 4, single-blind, randomised clinical trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42727590/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42727590/</guid>
+      <pubDate>Fri, 11 Sep 2026 18:52:00 GMT</pubDate>
+      <description>Doshi RH et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 17. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01390-5"&gt;Full article&lt;/a&gt; · PMC13726716: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13726716/"&gt;free full text&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Efficacy and safety of mitapivat in adults with transfusion-dependent α-thalassaemia or β-thalassaemia (ENERGIZE-T): a double-blind, randomised, multicentre, placebo-controlled, phase 3 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42721980/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42721980/</guid>
+      <pubDate>Thu, 10 Sep 2026 18:53:00 GMT</pubDate>
+      <description>Cappellini MD et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Sep 12. &lt;a href="https://doi.org/10.1016/S0140-6736(26)00874-3"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Perioperative durvalumab plus fluorouracil, leucovorin, oxaliplatin, and docetaxel for resectable gastric and gastro-oesophageal junction adenocarcinoma (MATTERHORN): final results of overall survival and event-free survival by pathological response in a global, randomised, double-blind, placebo-controlled, multicentre, phase 3 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42716074/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42716074/</guid>
+      <pubDate>Wed, 09 Sep 2026 18:53:00 GMT</pubDate>
+      <description>Janjigian YY et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Sep 19. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01254-7"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Use of the bacterial lysate OM-85 for the primary prevention of wheezing lower respiratory illness in preschool children: a randomised, placebo-controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42705251/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42705251/</guid>
+      <pubDate>Mon, 07 Sep 2026 18:52:00 GMT</pubDate>
+      <description>Morgan WJ et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Sep 19. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01443-1"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Induction and consolidation atezolizumab with stereotactic body radiation therapy versus radiation alone in high-risk, early-stage non-small-cell lung cancer (SWOG/NRG S1914): a multicentre, open-label, superiority, phase 3, randomised controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42702214/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42702214/</guid>
+      <pubDate>Sun, 06 Sep 2026 18:52:00 GMT</pubDate>
+      <description>Daly ME et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 3. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01655-7"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Liposuction versus conservative therapy for patients with lipoedema in Germany: a multicentre, randomised controlled clinical trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42692034/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42692034/</guid>
+      <pubDate>Thu, 03 Sep 2026 18:52:00 GMT</pubDate>
+      <description>Podda M et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Sep 5. &lt;a href="https://doi.org/10.1016/S0140-6736(26)00910-4"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Targeted left ventricular lead placement in biventricular pacing for heart failure: a national, multicentre, double-blind, randomised controlled trial in Denmark.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42673980/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42673980/</guid>
+      <pubDate>Mon, 31 Aug 2026 18:53:00 GMT</pubDate>
+      <description>Nielsen JC et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Sep 26. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01597-7"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Catheter ablation for symptomatic atrial fibrillation (PVI-SHAM-AF): a randomised, double-blind, sham-controlled, multicentre trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42669307/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42669307/</guid>
+      <pubDate>Sun, 30 Aug 2026 18:52:00 GMT</pubDate>
+      <description>Wachter R et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Sep 12. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01558-8"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Safety and efficacy of the 0/1 h pathway for myocardial infarction in the emergency department: an international, pragmatic, stepped-wedge, cluster-randomised, controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42667934/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42667934/</guid>
+      <pubDate>Sat, 29 Aug 2026 18:52:00 GMT</pubDate>
+      <description>Boeddinghaus J et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Nov 7. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01654-5"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Lancet. 2026 Nov 7;408(10567):1940. doi: 10.1016/S0140-6736(26)02203-8.</description>
+    </item>
+    <item>
+      <title>Safety and lipoprotein(a)-lowering effects of Kylo-11, a non-canonical, long-duration small interfering RNA targeting lipoprotein(a): a first-in-human, randomised, double-blind, placebo-controlled, phase 1 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42664979/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42664979/</guid>
+      <pubDate>Fri, 28 Aug 2026 18:52:00 GMT</pubDate>
+      <description>Sarraju A et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Sep 5. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01484-4"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Physiotherapist-led care for musculoskeletal conditions in the emergency department (RESHAP-ED): a randomised controlled trial with economic evaluation.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42660158/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42660158/</guid>
+      <pubDate>Thu, 27 Aug 2026 18:52:00 GMT</pubDate>
+      <description>Sigera C et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Oct 3. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01327-9"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Rezpegaldesleukin treatment of moderate-to-severe atopic dermatitis (REZOLVE-AD): final results from the 16-week induction period of an international, double-blind, placebo-controlled, randomised phase 2b study.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42628554/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42628554/</guid>
+      <pubDate>Fri, 21 Aug 2026 18:52:00 GMT</pubDate>
+      <description>Silverberg JI et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Aug 29. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01143-8"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Robotic-arm-assisted versus conventional total knee replacement (RACER-Knee): a pragmatic, multicentre, participant-masked and assessor-masked, superiority, randomised controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42624811/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42624811/</guid>
+      <pubDate>Thu, 20 Aug 2026 22:43:00 GMT</pubDate>
+      <description>Parsons H et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Sep 5. &lt;a href="https://doi.org/10.1016/S0140-6736(26)00986-4"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Lancet. 2026 Oct 24;408(10565):1704. doi: 10.1016/S0140-6736(26)02109-4.</description>
+    </item>
+    <item>
+      <title>Liver resection after atezolizumab and bevacizumab versus maintenance therapy for locally advanced hepatocellular carcinoma (TALENTOP): a multicentre, open-label, randomised, phase 3 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42624156/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42624156/</guid>
+      <pubDate>Thu, 20 Aug 2026 18:54:00 GMT</pubDate>
+      <description>Sun HC et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Aug 22. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01252-3"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Lancet. 2026 Sep 26;408(10561):1174. doi: 10.1016/S0140-6736(26)01876-3.</description>
+    </item>
+    <item>
+      <title>Efficacy and safety of upadacitinib in adults and adolescents for treatment of non-segmental vitiligo (Viti-Up): results of two phase 3 randomised controlled studies.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42594914/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42594914/</guid>
+      <pubDate>Thu, 13 Aug 2026 18:52:00 GMT</pubDate>
+      <description>Passeron T et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Aug 15. &lt;a href="https://doi.org/10.1016/S0140-6736(26)00896-2"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Belzutifan plus lenvatinib versus cabozantinib in patients with previously treated advanced renal cell carcinoma (LITESPARK-011): an open-label, randomised, controlled, phase 3 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42586114/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42586114/</guid>
+      <pubDate>Wed, 12 Aug 2026 18:52:00 GMT</pubDate>
+      <description>Motzer RJ et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Aug 29. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01089-5"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Switch to once-weekly, single-tablet islatravir-lenacapavir from daily standard of care for HIV-1 (ISLEND-2): a multicentre, randomised, open-label, active-controlled, phase 3 non-inferiority trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42586113/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42586113/</guid>
+      <pubDate>Wed, 12 Aug 2026 18:52:00 GMT</pubDate>
+      <description>Colson AE et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Aug 29. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01442-X"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>[(177)Lu]Lu-PSMA-617 in patients with PSMA-positive metastatic androgen pathway modulator-naive/sensitive prostate cancer (PSMAddition): a phase 3 randomised, controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42561994/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42561994/</guid>
+      <pubDate>Thu, 06 Aug 2026 18:53:00 GMT</pubDate>
+      <description>Tagawa ST et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Aug 29. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01092-5"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Multivessel coronary artery bypass grafting via small thoracotomy versus sternotomy (MIST): an investigator-initiated, international, open-label, randomised controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42537680/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42537680/</guid>
+      <pubDate>Fri, 31 Jul 2026 18:53:00 GMT</pubDate>
+      <description>Ruel M et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Aug 22. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01288-2"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Efficacy and safety of once-weekly subcutaneous zenagamtide, a novel unimolecular GLP-1 and amylin receptor agonist, in type 2 diabetes: a multicentre, randomised, parallel, double-blind, placebo-controlled, dose-finding, phase 2 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42532080/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42532080/</guid>
+      <pubDate>Thu, 30 Jul 2026 18:52:00 GMT</pubDate>
+      <description>Mora P et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Aug 15. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01248-1"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Efficacy and safety of once-daily oral zenagamtide, a novel unimolecular GLP-1 and amylin receptor agonist, in adults with type 2 diabetes: a multicentre, randomised, parallel, double-blind, placebo-controlled, dose-finding, phase 2 trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42532079/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42532079/</guid>
+      <pubDate>Thu, 30 Jul 2026 18:52:00 GMT</pubDate>
+      <description>Mora P et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Aug 15. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01247-X"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; Lancet. 2026 Oct 24;408(10565):1704. doi: 10.1016/S0140-6736(26)02107-0.</description>
+    </item>
+    <item>
+      <title>Deramiocel heart-derived cellular therapy in advanced Duchenne muscular dystrophy (HOPE-3): a phase 3, randomised, double-blind, placebo-controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42526472/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42526472/</guid>
+      <pubDate>Wed, 29 Jul 2026 18:52:00 GMT</pubDate>
+      <description>McDonald CM et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Aug 22. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01385-1"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Ralinepag for the treatment of pulmonary arterial hypertension (ADVANCE OUTCOMES): a randomised, double-blind, placebo-controlled phase 3 study.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42520828/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42520828/</guid>
+      <pubDate>Tue, 28 Jul 2026 18:52:00 GMT</pubDate>
+      <description>McLaughlin VV et al. &lt;i&gt;Lancet&lt;/i&gt;, 2026 Aug 8. &lt;a href="https://doi.org/10.1016/S0140-6736(26)01011-1"&gt;Full article&lt;/a&gt;</description>
+    </item>
+  </channel>
+</rss>

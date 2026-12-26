@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>NEJM: trials, reviews and guidelines (PubMed)</title>
+    <link>https://pubmed.ncbi.nlm.nih.gov/?term=%22N+Engl+J+Med%22%5Bjour%5D+AND+%28Randomized+Controlled+Trial%5Bpt%5D+OR+Systematic+Review%5Bpt%5D+OR+Meta-Analysis%5Bpt%5D+OR+Practice+Guideline%5Bpt%5D%29&amp;sort=date</link>
+    <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
+    <atom:link href="https://zaksimuswastaken.github.io/feeds/trials-nejm.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <lastBuildDate>Mon, 30 Nov 2026 11:02:00 GMT</lastBuildDate>
+    <item>
+      <title>Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43111415/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43111415/</guid>
+      <pubDate>Mon, 30 Nov 2026 11:02:00 GMT</pubDate>
+      <description>Geyer CE Jr et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Dec 10. &lt;a href="https://doi.org/10.1056/NEJMoa2608669"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Blood-Pressure-Lowering Treatment across the Cardiovascular Risk Spectrum.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43084787/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43084787/</guid>
+      <pubDate>Wed, 25 Nov 2026 15:53:00 GMT</pubDate>
+      <description>Bidel Z et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 26. &lt;a href="https://doi.org/10.1056/NEJMoa2607848"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43013837/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43013837/</guid>
+      <pubDate>Wed, 11 Nov 2026 16:33:00 GMT</pubDate>
+      <description>Long GV et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Dec 17. &lt;a href="https://doi.org/10.1056/NEJMoa2609762"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Prevention of Venous Thromboembolism after Total Hip or Knee Replacement.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43013818/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43013818/</guid>
+      <pubDate>Wed, 11 Nov 2026 16:33:00 GMT</pubDate>
+      <description>Pellegrini VD Jr et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 12. &lt;a href="https://doi.org/10.1056/NEJMoa2602435"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Plozasiran for Severe Hypertriglyceridemia and Risk of Pancreatitis.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42981569/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42981569/</guid>
+      <pubDate>Wed, 04 Nov 2026 16:32:00 GMT</pubDate>
+      <description>Watts GF et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 5. &lt;a href="https://doi.org/10.1056/NEJMoa2610014"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Sacituzumab Tirumotecan plus Pembrolizumab in PD-L1-Negative Advanced NSCLC.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42929694/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42929694/</guid>
+      <pubDate>Mon, 26 Oct 2026 09:33:00 GMT</pubDate>
+      <description>Zhou F et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 26. &lt;a href="https://doi.org/10.1056/NEJMoa2611280"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Durvalumab, Tremelimumab, and Enfortumab Vedotin in Muscle-Invasive Bladder Cancer.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42929692/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42929692/</guid>
+      <pubDate>Mon, 26 Oct 2026 09:33:00 GMT</pubDate>
+      <description>Powles T et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Dec 10. &lt;a href="https://doi.org/10.1056/NEJMoa2608323"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Anbenitamab plus HB1801 for HER2-Positive Advanced Breast Cancer.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42929681/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42929681/</guid>
+      <pubDate>Mon, 26 Oct 2026 09:33:00 GMT</pubDate>
+      <description>Wang J et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 19. &lt;a href="https://doi.org/10.1056/NEJMoa2610345"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Trial of Endovascular Therapy for Mild Stroke with Large-Vessel Occlusion.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42929671/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42929671/</guid>
+      <pubDate>Mon, 26 Oct 2026 09:23:00 GMT</pubDate>
+      <description>Liu J et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 19. &lt;a href="https://doi.org/10.1056/NEJMoa2609149"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Mechanical Thrombectomy 24 to 72 Hours after Large-Vessel Ischemic Stroke.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42929656/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42929656/</guid>
+      <pubDate>Mon, 26 Oct 2026 09:23:00 GMT</pubDate>
+      <description>Yang P et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 19. &lt;a href="https://doi.org/10.1056/NEJMoa2609362"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Ravulizumab in IgA Nephropathy - Interim Analysis of a Phase 3 Trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42912700/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42912700/</guid>
+      <pubDate>Fri, 23 Oct 2026 13:41:00 GMT</pubDate>
+      <description>Barratt J et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 12. &lt;a href="https://doi.org/10.1056/NEJMoa2607544"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Interim Analysis of a Phase 3 Trial of Povetacicept in IgA Nephropathy.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42912669/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42912669/</guid>
+      <pubDate>Fri, 23 Oct 2026 13:39:00 GMT</pubDate>
+      <description>Barratt J et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 5. &lt;a href="https://doi.org/10.1056/NEJMoa2608682"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42911185/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42911185/</guid>
+      <pubDate>Fri, 23 Oct 2026 12:45:00 GMT</pubDate>
+      <description>Rizk DV et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Dec 10. &lt;a href="https://doi.org/10.1056/NEJMoa2609127"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Atacicept in IgA Nephropathy - Phase 3 Trial Final Efficacy Analysis.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42911181/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42911181/</guid>
+      <pubDate>Fri, 23 Oct 2026 12:45:00 GMT</pubDate>
+      <description>Barratt J et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Dec 17. &lt;a href="https://doi.org/10.1056/NEJMoa2610103"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Ianalumab for the Treatment of Patients with Sjögren's Disease.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42906087/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42906087/</guid>
+      <pubDate>Thu, 22 Oct 2026 19:12:00 GMT</pubDate>
+      <description>Mariette X et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 22. &lt;a href="https://doi.org/10.1056/NEJMoa2601088"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Continuous Glucose Monitoring in Non-Insulin-Treated Type 2 Diabetes.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42878622/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42878622/</guid>
+      <pubDate>Thu, 15 Oct 2026 17:31:00 GMT</pubDate>
+      <description>Oser TK et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 29. &lt;a href="https://doi.org/10.1056/NEJMoa2608571"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Long-Acting HIV Therapy in African Adults with Adherence Challenges.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42874104/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42874104/</guid>
+      <pubDate>Wed, 14 Oct 2026 17:23:00 GMT</pubDate>
+      <description>Cresswell FV et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 15. &lt;a href="https://doi.org/10.1056/NEJMoa2518753"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Phase 2 Trial of Icotrokinra for Patients with Ulcerative Colitis.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42874103/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42874103/</guid>
+      <pubDate>Wed, 14 Oct 2026 17:23:00 GMT</pubDate>
+      <description>Abreu MT et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 15. &lt;a href="https://doi.org/10.1056/NEJMoa2604435"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Ponatinib-Blinatumomab or Imatinib-Chemotherapy for Adult Ph-Positive ALL.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42874102/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42874102/</guid>
+      <pubDate>Wed, 14 Oct 2026 17:23:00 GMT</pubDate>
+      <description>Chiaretti S et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 15. &lt;a href="https://doi.org/10.1056/NEJMoa2606208"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Intermittent or Continuous Renal-Replacement Therapy in Acute Kidney Injury.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42873070/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42873070/</guid>
+      <pubDate>Wed, 14 Oct 2026 14:30:00 GMT</pubDate>
+      <description>Gaudry S et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 29. &lt;a href="https://doi.org/10.1056/NEJMoa2608397"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42820639/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42820639/</guid>
+      <pubDate>Thu, 01 Oct 2026 18:19:00 GMT</pubDate>
+      <description>Wharton S et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Dec 3. &lt;a href="https://doi.org/10.1056/NEJMoa2607219"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Retatrutide, a Triple Hormone Receptor Agonist, for Treatment of Obesity.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42814954/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42814954/</guid>
+      <pubDate>Wed, 30 Sep 2026 16:13:00 GMT</pubDate>
+      <description>Jastreboff AM et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 5. &lt;a href="https://doi.org/10.1056/NEJMoa2604169"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Giredestrant plus Everolimus in Advanced Breast Cancer.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42814929/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42814929/</guid>
+      <pubDate>Wed, 30 Sep 2026 16:13:00 GMT</pubDate>
+      <description>Mayer EL et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 1. &lt;a href="https://doi.org/10.1056/NEJMoa2602457"&gt;Full article&lt;/a&gt; · PMC13674676: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13674676/"&gt;free full text&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Effect of Screening with Multicancer Early-Detection Test on Late-Stage Cancer Diagnosis.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42776074/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42776074/</guid>
+      <pubDate>Wed, 23 Sep 2026 10:14:00 GMT</pubDate>
+      <description>Sasieni P et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 8. &lt;a href="https://doi.org/10.1056/NEJMoa2505723"&gt;Full article&lt;/a&gt; · PMC7619610: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7619610/"&gt;free full text&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Trial of a Maternal Diet Rich in Eggs and Peanuts to Reduce Infant Allergy.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42748429/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42748429/</guid>
+      <pubDate>Wed, 16 Sep 2026 16:53:00 GMT</pubDate>
+      <description>Palmer DJ et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Sep 17. &lt;a href="https://doi.org/10.1056/NEJMoa2605659"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Blinatumomab for Replacing Chemotherapy in Pediatric Acute Lymphoblastic Leukemia.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42748428/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42748428/</guid>
+      <pubDate>Wed, 16 Sep 2026 16:53:00 GMT</pubDate>
+      <description>Schrappe M et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Sep 17. &lt;a href="https://doi.org/10.1056/NEJMoa2604166"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Colonoscopy Intervals and Colorectal Cancer Incidence after Adenoma Removal.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42748427/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42748427/</guid>
+      <pubDate>Wed, 16 Sep 2026 16:53:00 GMT</pubDate>
+      <description>Jover R et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Sep 17. &lt;a href="https://doi.org/10.1056/NEJMoa2603816"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Short or Long Antibiotic Regimens in Orthopedics.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42748421/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42748421/</guid>
+      <pubDate>Wed, 16 Sep 2026 16:53:00 GMT</pubDate>
+      <description>McNally M et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Dec 3. &lt;a href="https://doi.org/10.1056/NEJMoa2506756"&gt;Full article&lt;/a&gt; · PMC7619510: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7619510/"&gt;free full text&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Tambotatug Pelitecan in Small-Cell Lung Cancer after Platinum-Based Therapy.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42734213/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42734213/</guid>
+      <pubDate>Mon, 14 Sep 2026 07:22:00 GMT</pubDate>
+      <description>Zhao Y et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 22. &lt;a href="https://doi.org/10.1056/NEJMoa2610229"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Oveporexton for Narcolepsy Type 1 - Results from Two Phase 3 Trials.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42714024/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42714024/</guid>
+      <pubDate>Wed, 09 Sep 2026 08:24:00 GMT</pubDate>
+      <description>Dauvilliers Y et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Sep 24. &lt;a href="https://doi.org/10.1056/NEJMoa2601598"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Tozorakimab to Prevent COPD Exacerbations.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42708515/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42708515/</guid>
+      <pubDate>Tue, 08 Sep 2026 07:54:00 GMT</pubDate>
+      <description>Sciurba FC et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 29. &lt;a href="https://doi.org/10.1056/NEJMoa2606998"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Azacitidine-Venetoclax or Induction Chemotherapy for Acute Myeloid Leukemia.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42685316/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42685316/</guid>
+      <pubDate>Wed, 02 Sep 2026 16:43:00 GMT</pubDate>
+      <description>Fathi AT et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Sep 3. &lt;a href="https://doi.org/10.1056/NEJMoa2602804"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Catheter-Directed Thrombolysis in Intermediate-High-Risk Pulmonary Embolism.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42678032/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42678032/</guid>
+      <pubDate>Tue, 01 Sep 2026 07:33:00 GMT</pubDate>
+      <description>Kroupa J et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 26. &lt;a href="https://doi.org/10.1056/NEJMoa2608012"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Timing of PCI in Patients Undergoing Transcatheter Aortic-Valve Implantation.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42670987/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42670987/</guid>
+      <pubDate>Mon, 31 Aug 2026 07:13:00 GMT</pubDate>
+      <description>Stähli BE et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Dec 10. &lt;a href="https://doi.org/10.1056/NEJMoa2606924"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Targeted Use of Computed Tomographic Coronary Angiography in Acute Chest Pain.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42670980/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42670980/</guid>
+      <pubDate>Mon, 31 Aug 2026 07:13:00 GMT</pubDate>
+      <description>Lee KK et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 5. &lt;a href="https://doi.org/10.1056/NEJMoa2608903"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Complete Revascularization Guided by Functional Coronary Angiography in STEMI.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42670979/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42670979/</guid>
+      <pubDate>Mon, 31 Aug 2026 07:13:00 GMT</pubDate>
+      <description>Biscaglia S et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Sep 10. &lt;a href="https://doi.org/10.1056/NEJMoa2605373"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Immediate Ambulatory Electrocardiographic Monitoring in Syncope.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42670977/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42670977/</guid>
+      <pubDate>Mon, 31 Aug 2026 07:13:00 GMT</pubDate>
+      <description>Reed MJ et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 29. &lt;a href="https://doi.org/10.1056/NEJMoa2605812"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Tricuspid-Valve Intervention in Heart Failure.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42670975/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42670975/</guid>
+      <pubDate>Mon, 31 Aug 2026 07:12:00 GMT</pubDate>
+      <description>Hausleiter J et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 8. &lt;a href="https://doi.org/10.1056/NEJMoa2606934"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Prasugrel versus Ticagrelor in Acute Coronary Syndromes.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42670968/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42670968/</guid>
+      <pubDate>Mon, 31 Aug 2026 07:03:00 GMT</pubDate>
+      <description>Omerovic E et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 12. &lt;a href="https://doi.org/10.1056/NEJMoa2609057"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Milvexian with Antiplatelet Therapy after Acute Coronary Syndrome Event.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42670965/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42670965/</guid>
+      <pubDate>Mon, 31 Aug 2026 07:03:00 GMT</pubDate>
+      <description>Gibson CM et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 22. &lt;a href="https://doi.org/10.1056/NEJMoa2608717"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Clopidogrel or Dual Antiplatelet Therapy in High-Ischemic-Risk Patients.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42670964/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42670964/</guid>
+      <pubDate>Mon, 31 Aug 2026 07:03:00 GMT</pubDate>
+      <description>Lee SJ et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Dec 3. &lt;a href="https://doi.org/10.1056/NEJMoa2608533"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42670961/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42670961/</guid>
+      <pubDate>Mon, 31 Aug 2026 07:03:00 GMT</pubDate>
+      <description>Zoungas S et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 1. &lt;a href="https://doi.org/10.1056/NEJMoa2607314"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Aspirin Omission at the Time of Primary Percutaneous Coronary Intervention in STEMI.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42670955/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42670955/</guid>
+      <pubDate>Mon, 31 Aug 2026 07:03:00 GMT</pubDate>
+      <description>Takahashi K et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 19. &lt;a href="https://doi.org/10.1056/NEJMoa2606997"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Response-Tailored or Standard-Duration Antibiotic Treatment for Infective Endocarditis.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42663314/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42663314/</guid>
+      <pubDate>Fri, 28 Aug 2026 07:53:00 GMT</pubDate>
+      <description>Bundgaard H et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 22. &lt;a href="https://doi.org/10.1056/NEJMoa2607887"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Aficamten for Symptomatic Nonobstructive Hypertrophic Cardiomyopathy.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42663312/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42663312/</guid>
+      <pubDate>Fri, 28 Aug 2026 07:52:00 GMT</pubDate>
+      <description>Masri A et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Dec 17. &lt;a href="https://doi.org/10.1056/NEJMoa2603021"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42663303/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42663303/</guid>
+      <pubDate>Fri, 28 Aug 2026 07:42:00 GMT</pubDate>
+      <description>Kim D et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Sep 24. &lt;a href="https://doi.org/10.1056/NEJMoa2607978"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Eplontersen for Transthyretin Amyloid Cardiomyopathy.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42663301/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42663301/</guid>
+      <pubDate>Fri, 28 Aug 2026 07:42:00 GMT</pubDate>
+      <description>Fontana M et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 26. &lt;a href="https://doi.org/10.1056/NEJMoa2608510"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Phase 2b Trial of a Na(V)1.8 Inhibitor for Acute Pain.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42526026/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42526026/</guid>
+      <pubDate>Wed, 29 Jul 2026 17:03:00 GMT</pubDate>
+      <description>Singla N et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Jul 30. &lt;a href="https://doi.org/10.1056/NEJMoa2602910"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Phase 3 Trial of Weekly Oral Islatravir-Lenacapavir for HIV-1 Treatment.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42525925/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42525925/</guid>
+      <pubDate>Wed, 29 Jul 2026 16:13:00 GMT</pubDate>
+      <description>Rockstroh JK et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 1. &lt;a href="https://doi.org/10.1056/NEJMoa2607973"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Enfortumab Vedotin and Pembrolizumab in Cisplatin-Eligible Bladder Cancer.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42485627/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42485627/</guid>
+      <pubDate>Wed, 22 Jul 2026 16:52:00 GMT</pubDate>
+      <description>Galsky MD et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Jul 23. &lt;a href="https://doi.org/10.1056/NEJMoa2601486"&gt;Full article&lt;/a&gt;</description>
+    </item>
+  </channel>
+</rss>
