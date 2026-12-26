@@ -71,6 +71,9 @@ FEEDS = {
     "campbell-reviews": (
         "Campbell Systematic Reviews (PubMed)",
         '"Campbell Syst Rev"[jour] NOT protocol[ti]'),
+    "australian-prescriber": (
+        "Australian Prescriber (PubMed)",
+        '"Aust Prescr"[jour]'),
 }
 
 
@@ -121,6 +124,9 @@ def build(name, title, query):
         doi = next((a["value"] for a in r["articleids"] if a["idtype"] == "doi"), None)
         if doi:
             desc += f' <a href="https://doi.org/{escape(doi)}">Full article</a>'
+        pmc = next((a["value"] for a in r["articleids"] if a["idtype"] == "pmc"), None)
+        if pmc:
+            desc += f' · {escape(pmc)}: <a href="https://pmc.ncbi.nlm.nih.gov/articles/{escape(pmc)}/">free full text</a>'
         # an expression of concern, correction or retraction of this article
         for ref in r["references"]:
             if re.search(r"concern|erratum|retract|correct", ref["reftype"], re.I):
