@@ -8,6 +8,13 @@
     <language>en</language>
     <lastBuildDate>Tue, 22 Dec 2026 23:22:51 GMT</lastBuildDate>
     <item>
+      <title>Magnitude-Preserving Discriminators Enable Efficient GANs</title>
+      <link>https://arxiv.org/abs/2612.25388v1#S5.T5</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.25388v1#S5.T5</guid>
+      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
+      <description>Huang ⁠et ⁠al ⁠2026. Magnitude-preserving Discriminators Enable Efficient GANs</description>
+    </item>
+    <item>
       <title>Questions and Answers With Professor Donald E. Knuth</title>
       <link>https://gwern.net/doc/design/typography/tex/1996-tug-issuev17no4-knuthqanda.pdf</link>
       <guid isPermaLink="true">https://gwern.net/doc/design/typography/tex/1996-tug-issuev17no4-knuthqanda.pdf</guid>
@@ -18,13 +25,6 @@
       <title>Magnitude-Preserving Discriminators Enable Efficient GANs</title>
       <link>https://arxiv.org/abs/2612.25388</link>
       <guid isPermaLink="true">https://arxiv.org/abs/2612.25388</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Huang ⁠et ⁠al ⁠2026. Magnitude-preserving Discriminators Enable Efficient GANs</description>
-    </item>
-    <item>
-      <title>Magnitude-Preserving Discriminators Enable Efficient GANs</title>
-      <link>https://arxiv.org/abs/2612.25388v1#S5.T5</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.25388v1#S5.T5</guid>
       <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
       <description>Huang ⁠et ⁠al ⁠2026. Magnitude-preserving Discriminators Enable Efficient GANs</description>
     </item>
@@ -295,11 +295,11 @@
       <description>Wang ⁠et ⁠al ⁠2024d</description>
     </item>
     <item>
-      <title>Your Prompt Is My Command: On Assessing the Human-Centred Generality of Multimodal Models</title>
+      <title>Your Prompt Is My Command: On Assessing the Human-Centered Generality of Multimodal Models</title>
       <link>https://gwern.net/doc/ai/nn/transformer/gpt/2023-schellaert.pdf</link>
       <guid isPermaLink="true">https://gwern.net/doc/ai/nn/transformer/gpt/2023-schellaert.pdf</guid>
       <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Schellaert ⁠et ⁠al ⁠2023. Your Prompt is My Command: On Assessing the Human-Centred Generality of Multimodal Models</description>
+      <description>Schellaert ⁠et ⁠al ⁠2023. Your Prompt is My Command: On Assessing the Human-Centered Generality of Multimodal Models</description>
     </item>
     <item>
       <title>Bioinspired, Ingestible Electroceutical Capsules for Hunger-Regulating Hormone Modulation</title>
