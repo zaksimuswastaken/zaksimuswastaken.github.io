@@ -1,0 +1,8 @@
+name: test motte feed (temporary)
+on: push
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p out && python3 scripts/motte_qc_to_rss.py out && grep -o "<title>[^<]*\|<pubDate>[^<]*" out/*.xml
