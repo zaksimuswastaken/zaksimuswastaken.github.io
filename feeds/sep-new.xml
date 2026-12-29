@@ -6,7 +6,14 @@
     <description>New and revised SEP entries, converted to RSS from the SEP's What's New page. Not affiliated with the SEP.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/sep-new.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Revised: Cusanus, Nicolaus [Nicolas of Cusa]</title>
+      <link>https://plato.stanford.edu/entries/cusanus/</link>
+      <guid isPermaLink="false">sep-cusanus-revised-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Revised entry by Clyde Lee Miller and Francesco Bossoletti. Changes to: Main text, Bibliography</description>
+    </item>
     <item>
       <title>Revised: Moral Sentimentalism</title>
       <link>https://plato.stanford.edu/entries/moral-sentimentalism/</link>
@@ -678,13 +685,6 @@
       <guid isPermaLink="false">sep-leibniz-causation-revised-20260930</guid>
       <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
       <description>Revised entry by Marc Bobro and Tobias Flattery</description>
-    </item>
-    <item>
-      <title>Revised: Many-Valued Logic</title>
-      <link>https://plato.stanford.edu/entries/logic-manyvalued/</link>
-      <guid isPermaLink="false">sep-logic-manyvalued-revised-20260929</guid>
-      <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Revised entry by João Marcos, Adam Přenosil, and Paul Egré</description>
     </item>
   </channel>
 </rss>
