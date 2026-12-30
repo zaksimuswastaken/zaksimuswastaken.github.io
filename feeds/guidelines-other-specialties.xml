@@ -6,7 +6,14 @@
     <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/guidelines-other-specialties.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:13:00 GMT</lastBuildDate>
+    <item>
+      <title>ACG Clinical Guideline: Immune Checkpoint Inhibitor Gastrointestinal, Hepatic, and Pancreatic Toxicity.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43255278/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43255278/</guid>
+      <pubDate>Wed, 30 Dec 2026 04:13:00 GMT</pubDate>
+      <description>Grover S et al. &lt;i&gt;Am J Gastroenterol&lt;/i&gt;, 2027 Jan 1. &lt;a href="https://doi.org/10.14309/ajg.0000000000004258"&gt;Full article&lt;/a&gt;</description>
+    </item>
     <item>
       <title>Erratum: Systemic Treatment of Ovarian Cancer Recurrence: ASCO Living Guideline, Version 2026.1.0.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43159639/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42441925/</guid>
       <pubDate>Mon, 13 Jul 2026 16:02:00 GMT</pubDate>
       <description>Lesnock JL et al. &lt;i&gt;J Clin Oncol&lt;/i&gt;, 2026 Oct. &lt;a href="https://doi.org/10.1200/JCO-26-01591"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; J Clin Oncol. 2026 Dec 9:JCO2602889. doi: 10.1200/JCO-26-02889.</description>
-    </item>
-    <item>
-      <title>ACG Clinical Guideline: Colonic Diverticulitis.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42390126/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42390126/</guid>
-      <pubDate>Thu, 02 Jul 2026 08:13:00 GMT</pubDate>
-      <description>Peery AF et al. &lt;i&gt;Am J Gastroenterol&lt;/i&gt;, 2026 Jul 1. &lt;a href="https://doi.org/10.14309/ajg.0000000000004047"&gt;Full article&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>
