@@ -6,7 +6,14 @@
     <description>New WHO guidelines, vaccine position papers and medicine lists, converted to RSS from WHO's public API. Not affiliated with WHO.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/who-guidelines.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:21:46 GMT</lastBuildDate>
+    <item>
+      <title>WHO recommendations on adolescent sexual and reproductive health and rights, second edition</title>
+      <link>https://www.who.int/publications/i/item/9789240126725</link>
+      <guid isPermaLink="false">https://www.who.int/publications/i/item/9789240126725#2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 11:21:46 GMT</pubDate>
+      <description>This second edition brings together relevant WHO recommendations on adolescent sexual and reproductive health and rights in an accessible, user-friendly format. It covers eight key areas: comprehensive sexuality education; contraception; antenatal, childbirth and postnatal care; comprehensive abortion care; prevention and care of sexually transmitted infections; HIV prevention and care; prevention of and response to violence against women and girls; and prevention of harmful practices.</description>
+    </item>
     <item>
       <title>WHO guidelines on the clinical management of sepsis</title>
       <link>https://www.who.int/publications/i/item/9789240127418</link>

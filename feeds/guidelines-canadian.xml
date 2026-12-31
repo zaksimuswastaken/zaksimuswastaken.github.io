@@ -6,20 +6,27 @@
     <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/guidelines-canadian.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 20:43:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:16:00 GMT</lastBuildDate>
+    <item>
+      <title>Summary of the National Advisory Committee on Immunization (NACI) Statement: Updated guidance for use of rabies vaccine for pre-exposure prophylaxis (PrEP).</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43261474/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43261474/</guid>
+      <pubDate>Thu, 31 Dec 2026 06:16:00 GMT</pubDate>
+      <description>Killikelly A et al. &lt;i&gt;Can Commun Dis Rep&lt;/i&gt;, 2026 Nov. &lt;a href="https://doi.org/10.14745/ccdr.v52i11a01"&gt;Full article&lt;/a&gt; · PMC13926483: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13926483/"&gt;free full text&lt;/a&gt;</description>
+    </item>
     <item>
       <title>Canadian guidelines for post-COVID-19 condition: primary prevention.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43223604/</link>
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43223604/</guid>
       <pubDate>Mon, 21 Dec 2026 20:43:00 GMT</pubDate>
-      <description>Hopkins JP et al. &lt;i&gt;CMAJ&lt;/i&gt;, 2026 Dec 20. &lt;a href="https://doi.org/10.1503/cmaj.251297"&gt;Full article&lt;/a&gt;</description>
+      <description>Hopkins JP et al. &lt;i&gt;CMAJ&lt;/i&gt;, 2026 Dec 20. &lt;a href="https://doi.org/10.1503/cmaj.251297"&gt;Full article&lt;/a&gt; · PMC13926539: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13926539/"&gt;free full text&lt;/a&gt;</description>
     </item>
     <item>
       <title>Methodology for the development, implementation, evaluation and impact assessment of the Canadian Guidelines for post-COVID-19 condition.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43223602/</link>
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43223602/</guid>
       <pubDate>Mon, 21 Dec 2026 20:43:00 GMT</pubDate>
-      <description>Schünemann HJ et al. &lt;i&gt;CMAJ&lt;/i&gt;, 2026 Dec 20. &lt;a href="https://doi.org/10.1503/cmaj.251208"&gt;Full article&lt;/a&gt;</description>
+      <description>Schünemann HJ et al. &lt;i&gt;CMAJ&lt;/i&gt;, 2026 Dec 20. &lt;a href="https://doi.org/10.1503/cmaj.251208"&gt;Full article&lt;/a&gt; · PMC13926537: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13926537/"&gt;free full text&lt;/a&gt;</description>
     </item>
     <item>
       <title>Summary of the National Advisory Committee on Sexually Transmitted and Blood-Borne Infections (NAC-STBBI) Statement: Recommendations on Screening for Chlamydia trachomatis and Neisseria gonorrhea in Pregnancy, 2023.</title>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42201755/</guid>
       <pubDate>Wed, 27 May 2026 11:53:00 GMT</pubDate>
       <description>Solmi M et al. &lt;i&gt;World J Biol Psychiatry&lt;/i&gt;, 2026 Jul. &lt;a href="https://doi.org/10.1080/15622975.2026.2651738"&gt;Full article&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Prise en charge de la multimorbidité cœur–cerveau : un guide de pratique clinique.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42185004/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42185004/</guid>
-      <pubDate>Mon, 25 May 2026 20:33:00 GMT</pubDate>
-      <description>Edwards JD et al. &lt;i&gt;CMAJ&lt;/i&gt;, 2026 May 24. &lt;a href="https://doi.org/10.1503/cmaj.251137-f"&gt;Full article&lt;/a&gt; · PMC13218600: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13218600/"&gt;free full text&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>

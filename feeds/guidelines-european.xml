@@ -6,7 +6,14 @@
     <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/guidelines-european.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:13:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:32:00 GMT</lastBuildDate>
+    <item>
+      <title>Top 10 sex-specific evidence gaps in cardiovascular guidelines.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43259349/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43259349/</guid>
+      <pubDate>Thu, 31 Dec 2026 01:32:00 GMT</pubDate>
+      <description>Sambola A et al. &lt;i&gt;Eur Heart J&lt;/i&gt;, 2026 Dec 31. &lt;a href="https://doi.org/10.1093/eurheartj/ehag970"&gt;Full article&lt;/a&gt;</description>
+    </item>
     <item>
       <title>ESC Guidelines for the management of cardiovascular disease and chronic kidney disease and novel therapeutic targets in hypertension.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43223309/</link>
@@ -349,13 +356,6 @@
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42084789/</guid>
       <pubDate>Tue, 05 May 2026 11:14:00 GMT</pubDate>
       <description>Prescott HC et al. &lt;i&gt;Intensive Care Med&lt;/i&gt;, 2026 Jun. &lt;a href="https://doi.org/10.1007/s00134-026-08410-9"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum for:&lt;/b&gt; Intensive Care Med. 2026 May;52(5):863-936. doi: 10.1007/s00134-026-08361-1.</description>
-    </item>
-    <item>
-      <title>EULAR recommendations for physical activity in people with inflammatory arthritis and osteoarthritis: 2025 update.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42036268/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42036268/</guid>
-      <pubDate>Sun, 26 Apr 2026 21:51:00 GMT</pubDate>
-      <description>Rausch Osthoff AK et al. &lt;i&gt;Ann Rheum Dis&lt;/i&gt;, 2026 Jun. &lt;a href="https://doi.org/10.1016/j.ard.2026.03.006"&gt;Full article&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>
