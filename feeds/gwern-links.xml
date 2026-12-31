@@ -6,349 +6,251 @@
     <description>Papers and pages Gwern has newly annotated, from Gwern.net's newest-links page. Not affiliated with Gwern.net.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/gwern-links.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:22:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:57:07 GMT</lastBuildDate>
     <item>
-      <title>Magnitude-Preserving Discriminators Enable Efficient GANs</title>
-      <link>https://arxiv.org/abs/2612.25388</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.25388</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Huang ⁠et ⁠al ⁠2026. Magnitude-preserving Discriminators Enable Efficient GANs</description>
+      <title>Salivary Testosterone Measurements: Reliability across Hours, Days, and Weeks</title>
+      <link>https://gwern.net/doc/biology/1990-dabbs.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/biology/1990-dabbs.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Dabbs 1990. Salivary testosterone measurements: Reliability across hours, days, and weeks</description>
     </item>
     <item>
-      <title>WikiArt-Augmented VQGAN Checkpoint (8 Million Steps)</title>
-      <link>https://huggingface.co/datasets/Softology-Pro/VoC/blob/main/wikiart_7mil.ckpt</link>
-      <guid isPermaLink="true">https://huggingface.co/datasets/Softology-Pro/VoC/blob/main/wikiart_7mil.ckpt</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Syme 2021</description>
+      <title>The Therapeutic Potential of Testosterone Patches</title>
+      <link>https://gwern.net/doc/biology/1998-amory.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/biology/1998-amory.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Amory ⁠&amp; Matsumoto ⁠1998. The therapeutic potential of testosterone patches</description>
     </item>
     <item>
-      <title>The Influence of Creatine Supplementation on the Cognitive Functioning of Vegetarians and Omnivores</title>
-      <link>https://gwern.net/doc/creatine/2011-benton.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/creatine/2011-benton.pdf</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Benton ⁠&amp; Donohoe ⁠2011. The influence of creatine supplementation on the cognitive functioning of vegetarians and omnivores</description>
+      <title>Pharmacokinetics, Efficacy, and Safety of a Permeation-Enhanced Testosterone Transdermal System in Comparison With Bi-Weekly Injections of Testosterone Enanthate for the Treatment of Hypogonadal Men</title>
+      <link>https://gwern.net/doc/biology/1999-dobs.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/biology/1999-dobs.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Dobs ⁠et ⁠al ⁠1999. Pharmacokinetics, Efficacy, and Safety of a Permeation-Enhanced Testosterone Transdermal System in Comparison with Bi-Weekly Injections of Testosterone Enanthate for the Treatment of Hypogonadal Men</description>
     </item>
     <item>
-      <title>Influence of Supplementary Vitamins, Minerals and Essential Fatty Acids on the Antisocial Behavior of Young Adult Prisoners</title>
-      <link>https://gwern.net/doc/crime/2002-gesch.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/crime/2002-gesch.pdf</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Gesch ⁠et ⁠al ⁠2002. Influence of supplementary vitamins, minerals and essential fatty acids on the antisocial behavior of young adult prisoners</description>
+      <title>Restorative Increases in Serum Testosterone Levels Are Significantly Correlated to Improvements in Sexual Functioning</title>
+      <link>https://gwern.net/doc/biology/2004-seftel.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/biology/2004-seftel.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Seftel ⁠et ⁠al ⁠2004</description>
     </item>
     <item>
-      <title>Genetic Influences on Eight Psychiatric Disorders Based on Family Data of 4,408,646 Full and Half-Siblings, and Genetic Data of 333,748 Cases and Controls</title>
-      <link>https://gwern.net/doc/genetics/heritable/2019-pettersson.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/genetics/heritable/2019-pettersson.pdf</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Pettersson ⁠et ⁠al ⁠2019. Genetic influences on eight psychiatric disorders based on family data of 4,408,646 full and half-siblings, and genetic data of 333,748 cases and controls</description>
+      <title>Comparison of the Steady-State Pharmacokinetics, Metabolism, and Variability of a Transdermal Testosterone Patch Versus a Transdermal Testosterone Gel in Hypogonadal Men</title>
+      <link>https://gwern.net/doc/biology/2005-mazer.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/biology/2005-mazer.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Mazer ⁠et ⁠al ⁠2005</description>
     </item>
     <item>
-      <title>Family History, Place and Season of Birth As Risk Factors for Schizophrenia in Denmark: A Replication and Reanalysis</title>
-      <link>https://gwern.net/doc/psychiatry/schizophrenia/2001-pedersen.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/psychiatry/schizophrenia/2001-pedersen.pdf</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Pedersen ⁠&amp; Mortensen ⁠2001. Family history, place and season of birth as risk factors for schizophrenia in Denmark: A replication and reanalysis</description>
+      <title>Fortesta (Testosterone Gel 2%), NDA 021463: Clinical Pharmacology and Biopharmaceutics Review(S)</title>
+      <link>https://gwern.net/doc/biology/2010-kim-3.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/biology/2010-kim-3.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Kim ⁠et ⁠al ⁠2010c. Fortesta (Testosterone Gel 2%), NDA 021463: Clinical Pharmacology and Biopharmaceutics Review(s)</description>
     </item>
     <item>
-      <title>Association between Stressful Life Events and Psychotic Experiences in Adolescence: Evidence for Gene-Environment Correlations</title>
-      <link>https://gwern.net/doc/psychiatry/schizophrenia/2016-shakoor.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/psychiatry/schizophrenia/2016-shakoor.pdf</guid>
-      <pubDate>Tue, 22 Dec 2026 23:22:51 GMT</pubDate>
-      <description>Shakoor ⁠et ⁠al ⁠2016. Association between stressful life events and psychotic experiences in adolescence: Evidence for gene-environment correlations</description>
+      <title>The Control of Rapid Limb Movement in the Cat. I. Response Latency</title>
+      <link>https://gwern.net/doc/cat/psychology/1978-ghez.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/cat/psychology/1978-ghez.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Ghez ⁠&amp; Vicario ⁠1978</description>
     </item>
     <item>
-      <title>Taxation and Innovation in the Twentieth Century</title>
-      <link>https://gwern.net/doc/economics/copyright/2022-akcigit.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/economics/copyright/2022-akcigit.pdf</guid>
-      <pubDate>Mon, 21 Dec 2026 05:56:40 GMT</pubDate>
-      <description>Akcigit ⁠et ⁠al ⁠2022</description>
+      <title>Diurnal and Weekly, But No Lunar Rhythms in Human Copulation</title>
+      <link>https://gwern.net/doc/psychology/1982-palmer.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/psychology/1982-palmer.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Palmer ⁠et ⁠al ⁠1982</description>
     </item>
     <item>
-      <title>Simple Actions, Complex Habits: Lessons from Hospital Hand Hygiene</title>
-      <link>https://gwern.net/doc/psychology/willpower/2022-wellsjo.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/psychology/willpower/2022-wellsjo.pdf</guid>
-      <pubDate>Mon, 21 Dec 2026 05:56:40 GMT</pubDate>
-      <description>Wellsjo 2022</description>
+      <title>Gemini 1.5: Unlocking Multimodal Understanding across Millions of Tokens of Context</title>
+      <link>https://arxiv.org/abs/2403.05530#google</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2403.05530#google</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Gemini ⁠et ⁠al ⁠2024. Gemini 1.5: Unlocking multimodal understanding across millions of tokens of context</description>
     </item>
     <item>
-      <title>Education, Poverty and Terrorism: Is There a Causal Connection?</title>
-      <link>https://gwern.net/doc/crime/terrorism/2003-krueger.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/crime/terrorism/2003-krueger.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Krueger ⁠&amp; Malečková ⁠2003</description>
+      <title>When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains</title>
+      <link>https://arxiv.org/abs/2612.40127</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40127</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Lee ⁠et ⁠al ⁠2026</description>
     </item>
     <item>
-      <title>Hypothalamic Neurochemical and Microglial Suppression in Long-Standing Human Hibernation-Like Syndrome</title>
-      <link>https://gwern.net/doc/cryonics/2026-jiang.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/cryonics/2026-jiang.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Jiang ⁠et ⁠al ⁠2026</description>
+      <title>Is Aggressive Treatment of Traumatic Brain Injury Cost-Effective?</title>
+      <link>https://thejns.org/doi/full/10.3171/2012.1.JNS11962</link>
+      <guid isPermaLink="true">https://thejns.org/doi/full/10.3171/2012.1.JNS11962</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Whitmore ⁠et ⁠al ⁠2012. Is aggressive treatment of traumatic brain injury cost-effective?</description>
     </item>
     <item>
-      <title>The Error Rate of Algorithm Analyses</title>
-      <link>https://gwern.net/doc/cs/algorithm/2025-bernstein.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/cs/algorithm/2025-bernstein.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Bernstein 2025. The error rate of algorithm analyses</description>
+      <title>A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook [White Paper]</title>
+      <link>https://www.kellogg.northwestern.edu/faculty/gordon_b/files/kellogg_fb_whitepaper.pdf</link>
+      <guid isPermaLink="true">https://www.kellogg.northwestern.edu/faculty/gordon_b/files/kellogg_fb_whitepaper.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Gordon ⁠et ⁠al ⁠2016. A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook [white paper]</description>
     </item>
     <item>
-      <title>Noise, Cognitive Function, and Worker Productivity</title>
-      <link>https://gwern.net/doc/economics/2021-dean.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/economics/2021-dean.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Dean 2021</description>
+      <title>The Social and Scientific Temporal Correlates of Genotypic Intelligence and the Flynn Effect</title>
+      <link>https://gwern.net/doc/algernon/2012-woodley.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/algernon/2012-woodley.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Woodley 2012. The social and scientific temporal correlates of genotypic intelligence and the Flynn effect</description>
     </item>
     <item>
-      <title>Nexus Tax Laws and Economies of Density in E-Commerce: A Study of Amazon’s Fulfillment Center Network</title>
-      <link>https://gwern.net/doc/economics/2023-houde.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/economics/2023-houde.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Houde ⁠et ⁠al ⁠2023</description>
+      <title>Anime: Overview; ‘As You Are, As You Were, As I Want You To Be’; Future Trend⁠ ⁠/ Collection⁠ ⁠/ Bio</title>
+      <link>https://gwern.net/doc/anime/eva/1999-japanedge-childrenmiyazakicocacola.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/1999-japanedge-childrenmiyazakicocacola.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Horn 1999</description>
     </item>
     <item>
-      <title>Negative Externalities of Temporary Reductions in Cognition: Evidence from Particulate Matter Pollution and Fatal Car Crashes</title>
-      <link>https://gwern.net/doc/economics/2026-burton.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/economics/2026-burton.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Burton ⁠&amp; Roach ⁠2026. Negative externalities of temporary reductions in cognition: Evidence from particulate matter pollution and fatal car crashes</description>
+      <title>Refrain of Evangelion Booklet</title>
+      <link>https://gwern.net/doc/anime/eva/2003-refrain-evangelion-booklet.txt</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/2003-refrain-evangelion-booklet.txt</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Gainax 2003. Refrain of Evangelion booklet</description>
     </item>
     <item>
-      <title>Deadwood Labor? The Effects of Eliminating Employment Protection for Older Workers</title>
-      <link>https://gwern.net/doc/economics/2026-saez.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/economics/2026-saez.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Saez ⁠et ⁠al ⁠2026</description>
+      <title>Evangelion: From Phenomenon to Legacy</title>
+      <link>https://gwern.net/doc/anime/eva/2006-mainichitimes-phenomenon-legacy.txt</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/2006-mainichitimes-phenomenon-legacy.txt</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>News 2006. Evangelion : From Phenomenon to Legacy</description>
     </item>
     <item>
-      <title>The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States</title>
-      <link>https://gwern.net/doc/economics/2026-vivalt.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/economics/2026-vivalt.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Vivalt ⁠et ⁠al ⁠2026</description>
+      <title>Grasshopper’s Evangelion / 山岡晃の新たな終わる世界</title>
+      <link>https://gwern.net/doc/anime/eva/2011-nutt.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/2011-nutt.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Nutt 2011</description>
     </item>
     <item>
-      <title>Generative AI at Work</title>
-      <link>https://gwern.net/doc/economics/automation/2025-brynjolfsson.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/economics/automation/2025-brynjolfsson.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Brynjolfsson ⁠et ⁠al ⁠2025</description>
+      <title>Animerica Spotlight: Neon Genesis Evangelion</title>
+      <link>https://gwern.net/doc/anime/eva/end-of-evangelion/2002-animerica-endofevangelion-01.jpg</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/end-of-evangelion/2002-animerica-endofevangelion-01.jpg</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Animerica 2002a</description>
     </item>
     <item>
-      <title>Wealth and Property Taxation in the United States</title>
-      <link>https://gwern.net/doc/economics/georgism/2026-dray.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/economics/georgism/2026-dray.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Dray ⁠et ⁠al ⁠2026</description>
+      <title>The End of Evangelion, Episode 26′: ‘Blank Screen’ Note</title>
+      <link>https://gwern.net/doc/anime/eva/end-of-evangelion/eoe-bochan-magoro-ep26.txt</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/end-of-evangelion/eoe-bochan-magoro-ep26.txt</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Bochan_bird 2026. The End of Evangelion , Episode 26′: ‘Blank Screen’ Note</description>
     </item>
     <item>
-      <title>Competing for Quality: Coordination Failure in Dairy Genetics Markets</title>
-      <link>https://gwern.net/doc/genetics/selection/artificial/2026-funesleal.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/genetics/selection/artificial/2026-funesleal.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Funes-Leal ⁠&amp; Hutchins ⁠2026</description>
+      <title>Otaku Talk § Excerpts</title>
+      <link>https://gwern.net/doc/anime/eva/little-boy/2004-okada#excerpts</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/little-boy/2004-okada#excerpts</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Okada ⁠et ⁠al ⁠2005</description>
     </item>
     <item>
-      <title>Praying for Rain</title>
-      <link>https://gwern.net/doc/history/2026-espinsanchez.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/history/2026-espinsanchez.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Espín-Sánchez ⁠et ⁠al ⁠2026</description>
+      <title>Earth in My Window § Excerpts</title>
+      <link>https://gwern.net/doc/anime/eva/little-boy/2005-murakami#excerpts</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/little-boy/2005-murakami#excerpts</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Murakami 2005</description>
     </item>
     <item>
-      <title>On the Shape of the Ability-Earnings Relation</title>
-      <link>https://gwern.net/doc/iq/ses/2023-tervio.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/iq/ses/2023-tervio.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Terviö 2023</description>
+      <title>Evangelion 20th Anniversary Bombshell: Hideaki Anno Talk Show ‘Director Edition’ Report</title>
+      <link>https://gwern.net/doc/anime/eva/rebuild/2014-otakumode-hideakiannointerview.html</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/rebuild/2014-otakumode-hideakiannointerview.html</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Mode 2014. Evangelion 20 th Anniversary Bombshell: Hideaki Anno Talk Show ‘Director Edition’ Report</description>
     </item>
     <item>
-      <title>Can Cash Transfers Improve Maternal Well-Being and Family Processes among Families With Young Children? An Experimental Analysis</title>
-      <link>https://gwern.net/doc/iq/ses/2024-magnuson.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/iq/ses/2024-magnuson.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Magnuson ⁠et ⁠al ⁠2024. Can Cash Transfers Improve Maternal Well-being and Family Processes among Families with Young Children? An Experimental Analysis</description>
+      <title>The Ability to Think and Attraction</title>
+      <link>https://gwern.net/doc/anime/eva/tv/1996-evangelionoriginal3-intro.html.maff</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/tv/1996-evangelionoriginal3-intro.html.maff</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Gainax 1996</description>
     </item>
     <item>
-      <title>The Effect of Smoking Cessation on Mental Health: Evidence from a Randomized Trial</title>
-      <link>https://gwern.net/doc/nicotine/2025-meckel.html</link>
-      <guid isPermaLink="true">https://gwern.net/doc/nicotine/2025-meckel.html</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Meckel ⁠&amp; Rittenhouse ⁠2025. The effect of smoking cessation on mental health: Evidence from a randomized trial</description>
+      <title>June 1996 Newtype Interview With Hideaki Anno § Excerpts</title>
+      <link>https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview#interview</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/tv/1996-newtype-anno-interview#interview</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Anno ⁠&amp; Inoue ⁠1996. June 1996 Newtype Interview with Hideaki Anno § Excerpts</description>
     </item>
     <item>
-      <title>Persistence in Policy: Evidence from Close Votes</title>
-      <link>https://gwern.net/doc/politics/2024-freitasgroff.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/politics/2024-freitasgroff.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Freitas-Groff 2024</description>
+      <title>Protoculture Addicts #41 Editorial</title>
+      <link>https://gwern.net/doc/anime/eva/tv/1996-protocultureaddicts-41-editorial.html</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/tv/1996-protocultureaddicts-41-editorial.html</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Pelletier 1996. Protoculture Addicts #41 editorial</description>
     </item>
     <item>
-      <title>Charismatic Leaders and Democratic Backsliding</title>
-      <link>https://gwern.net/doc/politics/2025-hollyer.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/politics/2025-hollyer.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Hollyer ⁠et ⁠al ⁠2025</description>
+      <title>Protoculture Addicts #42 Editorial</title>
+      <link>https://gwern.net/doc/anime/eva/tv/1996-protocultureaddicts-42-editorial.txt</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/tv/1996-protocultureaddicts-42-editorial.txt</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Pelletier 1996. Protoculture Addicts #42 editorial</description>
     </item>
     <item>
-      <title>Zero-Sum Thinking and the Roots of US Political Differences</title>
-      <link>https://gwern.net/doc/politics/2026-chinoy.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/politics/2026-chinoy.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Chinoy ⁠et ⁠al ⁠2026</description>
+      <title>May 1997 AnimeLand Interview With Hideaki Anno (English) § Interview</title>
+      <link>https://gwern.net/doc/anime/eva/tv/1997-anno-english#interview</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/eva/tv/1997-anno-english#interview</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Anno 1996. May 1997 AnimeLand Interview with Hideaki Anno (English) § Interview</description>
     </item>
     <item>
-      <title>Voicing Disagreement in Science: Missing Women</title>
-      <link>https://gwern.net/doc/science/2023-klinowski.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/science/2023-klinowski.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Klinowski 2023</description>
+      <title>Anecdotes from Mr. Hiroyuki Yamaga</title>
+      <link>https://gwern.net/doc/anime/gainax/1998-protocultureaddicts-50-anecdotes-yamaga.txt</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/gainax/1998-protocultureaddicts-50-anecdotes-yamaga.txt</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Yamaga 1998</description>
     </item>
     <item>
-      <title>The Long-Run Impacts of a Universal Child Care Program</title>
-      <link>https://gwern.net/doc/sociology/2019-baker.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/sociology/2019-baker.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Baker ⁠et ⁠al ⁠2019</description>
+      <title>Special Talk: Yutaka Izubuchi × Hideaki Anno § Excerpts</title>
+      <link>https://gwern.net/doc/anime/hideaki-anno/2003-rahxephoncomplete-anno-izubuchi#excerpts</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/hideaki-anno/2003-rahxephoncomplete-anno-izubuchi#excerpts</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Anno ⁠&amp; Izubuchi ⁠2003</description>
     </item>
     <item>
-      <title>Measuring the Welfare Effects of Shame and Pride</title>
-      <link>https://gwern.net/doc/sociology/2022-butera.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/sociology/2022-butera.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Butera ⁠et ⁠al ⁠2022</description>
+      <title>Hideaki Anno Personal Biography</title>
+      <link>https://gwern.net/doc/anime/hideaki-anno/2011-studiokhara-hideakiannopersonalbiography.html</link>
+      <guid isPermaLink="true">https://gwern.net/doc/anime/hideaki-anno/2011-studiokhara-hideakiannopersonalbiography.html</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Khara 2011</description>
     </item>
     <item>
-      <title>When Product Markets Become Collective Traps: The Case of Social Media</title>
-      <link>https://gwern.net/doc/sociology/technology/2025-bursztyn.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/sociology/technology/2025-bursztyn.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Bursztyn ⁠et ⁠al ⁠2025</description>
+      <title>Improvement in Working Memory Is Not Related to Increased Intelligence Scores</title>
+      <link>https://gwern.net/doc/dual-n-back/2010-colom.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/dual-n-back/2010-colom.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Colom ⁠et ⁠al ⁠2010. Improvement in working memory is not related to increased intelligence scores</description>
     </item>
     <item>
-      <title>Influencer Dynamics</title>
-      <link>https://gwern.net/doc/sociology/technology/parasocial/2026-smith.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/sociology/technology/parasocial/2026-smith.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Smith 2026</description>
+      <title>The Relationship between n-Back Performance and Matrix Reasoning—Implications for Training and Transfer</title>
+      <link>https://gwern.net/doc/dual-n-back/2010-jaeggi.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/dual-n-back/2010-jaeggi.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Jaeggi ⁠et ⁠al ⁠2010. The relationship between n -back performance and matrix reasoning—implications for training and transfer</description>
     </item>
     <item>
-      <title>Bracket Stamina: Inferring the Intent of Other Agents in a Multiplayer Kelly Coin Flip Game</title>
-      <link>https://gwern.net/doc/statistics/decision/2023-banatt.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/statistics/decision/2023-banatt.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Banatt ⁠&amp; LaFortune ⁠2023</description>
+      <title>The Impact of Working Memory Training in Young People With Social, Emotional and Behavioral Difficulties</title>
+      <link>https://gwern.net/doc/dual-n-back/2011-roughan.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/dual-n-back/2011-roughan.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Roughan ⁠&amp; Hadwin ⁠2011. The impact of working memory training in young people with social, emotional and behavioral difficulties</description>
     </item>
     <item>
-      <title>Accurate Estimation of Small Effects: Illustration Through Air Pollution and Health</title>
-      <link>https://gwern.net/doc/statistics/power-analysis/2026-bagilet.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/statistics/power-analysis/2026-bagilet.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Bagilet 2026</description>
+      <title>Working Memory Training Does Not Improve Intelligence in Healthy Young Adults</title>
+      <link>https://gwern.net/doc/dual-n-back/2012-chooi.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/dual-n-back/2012-chooi.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Chooi ⁠&amp; Thompson ⁠2012. Working memory training does not improve intelligence in healthy young adults</description>
     </item>
     <item>
-      <title>The Three-Body Problem Is Computationally Hard</title>
-      <link>https://arxiv.org/abs/2612.22767</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.22767</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Doron-Arad ⁠&amp; Mossel ⁠2026. The Three-Body Problem is Computationally Hard</description>
-    </item>
-    <item>
-      <title>Hamiltonian Systems As Machines Over the Reals</title>
-      <link>https://u.cs.biu.ac.il/~schiff/Papers/prepap9.pdf</link>
-      <guid isPermaLink="true">https://u.cs.biu.ac.il/~schiff/Papers/prepap9.pdf</guid>
-      <pubDate>Sun, 20 Dec 2026 21:47:59 GMT</pubDate>
-      <description>Schiff 1995. Hamiltonian Systems as Machines Over the Reals</description>
-    </item>
-    <item>
-      <title>Fastest Known Bacterium Powers Emergent Collective Motility With Internal Respiratory Membranes</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.11.30.770408.full</link>
-      <guid isPermaLink="true">https://www.biorxiv.org/content/10.64898/2026.11.30.770408.full</guid>
-      <pubDate>Sat, 19 Dec 2026 21:31:54 GMT</pubDate>
-      <description>Schaible ⁠et ⁠al ⁠2026. Fastest known bacterium powers emergent collective motility with internal respiratory membranes</description>
-    </item>
-    <item>
-      <title>Data-Driven Fluid Simulations Using Regression Forests</title>
-      <link>https://gwern.net/doc/ai/2015-ladicky.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/ai/2015-ladicky.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Ladický ⁠et ⁠al ⁠2015. Data-driven Fluid Simulations using Regression Forests</description>
-    </item>
-    <item>
-      <title>Inspecting Prediction Confidence for Detecting Black-Box Backdoor Attacks</title>
-      <link>https://gwern.net/doc/ai/nn/adversarial/2024-wang-4.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/ai/nn/adversarial/2024-wang-4.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Wang ⁠et ⁠al ⁠2024d</description>
-    </item>
-    <item>
-      <title>Your Prompt Is My Command: On Assessing the Human-Centered Generality of Multimodal Models</title>
-      <link>https://gwern.net/doc/ai/nn/transformer/gpt/2023-schellaert.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/ai/nn/transformer/gpt/2023-schellaert.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Schellaert ⁠et ⁠al ⁠2023. Your Prompt is My Command: On Assessing the Human-Centered Generality of Multimodal Models</description>
-    </item>
-    <item>
-      <title>Bioinspired, Ingestible Electroceutical Capsules for Hunger-Regulating Hormone Modulation</title>
-      <link>https://gwern.net/doc/biology/2023-ramadi.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/biology/2023-ramadi.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Ramadi ⁠et ⁠al ⁠2023. Bioinspired, ingestible electroceutical capsules for hunger-regulating hormone modulation</description>
-    </item>
-    <item>
-      <title>Early Warning Signals for Predicting Cryptomarket Vendor Success Using Dark Net Forum Networks</title>
-      <link>https://gwern.net/doc/darknet-market/2024-boekhout.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/darknet-market/2024-boekhout.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Boekhout ⁠et ⁠al ⁠2024. Early warning signals for predicting cryptomarket vendor success using dark net forum networks</description>
-    </item>
-    <item>
-      <title>Pattern of Near Transfer Effects Following Working Memory Training With a Dual N-Back Task</title>
-      <link>https://gwern.net/doc/dual-n-back/2017-soveri-2.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/dual-n-back/2017-soveri-2.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Soveri ⁠et ⁠al ⁠2017b. Pattern of Near Transfer Effects Following Working Memory Training With a Dual N -Back Task</description>
-    </item>
-    <item>
-      <title>On the Origin of Utility, Weighting, and Discounting Functions: How They Get Their Shapes and How to Change Their Shapes</title>
-      <link>https://gwern.net/doc/economics/2015-stewart.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/economics/2015-stewart.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Stewart ⁠et ⁠al ⁠2015</description>
-    </item>
-    <item>
-      <title>A Genomic Analysis of Mouse Models of Breast Cancer Reveals Molecular Features of Mouse Models and Relationships to Human Breast Cancer</title>
-      <link>https://gwern.net/doc/genetics/2014-hollern.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/genetics/2014-hollern.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Hollern ⁠&amp; Andrechek ⁠2014. A genomic analysis of mouse models of breast cancer reveals molecular features of mouse models and relationships to human breast cancer</description>
-    </item>
-    <item>
-      <title>A Meta-Analysis of Estimated Genetic and Environmental Effects on Smoking Behavior in Male and Female Adult Twins</title>
-      <link>https://gwern.net/doc/genetics/heritable/2003-li-2.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/genetics/heritable/2003-li-2.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Li ⁠et ⁠al ⁠2003b. A meta-analysis of estimated genetic and environmental effects on smoking behavior in male and female adult twins</description>
-    </item>
-    <item>
-      <title>Widespread Covariation of Early Environmental Exposures and Trait-Associated Polygenic Variation</title>
-      <link>https://gwern.net/doc/genetics/heritable/correlation/2017-krapohl.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/genetics/heritable/correlation/2017-krapohl.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Krapohl ⁠et ⁠al ⁠2017. Widespread covariation of early environmental exposures and trait-associated polygenic variation</description>
-    </item>
-    <item>
-      <title>Open-Pollinated versus Hybrid Maize Cultivars</title>
-      <link>https://gwern.net/doc/genetics/selection/artificial/2011-kutka.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/genetics/selection/artificial/2011-kutka.pdf</guid>
-      <pubDate>Fri, 18 Dec 2026 13:05:11 GMT</pubDate>
-      <description>Kutka 2011</description>
-    </item>
-    <item>
-      <title>The Largest MIDI Collection on the Internet: 130,000 Pop⁠ ⁠/ Rock⁠ ⁠/ Classical⁠ ⁠/ Videogame⁠ ⁠/ EDM MIDI Files</title>
-      <link>https://gwern.net/doc/ai/music/2015-06-19-midiman-130000poprockclassicalvideogameedmmidiarchive.tar.xz</link>
-      <guid isPermaLink="true">https://gwern.net/doc/ai/music/2015-06-19-midiman-130000poprockclassicalvideogameedmmidiarchive.tar.xz</guid>
-      <pubDate>Fri, 19 Jun 2015 00:00:00 GMT</pubDate>
-      <description>midi_man 2015</description>
+      <title>Adaptive n-Back Training Does Not Improve Fluid Intelligence at the Construct Level: Gains on Individual Tests Suggest That Training May Enhance Visuospatial Processing</title>
+      <link>https://gwern.net/doc/dual-n-back/2013-colom.pdf</link>
+      <guid isPermaLink="true">https://gwern.net/doc/dual-n-back/2013-colom.pdf</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Colom ⁠et ⁠al ⁠2013. Adaptive n -back training does not improve fluid intelligence at the construct level: Gains on individual tests suggest that training may enhance visuospatial processing</description>
     </item>
   </channel>
 </rss>

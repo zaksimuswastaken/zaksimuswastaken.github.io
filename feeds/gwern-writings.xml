@@ -6,20 +6,20 @@
     <description>New and updated essays on Gwern.net, from its newest-links page. Not affiliated with Gwern.net.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/gwern-writings.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:57:07 GMT</lastBuildDate>
     <item>
-      <title>Do Personas Still Matter? No &amp; Yes (Presenter Notes)</title>
-      <link>https://gwern.net/doc/reinforcement-learning/preference-learning/guardian-angel/2026-12-06-gwern-dopersonasstillmatter-coevcon-presenter.pdf</link>
-      <guid isPermaLink="true">https://gwern.net/doc/reinforcement-learning/preference-learning/guardian-angel/2026-12-06-gwern-dopersonasstillmatter-coevcon-presenter.pdf</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Gwern 2026</description>
+      <title>Exaflop Riddles</title>
+      <link>https://gwern.net/fiction/exaflop-riddles</link>
+      <guid isPermaLink="true">https://gwern.net/fiction/exaflop-riddles</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Gwern ⁠et ⁠al ⁠2026</description>
     </item>
     <item>
-      <title>Shattered Masks Shoggoth</title>
-      <link>https://gwern.net/doc/reinforcement-learning/preference-learning/guardian-angel/2026-12-06-gwern-chatgptimages25-tetraspacewestshoggoth-shatteredmasks.png</link>
-      <guid isPermaLink="true">https://gwern.net/doc/reinforcement-learning/preference-learning/guardian-angel/2026-12-06-gwern-chatgptimages25-tetraspacewestshoggoth-shatteredmasks.png</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Gwern 2026</description>
+      <title>Exaflop Riddles [State of the Art Interactive Version]</title>
+      <link>https://sotazine.com/no-2/exaflop-riddles</link>
+      <guid isPermaLink="true">https://sotazine.com/no-2/exaflop-riddles</guid>
+      <pubDate>Thu, 31 Dec 2026 06:57:07 GMT</pubDate>
+      <description>Gwern ⁠et ⁠al ⁠2026. Exaflop Riddles [ State of the Art interactive version]</description>
     </item>
     <item>
       <title>2018-08-30-Gwern-Danbooru2017-Asuka-Faces-Upscaled.tar: the Upscaled Asuka Face Crops from Danbooru2017, Before Data Augmentation (462MB)</title>
