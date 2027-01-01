@@ -6,7 +6,14 @@
     <description>Only the monthly Quality Contributions Report posts from The Motte. Not affiliated with The Motte.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/motte-quality-contributions.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:54:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:35:44 GMT</lastBuildDate>
+    <item>
+      <title>Quality Contributions Report for December 2026</title>
+      <link>https://www.themotte.org/post/4251/quality-contributions-report-for-december-2026</link>
+      <guid isPermaLink="true">https://www.themotte.org/post/4251/quality-contributions-report-for-december-2026</guid>
+      <pubDate>Fri, 01 Jan 2027 13:35:44 GMT</pubDate>
+      <description>The Motte's monthly roundup of comments its users and moderators flagged as quality contributions.</description>
+    </item>
     <item>
       <title>Quality Contributions Report for November 2026</title>
       <link>https://www.themotte.org/post/4173/quality-contributions-report-for-november-2026</link>
@@ -166,13 +173,6 @@
       <link>https://www.themotte.org/post/1671/quality-contributions-report-for-january-2025</link>
       <guid isPermaLink="true">https://www.themotte.org/post/1671/quality-contributions-report-for-january-2025</guid>
       <pubDate>Sun, 02 Feb 2025 03:26:47 GMT</pubDate>
-      <description>The Motte's monthly roundup of comments its users and moderators flagged as quality contributions.</description>
-    </item>
-    <item>
-      <title>Quality Contributions Report for December 2024</title>
-      <link>https://www.themotte.org/post/1348/quality-contributions-report-for-december-2024</link>
-      <guid isPermaLink="true">https://www.themotte.org/post/1348/quality-contributions-report-for-december-2024</guid>
-      <pubDate>Wed, 01 Jan 2025 12:58:17 GMT</pubDate>
       <description>The Motte's monthly roundup of comments its users and moderators flagged as quality contributions.</description>
     </item>
   </channel>
