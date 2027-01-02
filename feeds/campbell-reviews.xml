@@ -3,7 +3,7 @@
   <channel>
     <title>Campbell Systematic Reviews (PubMed)</title>
     <link>https://pubmed.ncbi.nlm.nih.gov/?term=%22Campbell+Syst+Rev%22%5Bjour%5D+NOT+protocol%5Bti%5D&amp;sort=date</link>
-    <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
+    <description>Newest results of a saved PubMed search, dated by when each first appeared in the search. Unofficial; not affiliated with NCBI.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/campbell-reviews.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <lastBuildDate>Sat, 19 Dec 2026 05:43:00 GMT</lastBuildDate>

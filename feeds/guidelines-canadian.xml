@@ -3,7 +3,7 @@
   <channel>
     <title>Guidelines: Canadian (PubMed)</title>
     <link>https://pubmed.ncbi.nlm.nih.gov/?term=%28%28practice+guideline%5Bpt%5D+OR+%22practice+guideline%22%5Bti%5D+OR+%22practice+guidelines%22%5Bti%5D+OR+%22Canadian+guideline%22%5Bti%5D+OR+%22Canadian+guidelines%22%5Bti%5D%29+AND+%28Canada%5Bti%5D+OR+Canadian%5Bti%5D+OR+%28%22CMAJ%22%5Bjour%5D+OR+%22Can+Commun+Dis+Rep%22%5Bjour%5D+OR+%22Can+J+Cardiol%22%5Bjour%5D+OR+%22Can+J+Diabetes%22%5Bjour%5D+OR+%22J+Obstet+Gynaecol+Can%22%5Bjour%5D+OR+%22Can+J+Psychiatry%22%5Bjour%5D+OR+%22Can+Fam+Physician%22%5Bjour%5D+OR+%22Can+J+Hosp+Pharm%22%5Bjour%5D+OR+%22J+Assoc+Med+Microbiol+Infect+Dis+Can%22%5Bjour%5D%29%29%29+OR+%28%22Can+Commun+Dis+Rep%22%5Bjour%5D+AND+%28NACI%5Bti%5D+OR+%22National+Advisory+Committee+on+Immunization%22%5Bti%5D+OR+guideline%5Bti%5D+OR+guidance%5Bti%5D+OR+recommendations%5Bti%5D%29%29+OR+%28%28%22Can+Pharm+J+%28Ott%29%22%5Bjour%5D+OR+%22Paediatr+Child+Health%22%5Bjour%5D%29+AND+%28practice+guideline%5Bpt%5D+OR+guideline%5Bti%5D+OR+guidelines%5Bti%5D+OR+guidance%5Bti%5D%29%29&amp;sort=date</link>
-    <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
+    <description>Newest results of a saved PubMed search, dated by when each first appeared in the search. Unofficial; not affiliated with NCBI.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/guidelines-canadian.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <lastBuildDate>Thu, 31 Dec 2026 06:16:00 GMT</lastBuildDate>

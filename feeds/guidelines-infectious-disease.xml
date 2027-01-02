@@ -3,7 +3,7 @@
   <channel>
     <title>Guidelines: infectious disease (PubMed)</title>
     <link>https://pubmed.ncbi.nlm.nih.gov/?term=%28practice+guideline%5Bpt%5D+OR+%28%28guideline%5Bti%5D+OR+guidelines%5Bti%5D+OR+guidance%5Bti%5D%29+NOT+%28comment%5Bpt%5D+OR+editorial%5Bpt%5D+OR+letter%5Bpt%5D%29%29%29+AND+%28%22Clin+Infect+Dis%22%5Bjour%5D+OR+%22Infect+Control+Hosp+Epidemiol%22%5Bjour%5D+OR+%22Clin+Microbiol+Infect%22%5Bjour%5D%29&amp;sort=date</link>
-    <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
+    <description>Newest results of a saved PubMed search, dated by when each first appeared in the search. Unofficial; not affiliated with NCBI.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/guidelines-infectious-disease.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <lastBuildDate>Mon, 14 Dec 2026 19:16:00 GMT</lastBuildDate>

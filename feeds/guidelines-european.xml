@@ -3,7 +3,7 @@
   <channel>
     <title>Guidelines: European societies (PubMed)</title>
     <link>https://pubmed.ncbi.nlm.nih.gov/?term=%28%28practice+guideline%5Bpt%5D+OR+%28%28guideline%5Bti%5D+OR+guidelines%5Bti%5D%29+NOT+%28comment%5Bpt%5D+OR+editorial%5Bpt%5D+OR+letter%5Bpt%5D%29%29%29+AND+%28%22BMJ%22%5Bjour%5D+OR+%22Eur+Heart+J%22%5Bjour%5D+OR+%22Eur+Respir+J%22%5Bjour%5D+OR+%22Diabetologia%22%5Bjour%5D+OR+%22J+Hepatol%22%5Bjour%5D+OR+%22Intensive+Care+Med%22%5Bjour%5D+OR+%22J+Antimicrob+Chemother%22%5Bjour%5D+OR+%22Ann+Rheum+Dis%22%5Bjour%5D+OR+%22Gut%22%5Bjour%5D%29%29+OR+%28%22Ann+Rheum+Dis%22%5Bjour%5D+AND+EULAR%5Bti%5D+AND+recommendations%5Bti%5D%29&amp;sort=date</link>
-    <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
+    <description>Newest results of a saved PubMed search, dated by when each first appeared in the search. Unofficial; not affiliated with NCBI.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/guidelines-european.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <lastBuildDate>Thu, 31 Dec 2026 01:32:00 GMT</lastBuildDate>

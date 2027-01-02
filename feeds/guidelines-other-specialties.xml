@@ -3,7 +3,7 @@
   <channel>
     <title>Guidelines: other specialties (PubMed)</title>
     <link>https://pubmed.ncbi.nlm.nih.gov/?term=%28%28practice+guideline%5Bpt%5D+OR+%28%28%22practice+guideline%22%5Bti%5D+OR+%22practice+guidelines%22%5Bti%5D+OR+%22clinical+guideline%22%5Bti%5D%29+NOT+%28comment%5Bpt%5D+OR+editorial%5Bpt%5D+OR+letter%5Bpt%5D%29%29%29+AND+%28%22Kidney+Int%22%5Bjour%5D+OR+%22Blood+Adv%22%5Bjour%5D+OR+%22Am+J+Respir+Crit+Care+Med%22%5Bjour%5D+OR+%22Crit+Care+Med%22%5Bjour%5D+OR+%22Gastroenterology%22%5Bjour%5D+OR+%22Am+J+Gastroenterol%22%5Bjour%5D+OR+%22J+Clin+Endocrinol+Metab%22%5Bjour%5D+OR+%22Arthritis+Rheumatol%22%5Bjour%5D+OR+%22Neurology%22%5Bjour%5D+OR+%22Am+J+Psychiatry%22%5Bjour%5D+OR+%22Pediatrics%22%5Bjour%5D+OR+%22Obstet+Gynecol%22%5Bjour%5D+OR+%22Ann+Intern+Med%22%5Bjour%5D+OR+%22Am+J+Health+Syst+Pharm%22%5Bjour%5D+OR+%22J+Clin+Oncol%22%5Bjour%5D%29%29+OR+%28%28guideline%5Bti%5D+AND+%28%22J+Clin+Oncol%22%5Bjour%5D+OR+%22Blood+Adv%22%5Bjour%5D+OR+%22Crit+Care+Med%22%5Bjour%5D%29%29+NOT+%28comment%5Bpt%5D+OR+editorial%5Bpt%5D+OR+letter%5Bpt%5D%29%29+OR+%28%28guidelines%5Bti%5D+AND+%22Crit+Care+Med%22%5Bjour%5D%29+NOT+%28comment%5Bpt%5D+OR+editorial%5Bpt%5D+OR+letter%5Bpt%5D%29%29&amp;sort=date</link>
-    <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
+    <description>Newest results of a saved PubMed search, dated by when each first appeared in the search. Unofficial; not affiliated with NCBI.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/guidelines-other-specialties.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <lastBuildDate>Wed, 30 Dec 2026 04:13:00 GMT</lastBuildDate>

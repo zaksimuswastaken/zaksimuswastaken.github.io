@@ -2,8 +2,8 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>BMJ: trials, reviews and guidelines (PubMed)</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/?term=%22BMJ%22%5Bjour%5D+AND+%28Randomized+Controlled+Trial%5Bpt%5D+OR+Systematic+Review%5Bpt%5D+OR+Meta-Analysis%5Bpt%5D+OR+Practice+Guideline%5Bpt%5D%29&amp;sort=date</link>
-    <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
+    <link>https://pubmed.ncbi.nlm.nih.gov/?term=%22BMJ%22%5Bjour%5D+AND+%28%28Randomized+Controlled+Trial%5Bpt%5D+OR+Systematic+Review%5Bpt%5D+OR+Meta-Analysis%5Bpt%5D+OR+Practice+Guideline%5Bpt%5D+OR+randomized%5Bti%5D+OR+randomised%5Bti%5D+OR+trial%5Bti%5D+OR+%22systematic+review%22%5Bti%5D+OR+meta-analysis%5Bti%5D+OR+guideline%5Bti%5D+OR+guidelines%5Bti%5D%29+NOT+%28comment%5Bpt%5D+OR+editorial%5Bpt%5D+OR+letter%5Bpt%5D%29+NOT+%28%22published+erratum%22%5Bpt%5D+OR+news%5Bpt%5D%29%29&amp;sort=date</link>
+    <description>Newest results of a saved PubMed search, dated by when each first appeared in the search. Unofficial; not affiliated with NCBI.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/trials-bmj.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <lastBuildDate>Mon, 14 Dec 2026 21:03:00 GMT</lastBuildDate>
@@ -15,11 +15,60 @@
       <description>Laska A et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Dec 14. &lt;a href="https://doi.org/10.1136/bmj-2026-101491"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; BMJ. 2026 Dec 15;395:e101752. doi: 10.1136/bmj-2026-101752.</description>
     </item>
     <item>
+      <title>The randomised controlled trail: exploratory study of an emerging clinical trial variant of unknown virulence.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43160832/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43160832/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:53:00 GMT</pubDate>
+      <description>Bolland MJ et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Dec 9. &lt;a href="https://doi.org/10.1136/bmj-2026-101346"&gt;Full article&lt;/a&gt; · PMC13849420: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13849420/"&gt;free full text&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Randox rolls out controversial Galleri cancer test despite failure in NHS trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43160807/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43160807/</guid>
+      <pubDate>Wed, 09 Dec 2026 20:52:00 GMT</pubDate>
+      <description>Mahase E &lt;i&gt;BMJ&lt;/i&gt;, 2026 Dec 9. &lt;a href="https://doi.org/10.1136/bmj-2026-101713"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Transparent reporting of time-to-event outcomes in meta-analyses of randomised trials: META-TTE statement.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43154617/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43154617/</guid>
+      <pubDate>Tue, 08 Dec 2026 20:42:00 GMT</pubDate>
+      <description>Goldkuhle M et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Dec 8. &lt;a href="https://doi.org/10.1136/bmj-2026-101490"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Rethinking trial design to evaluate digital interventions for multimorbidity.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43132491/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43132491/</guid>
+      <pubDate>Thu, 03 Dec 2026 21:03:00 GMT</pubDate>
+      <description>Gray LJ et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Dec 3. &lt;a href="https://doi.org/10.1136/bmj-2026-101405"&gt;Full article&lt;/a&gt; · PMC13827168: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13827168/"&gt;free full text&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Incorporating standardised data on multimorbidity into clinical trial reporting for digital and other healthcare interventions.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43132486/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43132486/</guid>
+      <pubDate>Thu, 03 Dec 2026 21:03:00 GMT</pubDate>
+      <description>Hanlon P et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Dec 3. &lt;a href="https://doi.org/10.1136/bmj-2026-101350"&gt;Full article&lt;/a&gt; · PMC13827163: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13827163/"&gt;free full text&lt;/a&gt;</description>
+    </item>
+    <item>
       <title>Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43126528/</link>
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43126528/</guid>
       <pubDate>Wed, 02 Dec 2026 20:54:00 GMT</pubDate>
       <description>Nes BM et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Dec 2. &lt;a href="https://doi.org/10.1136/bmj-2026-091648"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Lucy Letby case: Key medical witness was barred from treating patients during trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43072854/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43072854/</guid>
+      <pubDate>Mon, 23 Nov 2026 20:53:00 GMT</pubDate>
+      <description>Dyer C &lt;i&gt;BMJ&lt;/i&gt;, 2026 Nov 23. &lt;a href="https://doi.org/10.1136/bmj-2026-101553"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>World's largest AI assisted breast screening trial begins in England.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43072851/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43072851/</guid>
+      <pubDate>Mon, 23 Nov 2026 20:53:00 GMT</pubDate>
+      <description>Furneaux R &lt;i&gt;BMJ&lt;/i&gt;, 2026 Nov 23. &lt;a href="https://doi.org/10.1136/bmj-2026-101564"&gt;Full article&lt;/a&gt;</description>
     </item>
     <item>
       <title>Physical activity coaching and text messaging for adults with mobility limitations (ComeBACK): hybrid type 1 effectiveness implementation randomised controlled trial.</title>
@@ -78,11 +127,32 @@
       <description>Malliaras P et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Oct 28. &lt;a href="https://doi.org/10.1136/bmj-2026-100807"&gt;Full article&lt;/a&gt;</description>
     </item>
     <item>
+      <title>Ebola: First people vaccinated in phase 2/3 Bundibugyo jab trial as health worker killed.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42946374/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42946374/</guid>
+      <pubDate>Tue, 27 Oct 2026 20:43:00 GMT</pubDate>
+      <description>Baraniuk C &lt;i&gt;BMJ&lt;/i&gt;, 2026 Oct 27. &lt;a href="https://doi.org/10.1136/bmj-2026-101250"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
       <title>Comparative effectiveness of three splints for rehabilitation after finger flexor tendon repair (FIRST): randomised controlled trial.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/42946338/</link>
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42946338/</guid>
       <pubDate>Tue, 27 Oct 2026 20:43:00 GMT</pubDate>
       <description>Bamford E et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Oct 27. &lt;a href="https://doi.org/10.1136/bmj-2026-100953"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Guinea-Bissau hepatitis B trial: controversial study cancelled after police raid researchers' offices.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42914150/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42914150/</guid>
+      <pubDate>Fri, 23 Oct 2026 18:09:00 GMT</pubDate>
+      <description>Liang L &lt;i&gt;BMJ&lt;/i&gt;, 2026 Oct 22. &lt;a href="https://doi.org/10.1136/bmj-2026-101216"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>AD-Smart: Alzheimer's trial will test diabetes and ADHD drugs on patients.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42914149/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42914149/</guid>
+      <pubDate>Fri, 23 Oct 2026 18:09:00 GMT</pubDate>
+      <description>Iacobucci G &lt;i&gt;BMJ&lt;/i&gt;, 2026 Oct 22. &lt;a href="https://doi.org/10.1136/bmj-2026-101219"&gt;Full article&lt;/a&gt;</description>
     </item>
     <item>
       <title>Acetic acid chromoendoscopy for detection of neoplastic Barrett's oesophagus: stepped wedge cluster randomised controlled trial (ACID-trial).</title>
@@ -92,11 +162,74 @@
       <description>Beaufort IN et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Oct 21. &lt;a href="https://doi.org/10.1136/bmj-2026-100872"&gt;Full article&lt;/a&gt;</description>
     </item>
     <item>
+      <title>GLP-1s and criminality: US trial will test whether semaglutide can fight crime.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42901618/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42901618/</guid>
+      <pubDate>Tue, 20 Oct 2026 20:54:00 GMT</pubDate>
+      <description>Taylor L &lt;i&gt;BMJ&lt;/i&gt;, 2026 Oct 20. &lt;a href="https://doi.org/10.1136/bmj-2026-101197"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Effectiveness of a structured template to improve completeness of reporting randomised trial protocols: randomised controlled trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42901609/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42901609/</guid>
+      <pubDate>Tue, 20 Oct 2026 20:54:00 GMT</pubDate>
+      <description>Blanco D et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Oct 20. &lt;a href="https://doi.org/10.1136/bmj-2026-100917"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Hepatitis B Guinea-Bissau trial: Researchers behind controversial study weigh in as confusion reigns over its fate.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42887903/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42887903/</guid>
+      <pubDate>Fri, 16 Oct 2026 20:44:00 GMT</pubDate>
+      <description>Liang L et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Oct 16. &lt;a href="https://doi.org/10.1136/bmj-2026-101164"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
       <title>Reporting completeness of clinical trials evaluating large language model interventions in medicine: systematic review.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/42869550/</link>
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42869550/</guid>
       <pubDate>Tue, 13 Oct 2026 21:11:00 GMT</pubDate>
       <description>Chen D et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Oct 13. &lt;a href="https://doi.org/10.1136/bmj-2026-100855"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Retatrutide trial: Triple action jab can cause weight loss of up to 25%, results suggest.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42823062/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42823062/</guid>
+      <pubDate>Thu, 01 Oct 2026 21:03:00 GMT</pubDate>
+      <description>Wise J &lt;i&gt;BMJ&lt;/i&gt;, 2026 Oct 1. &lt;a href="https://doi.org/10.1136/bmj-2026-101016"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Early national comparison of robotic versus conventional knee replacements for arthritis using National Joint Registry data: target trial emulation study.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42815981/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42815981/</guid>
+      <pubDate>Wed, 30 Sep 2026 20:53:00 GMT</pubDate>
+      <description>Mohammad HR et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Sep 30. &lt;a href="https://doi.org/10.1136/bmj-2026-100691"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Early national comparison of robotic versus conventional hip replacements for arthritis using National Joint Registry data: target trial emulation study.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42815970/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42815970/</guid>
+      <pubDate>Wed, 30 Sep 2026 20:52:00 GMT</pubDate>
+      <description>Mohammad HR et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Sep 30. &lt;a href="https://doi.org/10.1136/bmj-2026-100709"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Galleri cancer test fails to meet main aim in NHS trial, but FDA still endorses it.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42790956/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42790956/</guid>
+      <pubDate>Fri, 25 Sep 2026 20:54:00 GMT</pubDate>
+      <description>Mahase E &lt;i&gt;BMJ&lt;/i&gt;, 2026 Sep 25. &lt;a href="https://doi.org/10.1136/bmj-2026-100975"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>INSPECT-SR tool for assessing trustworthiness of randomised controlled trials.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42785807/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42785807/</guid>
+      <pubDate>Thu, 24 Sep 2026 20:44:00 GMT</pubDate>
+      <description>Wilkinson J et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Sep 24. &lt;a href="https://doi.org/10.1136/bmj-2026-100611"&gt;Full article&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; BMJ. 2026 Dec 14;395:e101727. doi: 10.1136/bmj-2026-101727.</description>
+    </item>
+    <item>
+      <title>Renal outcomes in people with type 2 diabetes with and without albuminuria treated with SGLT-2 inhibitors and GLP-1 receptor agonists: target trial emulation.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42778221/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42778221/</guid>
+      <pubDate>Wed, 23 Sep 2026 20:44:00 GMT</pubDate>
+      <description>Turchin A et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Sep 16. &lt;a href="https://doi.org/10.1136/bmj-2026-100574"&gt;Full article&lt;/a&gt;</description>
     </item>
     <item>
       <title>QTc changes and early major adverse cardiovascular events associated with antidepressant treatment for major depressive disorder in adults: individual participant data network meta-regression of double blind randomised trials.</title>
@@ -106,11 +239,39 @@
       <description>Ostinelli EG et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Sep 23. &lt;a href="https://doi.org/10.1136/bmj-2026-100600"&gt;Full article&lt;/a&gt;</description>
     </item>
     <item>
+      <title>Survival benefit of deceased donor kidney transplantation versus continued dialysis: international target trial emulation.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42759976/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42759976/</guid>
+      <pubDate>Fri, 18 Sep 2026 20:43:00 GMT</pubDate>
+      <description>Hellemans R et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Sep 18. &lt;a href="https://doi.org/10.1136/bmj-2026-100624"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Alzheimer's prevention drug trial: is a "statin for the brain" on the horizon?</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42727955/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42727955/</guid>
+      <pubDate>Fri, 11 Sep 2026 20:44:00 GMT</pubDate>
+      <description>Wise J &lt;i&gt;BMJ&lt;/i&gt;, 2026 Sep 10. &lt;a href="https://doi.org/10.1136/bmj-2026-100822"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
       <title>Effect of exercise on bone health in middle aged and older adults: hierarchical network meta-analysis of randomised trials.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/42716561/</link>
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42716561/</guid>
       <pubDate>Wed, 09 Sep 2026 20:43:00 GMT</pubDate>
       <description>Lu C et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Sep 9. &lt;a href="https://doi.org/10.1136/bmj-2026-100561"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Ebola: WHO declares Uganda free of virus, but doctors express reservations about new vaccine trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42665328/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42665328/</guid>
+      <pubDate>Fri, 28 Aug 2026 21:03:00 GMT</pubDate>
+      <description>Wasswa H &lt;i&gt;BMJ&lt;/i&gt;, 2026 Aug 28. &lt;a href="https://doi.org/10.1136/bmj-2026-100708"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>A "monstrous" conflict of interest: Kim Fox, ivabradine, and European Society of Cardiology clinical practice guidelines.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42648763/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42648763/</guid>
+      <pubDate>Wed, 26 Aug 2026 20:43:00 GMT</pubDate>
+      <description>Spinney L &lt;i&gt;BMJ&lt;/i&gt;, 2026 Aug 26. &lt;a href="https://doi.org/10.1136/bmj-2026-100440"&gt;Full article&lt;/a&gt;</description>
     </item>
     <item>
       <title>Head positioning after endovascular therapy for acute stroke due to large vessel occlusion (HeadSOAR): multicentre randomised controlled trial.</title>
@@ -141,11 +302,39 @@
       <description>De Prisco M et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Aug 11. &lt;a href="https://doi.org/10.1136/bmj-2026-100216"&gt;Full article&lt;/a&gt;</description>
     </item>
     <item>
+      <title>Closing the evidence gap when randomised trials are not feasible.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42562421/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42562421/</guid>
+      <pubDate>Thu, 06 Aug 2026 20:44:00 GMT</pubDate>
+      <description>Shenoy T et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Aug 6. &lt;a href="https://doi.org/10.1136/bmj-2026-100509"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
       <title>Evaluation of patient centred digital adherence technology for tuberculosis treatment outcomes: pragmatic randomised controlled trial.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/42562413/</link>
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42562413/</guid>
       <pubDate>Thu, 06 Aug 2026 20:43:00 GMT</pubDate>
       <description>Rubinstein F et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Aug 6. &lt;a href="https://doi.org/10.1136/bmj-2026-100195"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>"Fridge-free" vaccine for tetanus-diphtheria shows promise in first human trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42562412/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42562412/</guid>
+      <pubDate>Thu, 06 Aug 2026 20:43:00 GMT</pubDate>
+      <description>Wise J &lt;i&gt;BMJ&lt;/i&gt;, 2026 Aug 6. &lt;a href="https://doi.org/10.1136/bmj-2026-100517"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Comparative effectiveness of azithromycin versus roflumilast in patients with chronic obstructive pulmonary disease: emulated target trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42556860/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42556860/</guid>
+      <pubDate>Wed, 05 Aug 2026 20:53:00 GMT</pubDate>
+      <description>Portela GT et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Aug 5. &lt;a href="https://doi.org/10.1136/bmj-2026-100111"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Puberty blocker trial to go ahead after legal challenge is rejected.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42547216/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42547216/</guid>
+      <pubDate>Mon, 03 Aug 2026 21:04:00 GMT</pubDate>
+      <description>Wise J &lt;i&gt;BMJ&lt;/i&gt;, 2026 Aug 3. &lt;a href="https://doi.org/10.1136/bmj-2026-100483"&gt;Full article&lt;/a&gt;</description>
     </item>
     <item>
       <title>Antihistamines for atopic dermatitis (eczema): systematic review and network meta-analysis of randomised trials.</title>
@@ -167,195 +356,6 @@
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42492960/</guid>
       <pubDate>Thu, 23 Jul 2026 20:44:00 GMT</pubDate>
       <description>Wang Y et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Jul 23. &lt;a href="https://doi.org/10.1136/bmj-2026-100119"&gt;Full article&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Comparative effects of drugs for adults with overweight or obesity: systematic review and network meta-analysis.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42419792/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42419792/</guid>
-      <pubDate>Wed, 08 Jul 2026 20:43:00 GMT</pubDate>
-      <description>Nong K et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Jul 8. &lt;a href="https://doi.org/10.1136/bmj-2026-372161"&gt;Full article&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Robotic versus Open Pancreatoduodenectomy (PORTAL): multicentre, single masked, phase 3, non-inferiority randomised controlled trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42386316/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42386316/</guid>
-      <pubDate>Wed, 01 Jul 2026 21:03:00 GMT</pubDate>
-      <description>Jin J et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Jul 1. &lt;a href="https://doi.org/10.1136/bmj-2026-319692"&gt;Full article&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Stereotactic radiotherapy for neovascular age related macular degeneration: year 3 and 4 extended follow up results of a randomised, double masked, sham controlled, device trial (STAR).</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42315290/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42315290/</guid>
-      <pubDate>Thu, 18 Jun 2026 21:23:00 GMT</pubDate>
-      <description>Jackson TL et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Jun 18. &lt;a href="https://doi.org/10.1136/bmj-2026-729694"&gt;Full article&lt;/a&gt; · PMC13327491: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13327491/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Low concentration atropine eye drops and progression of myopia in children: multicentre placebo controlled, double masked, randomised trial in the UK (CHAMP-UK).</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42276557/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42276557/</guid>
-      <pubDate>Thu, 11 Jun 2026 20:33:00 GMT</pubDate>
-      <description>Azuara-Blanco A et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Jun 11. &lt;a href="https://doi.org/10.1136/bmj-2025-086698"&gt;Full article&lt;/a&gt; · PMC13274572: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13274572/"&gt;free full text&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; BMJ. 2026 Aug 4;394:e100411. doi: 10.1136/bmj-2026-100411.</description>
-    </item>
-    <item>
-      <title>Calcium, vitamin D, or combined supplementation to prevent fractures and falls: systematic review and meta-analysis.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42161415/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42161415/</guid>
-      <pubDate>Wed, 20 May 2026 20:43:00 GMT</pubDate>
-      <description>Massé O et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 May 20. &lt;a href="https://doi.org/10.1136/bmj-2025-088050"&gt;Full article&lt;/a&gt; · PMC13188451: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13188451/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Concordance between target trial emulation and randomised controlled trials: systematic review and meta-analysis.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42156120/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42156120/</guid>
-      <pubDate>Tue, 19 May 2026 20:34:00 GMT</pubDate>
-      <description>Wang C et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 May 19. &lt;a href="https://doi.org/10.1136/bmj-2025-086810"&gt;Full article&lt;/a&gt; · PMC13184834: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13184834/"&gt;free full text&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; BMJ. 2026 Jul 22;394:e100303. doi: 10.1136/bmj-2026-100303.</description>
-    </item>
-    <item>
-      <title>Prophylactic tranexamic acid for the prevention of postpartum haemorrhage in women with placenta praevia: multicentre, double blind, randomised, placebo controlled, phase 3 trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42128454/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42128454/</guid>
-      <pubDate>Wed, 13 May 2026 20:33:00 GMT</pubDate>
-      <description>Zhang L et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 May 13. &lt;a href="https://doi.org/10.1136/bmj-2026-089636"&gt;Full article&lt;/a&gt; · PMC13170071: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13170071/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Efficacy of dual antiplatelet therapy for three months versus 12 months after coronary artery bypass grafting: multicentre, double blinded, randomised controlled trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42120081/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42120081/</guid>
-      <pubDate>Tue, 12 May 2026 20:42:00 GMT</pubDate>
-      <description>Yuan X et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 May 12. &lt;a href="https://doi.org/10.1136/bmj-2025-088939"&gt;Full article&lt;/a&gt; · PMC13162091: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13162091/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Aluminium adjuvants in vaccines and potential health effects: systematic review.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42091164/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42091164/</guid>
-      <pubDate>Wed, 06 May 2026 20:43:00 GMT</pubDate>
-      <description>Doyon-Plourde P et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 May 6. &lt;a href="https://doi.org/10.1136/bmj-2025-088921"&gt;Full article&lt;/a&gt; · PMC13147496: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13147496/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Accelerated continuous theta burst stimulation targeting left primary motor cortex for children with autism spectrum disorder: multicentre randomised sham controlled trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42055586/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42055586/</guid>
-      <pubDate>Wed, 29 Apr 2026 20:43:00 GMT</pubDate>
-      <description>Tan H et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Apr 29. &lt;a href="https://doi.org/10.1136/bmj-2025-086295"&gt;Full article&lt;/a&gt; · PMC13126859: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13126859/"&gt;free full text&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; BMJ. 2026 Dec 1;395:e101424. doi: 10.1136/bmj-2026-101424.</description>
-    </item>
-    <item>
-      <title>Effectiveness of interventions to increase vaccine uptake: component network meta-analysis.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41985976/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41985976/</guid>
-      <pubDate>Wed, 15 Apr 2026 20:43:00 GMT</pubDate>
-      <description>Davies SR et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Apr 15. &lt;a href="https://doi.org/10.1136/bmj-2025-087578"&gt;Full article&lt;/a&gt; · PMC13081225: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13081225/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Efficacy and safety of VPM1002 and Immuvac in preventing tuberculosis: phase 3 randomised clinical trial (PreVenTB trial).</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41962942/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41962942/</guid>
-      <pubDate>Fri, 10 Apr 2026 20:32:00 GMT</pubDate>
-      <description>Singh M et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Apr 9. &lt;a href="https://doi.org/10.1136/bmj-2025-085716"&gt;Full article&lt;/a&gt; · PMC13063398: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13063398/"&gt;free full text&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; BMJ. 2026 Apr 21;393:s751. doi: 10.1136/bmj.s751.</description>
-    </item>
-    <item>
-      <title>Non-drug perioperative interventions to reduce postoperative pulmonary complications after abdominal surgery: systematic review and meta-analysis.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41956522/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41956522/</guid>
-      <pubDate>Thu, 09 Apr 2026 20:43:00 GMT</pubDate>
-      <description>Huang C et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Apr 9. &lt;a href="https://doi.org/10.1136/bmj-2025-089001"&gt;Full article&lt;/a&gt; · PMC13063132: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13063132/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Peer support intervention (ABA-feed) to improve breastfeeding: UK based, multicentre, parallel group, randomised controlled trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41916664/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41916664/</guid>
-      <pubDate>Tue, 31 Mar 2026 20:43:00 GMT</pubDate>
-      <description>Jolly K et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Mar 31. &lt;a href="https://doi.org/10.1136/bmj-2025-086558"&gt;Full article&lt;/a&gt; · PMC13036591: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13036591/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Medial retropharyngeal nodal region sparing radiotherapy in nasopharyngeal carcinoma: five year analysis of open label, non-inferiority, multicentre, randomised phase 3 trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41916649/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41916649/</guid>
-      <pubDate>Tue, 31 Mar 2026 20:42:00 GMT</pubDate>
-      <description>Wang SX et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Mar 31. &lt;a href="https://doi.org/10.1136/bmj-2025-086050"&gt;Full article&lt;/a&gt; · PMC13036590: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13036590/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Home based, tailored intervention to reduce rate of falls after stroke (FAST): randomised trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41876122/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41876122/</guid>
-      <pubDate>Tue, 24 Mar 2026 20:53:00 GMT</pubDate>
-      <description>Clemson L et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Mar 24. &lt;a href="https://doi.org/10.1136/bmj-2025-085519"&gt;Full article&lt;/a&gt; · PMC13010266: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13010266/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Effect of a clinical decision support system on stroke care quality and outcomes in patients with acute ischaemic stroke (GOLDEN BRIDGE II): cluster randomised clinical trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41862204/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41862204/</guid>
-      <pubDate>Fri, 20 Mar 2026 21:12:00 GMT</pubDate>
-      <description>Zhang X et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Mar 20. &lt;a href="https://doi.org/10.1136/bmj-2025-085810"&gt;Full article&lt;/a&gt; · PMC13003563: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13003563/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Pyrotinib or placebo in combination with trastuzumab and docetaxel for HER2 positive metastatic breast cancer: long term survival results from randomised phase 3 PHILA trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41839514/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41839514/</guid>
-      <pubDate>Mon, 16 Mar 2026 20:43:00 GMT</pubDate>
-      <description>Ma F et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Mar 16. &lt;a href="https://doi.org/10.1136/bmj-2025-087259"&gt;Full article&lt;/a&gt; · PMC12990035: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12990035/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Camrelizumab plus CAPOX with camrelizumab based maintenance versus CAPOX alone as initial treatment for gastric or gastro-oesophageal junction adenocarcinoma: randomised phase 3 trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41819560/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41819560/</guid>
-      <pubDate>Thu, 12 Mar 2026 20:43:00 GMT</pubDate>
-      <description>Peng Z et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Mar 12. &lt;a href="https://doi.org/10.1136/bmj-2025-086115"&gt;Full article&lt;/a&gt; · PMC12980530: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12980530/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Vitamin D supplementation before in vitro fertilisation in women with polycystic ovary syndrome: multicentre, double blind, placebo controlled, randomised clinical trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41702641/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41702641/</guid>
-      <pubDate>Tue, 17 Feb 2026 20:43:00 GMT</pubDate>
-      <description>Hu KL et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Feb 17. &lt;a href="https://doi.org/10.1136/bmj-2025-087438"&gt;Full article&lt;/a&gt; · PMC12910436: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12910436/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Effectiveness of drug interventions to prevent delirium after surgery for older adults: systematic review and network meta-analysis of randomised controlled trials.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41690769/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41690769/</guid>
-      <pubDate>Sat, 14 Feb 2026 21:02:00 GMT</pubDate>
-      <description>Luney M et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Feb 12. &lt;a href="https://doi.org/10.1136/bmj-2025-085539"&gt;Full article&lt;/a&gt; · PMC12895303: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12895303/"&gt;free full text&lt;/a&gt;&lt;br&gt;&lt;b&gt;Erratum in:&lt;/b&gt; BMJ. 2026 Mar 13;392:s496. doi: 10.1136/bmj.s496.</description>
-    </item>
-    <item>
-      <title>Standard chemoradiotherapy with concurrent and adjuvant camrelizumab in patients with high risk nasopharyngeal carcinoma: multicentre, randomised, open label, phase 3 trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41667193/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41667193/</guid>
-      <pubDate>Tue, 10 Feb 2026 20:53:00 GMT</pubDate>
-      <description>You R et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Feb 10. &lt;a href="https://doi.org/10.1136/bmj-2025-085863"&gt;Full article&lt;/a&gt; · PMC12887725: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12887725/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Reliability of urological telesurgery compared with local surgery: multicentre randomised controlled trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41605542/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41605542/</guid>
-      <pubDate>Wed, 28 Jan 2026 20:34:00 GMT</pubDate>
-      <description>Wang Y et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Jan 28. &lt;a href="https://doi.org/10.1136/bmj-2024-083588"&gt;Full article&lt;/a&gt; · PMC12849050: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12849050/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Provision of knee bracing for knee osteoarthritis (PROP OA): multicentre, parallel group, superiority, statistician blinded, randomised controlled trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41587822/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41587822/</guid>
-      <pubDate>Mon, 26 Jan 2026 20:42:00 GMT</pubDate>
-      <description>Holden MA et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Jan 26. &lt;a href="https://doi.org/10.1136/bmj-2025-086005"&gt;Full article&lt;/a&gt; · PMC12829467: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12829467/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Natural ovulation versus programmed regimens before frozen embryo transfer in ovulatory women: multicentre, randomised clinical trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41565309/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41565309/</guid>
-      <pubDate>Wed, 21 Jan 2026 20:32:00 GMT</pubDate>
-      <description>Wei D et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Jan 21. &lt;a href="https://doi.org/10.1136/bmj-2025-087045"&gt;Full article&lt;/a&gt; · PMC12821156: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12821156/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Cast immobilisation versus surgery for unstable lateral malleolus fractures (SUPER-FIN): randomised non-inferiority clinical trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41534905/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41534905/</guid>
-      <pubDate>Wed, 14 Jan 2026 20:43:00 GMT</pubDate>
-      <description>Kortekangas T et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Jan 14. &lt;a href="https://doi.org/10.1136/bmj-2025-085295"&gt;Full article&lt;/a&gt; · PMC12801415: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12801415/"&gt;free full text&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Edaravone dexborneol versus placebo on functional outcomes in patients with acute ischaemic stroke undergoing endovascular thrombectomy (TASTE-2): randomised controlled trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/41500725/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/41500725/</guid>
-      <pubDate>Wed, 07 Jan 2026 20:55:00 GMT</pubDate>
-      <description>Wang C et al. &lt;i&gt;BMJ&lt;/i&gt;, 2026 Jan 7. &lt;a href="https://doi.org/10.1136/bmj-2025-086850"&gt;Full article&lt;/a&gt; · PMC12776454: &lt;a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12776454/"&gt;free full text&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>

@@ -2,11 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>NEJM: trials, reviews and guidelines (PubMed)</title>
-    <link>https://pubmed.ncbi.nlm.nih.gov/?term=%22N+Engl+J+Med%22%5Bjour%5D+AND+%28Randomized+Controlled+Trial%5Bpt%5D+OR+Systematic+Review%5Bpt%5D+OR+Meta-Analysis%5Bpt%5D+OR+Practice+Guideline%5Bpt%5D%29&amp;sort=date</link>
-    <description>Newest results of a saved PubMed search, dated by when each entered PubMed. Unofficial; not affiliated with NCBI.</description>
+    <link>https://pubmed.ncbi.nlm.nih.gov/?term=%22N+Engl+J+Med%22%5Bjour%5D+AND+%28%28Randomized+Controlled+Trial%5Bpt%5D+OR+Systematic+Review%5Bpt%5D+OR+Meta-Analysis%5Bpt%5D+OR+Practice+Guideline%5Bpt%5D+OR+randomized%5Bti%5D+OR+randomised%5Bti%5D+OR+trial%5Bti%5D+OR+%22systematic+review%22%5Bti%5D+OR+meta-analysis%5Bti%5D+OR+guideline%5Bti%5D+OR+guidelines%5Bti%5D%29+NOT+%28comment%5Bpt%5D+OR+editorial%5Bpt%5D+OR+letter%5Bpt%5D%29+NOT+%28%22published+erratum%22%5Bpt%5D+OR+news%5Bpt%5D%29%29&amp;sort=date</link>
+    <description>Newest results of a saved PubMed search, dated by when each first appeared in the search. Unofficial; not affiliated with NCBI.</description>
     <atom:link href="https://zaksimuswastaken.github.io/feeds/trials-nejm.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:43:00 GMT</lastBuildDate>
+    <item>
+      <title>Covering Clinical Trial Costs - Challenging Proposed Boundaries.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43147043/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43147043/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:43:00 GMT</pubDate>
+      <description>Singhal U et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Dec 10. &lt;a href="https://doi.org/10.1056/NEJMp2612545"&gt;Full article&lt;/a&gt;</description>
+    </item>
     <item>
       <title>Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43111415/</link>
@@ -167,6 +174,13 @@
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42873070/</guid>
       <pubDate>Wed, 14 Oct 2026 14:30:00 GMT</pubDate>
       <description>Gaudry S et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 29. &lt;a href="https://doi.org/10.1056/NEJMoa2608397"&gt;Full article&lt;/a&gt;</description>
+    </item>
+    <item>
+      <title>Clinical Trial Prediction Markets - Information, at What Cost?</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/42842901/</link>
+      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42842901/</guid>
+      <pubDate>Wed, 07 Oct 2026 16:44:00 GMT</pubDate>
+      <description>Vogel M et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Oct 22. &lt;a href="https://doi.org/10.1056/NEJMp2610547"&gt;Full article&lt;/a&gt;</description>
     </item>
     <item>
       <title>Survodutide Once Weekly in Adults with Obesity and Type 2 Diabetes.</title>
@@ -342,20 +356,6 @@
       <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42663312/</guid>
       <pubDate>Fri, 28 Aug 2026 07:52:00 GMT</pubDate>
       <description>Masri A et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Dec 17. &lt;a href="https://doi.org/10.1056/NEJMoa2603021"&gt;Full article&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Anticoagulation for Atrial Fibrillation with Intermediate Stroke Risk.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42663303/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42663303/</guid>
-      <pubDate>Fri, 28 Aug 2026 07:42:00 GMT</pubDate>
-      <description>Kim D et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Sep 24. &lt;a href="https://doi.org/10.1056/NEJMoa2607978"&gt;Full article&lt;/a&gt;</description>
-    </item>
-    <item>
-      <title>Eplontersen for Transthyretin Amyloid Cardiomyopathy.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/42663301/</link>
-      <guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/42663301/</guid>
-      <pubDate>Fri, 28 Aug 2026 07:42:00 GMT</pubDate>
-      <description>Fontana M et al. &lt;i&gt;N Engl J Med&lt;/i&gt;, 2026 Nov 26. &lt;a href="https://doi.org/10.1056/NEJMoa2608510"&gt;Full article&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>
