@@ -5,6 +5,13 @@ PubMed can make its own RSS feeds, but it blocks many automated readers from
 opening them. This runs the same searches through NCBI's public E-utilities API
 and writes one feed per search. PubMed often leaves the "Practice Guideline"
 label off, so the searches match title words too.
+Items are dated by when this script first saw them in a search's results,
+not by when they entered PubMed. PubMed adds article-type labels (trial,
+review, guideline) weeks after an article arrives, so an article can join a
+filtered search long after its PubMed date; dating it by that old date would
+hide it from a reader that only looks at the last day's items. First-seen
+dates are kept in pubmed-state.json. A feed's first run seeds every current
+item with its PubMed date, so the backlog doesn't arrive all at once.
 If a search fails, that feed is left untouched and the others still run; the
 script then exits with an error.
 
@@ -24,8 +31,12 @@ PHRASES = ('(practice guideline[pt] OR (("practice guideline"[ti] OR '
            '"practice guidelines"[ti] OR "clinical guideline"[ti]) ' + NOISE + "))")
 
 
-EVIDENCE = ("(Randomized Controlled Trial[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] "
-            "OR Practice Guideline[pt])")
+# The [pt] labels arrive weeks late, so title words catch new articles the
+# day they enter PubMed; the labels still catch the rest once added.
+EVIDENCE = ("((Randomized Controlled Trial[pt] OR Systematic Review[pt] OR Meta-Analysis[pt] "
+            "OR Practice Guideline[pt] OR randomized[ti] OR randomised[ti] OR trial[ti] "
+            'OR "systematic review"[ti] OR meta-analysis[ti] OR guideline[ti] OR guidelines[ti]) '
+            + NOISE + ' NOT ("published erratum"[pt] OR news[pt]))')
 
 
 def journals(names):
@@ -123,16 +134,25 @@ def added(rec):
     return datetime.strptime(when, "%Y/%m/%d %H:%M").replace(tzinfo=timezone.utc)
 
 
-def build(name, title, query):
+def build(name, title, query, seen):
+    """seen: {pmid: ISO first-seen time} for this feed, updated in place."""
     found = call("esearch", term=query, retmax=ITEMS)["esearchresult"]
     problems = found.get("errorlist") or {}
     if any(problems.values()) or not found.get("idlist"):
         raise ValueError(f"search problem: {problems or 'no results'}")
     result = call("esummary", id=",".join(found["idlist"]))["result"]
     recs = [result[i] for i in result["uids"] if "error" not in result[i]]
-    recs.sort(key=added, reverse=True)
     if not recs:
         raise ValueError("no usable records")
+    first_run = not seen
+    now = datetime.now(timezone.utc).replace(second=0, microsecond=0)
+    for r in recs:
+        if r["uid"] not in seen:
+            seen[r["uid"]] = (added(r) if first_run else max(now, added(r))).isoformat()
+    for k in set(seen) - {r["uid"] for r in recs}:
+        del seen[k]                 # keep state to what the feed holds
+    when = lambda r: datetime.fromisoformat(seen[r["uid"]])
+    recs.sort(key=lambda r: (when(r), added(r)), reverse=True)
 
     parts = []
     for r in recs:
@@ -155,7 +175,7 @@ def build(name, title, query):
             f"      <title>{escape(clean(r['title'] or r['vernaculartitle']))}</title>\n"
             f"      <link>{link}</link>\n"
             f"      <guid isPermaLink=\"true\">{link}</guid>\n"
-            f"      <pubDate>{format_datetime(added(r), usegmt=True)}</pubDate>\n"
+            f"      <pubDate>{format_datetime(when(r), usegmt=True)}</pubDate>\n"
             f"      <description>{escape(desc)}</description>\n"
             "    </item>")
     page = "https://pubmed.ncbi.nlm.nih.gov/?" + urllib.parse.urlencode(
@@ -167,18 +187,21 @@ def build(name, title, query):
         f"    <title>{escape(title)}</title>\n"
         f"    <link>{escape(page)}</link>\n"
         "    <description>Newest results of a saved PubMed search, dated by when each "
-        "entered PubMed. Unofficial; not affiliated with NCBI.</description>\n"
+        "first appeared in the search. Unofficial; not affiliated with NCBI.</description>\n"
         f'    <atom:link href="{SITE}{name}.xml" rel="self" type="application/rss+xml"/>\n'
         "    <language>en</language>\n"
-        f"    <lastBuildDate>{format_datetime(added(recs[0]), usegmt=True)}</lastBuildDate>\n"
+        f"    <lastBuildDate>{format_datetime(when(recs[0]), usegmt=True)}</lastBuildDate>\n"
         + "\n".join(parts) + "\n  </channel>\n</rss>\n")
 
 
 def main(argv):
     failed = []
+    state_path = os.path.join(argv[1], "pubmed-state.json")
+    state = json.load(open(state_path)) if os.path.exists(state_path) else {}
     for name, (title, query) in FEEDS.items():
+        seen = dict(state.get(name, {}))
         try:
-            n, xml = build(name, title, query)
+            n, xml = build(name, title, query, seen)
         except Exception as e:      # one bad search shouldn't stop the rest
             print(f"{name}: {type(e).__name__}: {e}; feed unchanged", file=sys.stderr)
             failed.append(name)
@@ -186,6 +209,9 @@ def main(argv):
         with open(os.path.join(argv[1], name + ".xml"), "w", encoding="utf-8") as f:
             f.write(xml)
         print(f"wrote {n} items to {name}.xml")
+        state[name] = seen
+    with open(state_path, "w") as f:
+        json.dump(state, f, indent=0, sort_keys=True)
     if failed:
         sys.exit("failed: " + ", ".join(failed))
 
